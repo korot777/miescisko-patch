@@ -1,8 +1,8 @@
 {
- "version": "0.11.11",
+ "version": "0.11.12",
  "shell": 1,
- "notes": "v0.11.11: znajdźki widoczne w Klątwie Ciemności",
- "date": "2026-11-29T16:36:41.409Z",
+ "notes": "Klątwa Mroku: kryształy i monety z niewidocznych wrogów same lecą do gracza.",
+ "date": "2026-11-29T16:41:11.254Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -25,9 +25,9 @@
    "s": 37429
   },
   {
-   "p": "assets/index-BxJqckWf.js",
-   "h": "4877b443f458039ab77814afeca9d686a7f5a8189689d632362cd6a26207c54d",
-   "s": 688879
+   "p": "assets/index-W3JYzJsH.js",
+   "h": "0dacc222f6d5e45580fb9cef5b0452dc8b21aefee5f85b9b35c871d7a411547d",
+   "s": 689007
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -46,7 +46,7 @@
   },
   {
    "p": "index.html",
-   "h": "a43c8a510a653e35819d26411ad0f693c7b73d45e0e7d1de21da8ceb48f2972f",
+   "h": "5e210f554d5bb54180b1bc2d5126f5fbaff35c6b06bacc16f1a796237d77f362",
    "s": 436
   }
  ]
