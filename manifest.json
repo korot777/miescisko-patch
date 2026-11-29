@@ -1,8 +1,8 @@
 {
- "version": "0.11.13",
+ "version": "0.11.14",
  "shell": 1,
- "notes": "Okienko Weź/Zostaw przy podnoszeniu przedmiotów; łagodniejsze HP bossów po 15. minucie.",
- "date": "2026-11-29T17:26:13.633Z",
+ "notes": "Dogrywka mocy po 15:00 w Bez Końca: skarbce, Pokoje Wyzwań, częstszy Kupiec, augmenty co 10 poziomów, więcej klątw.",
+ "date": "2026-11-29T17:30:32.115Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -20,9 +20,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BZhKWCfv.js",
-   "h": "f7ed8de75daf4f17677ba60bde8afc605c125adbcf262046e01d357cc9427abb",
-   "s": 691525
+   "p": "assets/index-Be1-qFCh.js",
+   "h": "e35e39bbaf22ae50d5f3264ce29a2c360103d9e27aeb3223c5b46d7218b2ff7f",
+   "s": 693235
   },
   {
    "p": "assets/index-BuJo2oKa.css",
@@ -46,7 +46,7 @@
   },
   {
    "p": "index.html",
-   "h": "524b7a4b7a77ffe2b53e4641e5021857d2d98bfc1d6c83fe510ef7ff439315e8",
+   "h": "1fdce851081834bd51cbaf7fbb9fadf2608fb7201fa2613e4bcf45efefe75d8f",
    "s": 436
   }
  ]
