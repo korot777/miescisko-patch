@@ -1,8 +1,8 @@
 {
- "version": "0.12.3",
+ "version": "0.12.4",
  "shell": 1,
- "notes": "Okulary według oczu, questy Roberta i Igora",
- "date": "2026-11-29T21:17:25.891Z",
+ "notes": "Starka rzuca CV",
+ "date": "2026-11-29T21:33:54.629Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -120,14 +120,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-D1ISQDwz.js",
-   "h": "2c537cd6a78a5e13722eac60e1f0f51a92d153c1fb336b693a64d583cf0bbded",
-   "s": 758191
-  },
-  {
    "p": "assets/index-D8ip7ZBu.css",
    "h": "babee9b6553be2611b62f3287bc96c6a9cfae827c7688c89e558c90922bf61c2",
    "s": 38649
+  },
+  {
+   "p": "assets/index-PSU0xnZK.js",
+   "h": "a5b696f99ec0cf68f0bd3167dda526e640320de4f1a194944fcf7524324a3947",
+   "s": 758690
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -145,18 +145,18 @@
    "s": 562965
   },
   {
-   "p": "assets/web-B4cEnWdP.js",
-   "h": "57f514a7b09944b72feadadc76c173bc1aed14bdf94d92aded625261f0c1ad02",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DGZja6tp.js",
-   "h": "045c4b70f5c57c54891294fafb80273c84311aec0998444bed266c2cff44dd27",
+   "p": "assets/web-BoVa3b7L.js",
+   "h": "53bca117cdba25d1f9ed816202e044b31d0455f3473777bc799b668ed3c37f23",
    "s": 1245
   },
   {
+   "p": "assets/web-DJd5U6XI.js",
+   "h": "b12e56047c227141abb7110a8f45d880d318ab8ff2b59d2c6cc6ff1266feebdd",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "ca87136e45234abb8396542655eda794021dff0c7b36292e6d74b96a20aaf541",
+   "h": "8e0e8f8e14a75361124df89c3c5c9804c5e32a78adbca7062391790260c06e86",
    "s": 493
   }
  ]
