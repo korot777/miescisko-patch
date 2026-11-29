@@ -1,13 +1,113 @@
 {
- "version": "0.11.16",
+ "version": "0.11.18",
  "shell": 1,
- "notes": "Poprawki zacinania w późnej grze: odporna pętla, limit rozdzielczości, automatyczna jakość.",
- "date": "2026-11-29T18:48:18.122Z",
+ "notes": "Nowa grafika (0.11.17), naprawa brakujących kryształów XP w długich runach, widoczność broni do 0%.",
+ "date": "2026-11-29T19:19:30.903Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
    "h": "d702e87ac325dec1f1fe3c65c13e9a59f6558d5123579b2ba34ac31e7cd0bc0c",
    "s": 515503
+  },
+  {
+   "p": "assets/char_adam-19CNBOwN.png",
+   "h": "3fa079ccf22013a9e42ceeb4de206908298552a48181cc66075f643dad29720e",
+   "s": 15776
+  },
+  {
+   "p": "assets/char_agnieszka-C6D4fN8A.png",
+   "h": "c8342aa11c74c406332b871bdfed9855b3aa3f02298db4c5159b0a74d8c8683d",
+   "s": 14961
+  },
+  {
+   "p": "assets/char_igor-B6FKYAgb.png",
+   "h": "81f969eedbc0a2d0ab01aeff0103f2685791a063d4dd951222560505d2c0c6e4",
+   "s": 13275
+  },
+  {
+   "p": "assets/char_juras-IzT570YE.png",
+   "h": "c3be003528006087c5320dc38394f30c395510d2d90e846c2ba8f88fcd6bb50a",
+   "s": 12964
+  },
+  {
+   "p": "assets/char_kanek-FF9FIk5c.png",
+   "h": "a219ff6f6b5a5a41d1afbd4bce7194e761d976953d4c96d2b81546bf0b56ff49",
+   "s": 15701
+  },
+  {
+   "p": "assets/char_karol-DJuljHxm.png",
+   "h": "ec808fcd3cf9e89dee61c9cad3b117e5bee550edfc1e7b2c2390244f38e1252a",
+   "s": 21922
+  },
+  {
+   "p": "assets/char_klekotek-DLrar0Hi.png",
+   "h": "5d6f66a00bd08fbcc0ab9c495ffc38d60c50f4e57891839c3f6e3f2b8f3516f4",
+   "s": 14144
+  },
+  {
+   "p": "assets/char_korot-CfysJGw9.png",
+   "h": "936230e50730586427ae088a5da93d9cb4efc37462018a26efe1f615d441335c",
+   "s": 12960
+  },
+  {
+   "p": "assets/char_kristov-CJVQKmF4.png",
+   "h": "5b6bd2a09177a730a4cb2462fe26b36372d897e80b09fb110d15f8afc96410d8",
+   "s": 12395
+  },
+  {
+   "p": "assets/char_madzia-BllkelKB.png",
+   "h": "8a4ca477355192824bcd04f87e031b5254894fae72ddd3b9b2e9996261221733",
+   "s": 12966
+  },
+  {
+   "p": "assets/char_mati-CNRXeiro.png",
+   "h": "d261709f0e384886bfe57b80b4ac24aeeed8a3cdb772ce79270996b473846985",
+   "s": 15011
+  },
+  {
+   "p": "assets/char_mezi-DLUsJlC7.png",
+   "h": "4c7390c2cfcbcc01c70910bef2ba7ac77fd68b9912dc77f55bef41996c0cf1bb",
+   "s": 11805
+  },
+  {
+   "p": "assets/char_miazga-wUtUH-83.png",
+   "h": "715f848476d068d309fc04724c1ca094cf2be050f9562be502321b19edb5d523",
+   "s": 10369
+  },
+  {
+   "p": "assets/char_natalia-On0AfZ_d.png",
+   "h": "fe04767ea2d36799adfebc3d784254ef6b9014980a930dca59b1868683a0d92f",
+   "s": 14262
+  },
+  {
+   "p": "assets/char_patrycja-CHF3OUiy.png",
+   "h": "9505e6c885a6f60b9b977da2d474d0575f73d6ea14c470da7932a253afe55b76",
+   "s": 15898
+  },
+  {
+   "p": "assets/char_pawel-nityGdzt.png",
+   "h": "9f6dd02e52d958f0afaf86a3aa70455b1c8600a9462469543646f8b2df8d40e4",
+   "s": 12152
+  },
+  {
+   "p": "assets/char_potas-CPrj2qV6.png",
+   "h": "8ca33f8de90b0172af9a71f441f2d69ef109a8f4cd0cdb7da6deb65343f67237",
+   "s": 9909
+  },
+  {
+   "p": "assets/char_robert-YYMvaoZ1.png",
+   "h": "b2837de2fd925fe5d33afca23525d62310d3f70b00d9cfb96896bd785724ff84",
+   "s": 11406
+  },
+  {
+   "p": "assets/enemy_boss_golab-DTWAGduB.png",
+   "h": "f49e929acaffdb6aa48709078cae90758feffdf674b699802c27379ede5244ba",
+   "s": 19727
+  },
+  {
+   "p": "assets/enemy_boss_kanar-CLIvJ9wk.png",
+   "h": "e51779c942ca6d273d4e8c4ba5810df8c4f3bd7f8ae443b566d05fc45a795251",
+   "s": 21101
   },
   {
    "p": "assets/face_eryk_menu-FOP-39_6.jpg",
@@ -20,14 +120,14 @@
    "s": 20074
   },
   {
+   "p": "assets/index-BM-b7WL6.js",
+   "h": "a5e498f85ff422c02867a795aefd7b4d6f9f379ddce6a486e7e42bc52eb9f161",
+   "s": 715625
+  },
+  {
    "p": "assets/index-BuJo2oKa.css",
    "h": "b4cdd2675cf597400af503d0dcdffb30523826e6f8c94918a52225b616f60615",
    "s": 37429
-  },
-  {
-   "p": "assets/index-CClbngBg.js",
-   "h": "7ab16dfb70c723f3e31907e7c934c0d962f27e92022bc1e047237160d15c1df4",
-   "s": 709243
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -46,7 +146,7 @@
   },
   {
    "p": "index.html",
-   "h": "57783b84687bcec9f3d0a7a7996f99f35035e2f17dc157eb946b0922a16e29c8",
+   "h": "9804499308f0cae3ebf6da12af0028cc4d0b365a1783e9d6e2462f364e98c5cc",
    "s": 436
   }
  ]
