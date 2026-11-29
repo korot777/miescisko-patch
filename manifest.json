@@ -1,8 +1,8 @@
 {
- "version": "0.12.2",
+ "version": "0.12.3",
  "shell": 1,
- "notes": "Poprawione skórki: dodatki dopasowane do modeli",
- "date": "2026-11-29T21:11:40.735Z",
+ "notes": "Okulary według oczu, questy Roberta i Igora",
+ "date": "2026-11-29T21:17:25.891Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -120,9 +120,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BSV5cFwN.js",
-   "h": "24b3bc4d5811e9a0c76493f70e5a82001ad77581e5eccecc88f06ffdfcc8b2f2",
-   "s": 755176
+   "p": "assets/index-D1ISQDwz.js",
+   "h": "2c537cd6a78a5e13722eac60e1f0f51a92d153c1fb336b693a64d583cf0bbded",
+   "s": 758191
   },
   {
    "p": "assets/index-D8ip7ZBu.css",
@@ -145,18 +145,18 @@
    "s": 562965
   },
   {
-   "p": "assets/web-C5rDPwn6.js",
-   "h": "78e60af15c8d5b17db773763a0d9a187b72bac3bbc1fa6999448b1215c4399b1",
+   "p": "assets/web-B4cEnWdP.js",
+   "h": "57f514a7b09944b72feadadc76c173bc1aed14bdf94d92aded625261f0c1ad02",
    "s": 842
   },
   {
-   "p": "assets/web-DkTJhatc.js",
-   "h": "c1b1b449b7141e59f9aedae06940b8347175f10521b1f71dbd19cbedda9ca47f",
+   "p": "assets/web-DGZja6tp.js",
+   "h": "045c4b70f5c57c54891294fafb80273c84311aec0998444bed266c2cff44dd27",
    "s": 1245
   },
   {
    "p": "index.html",
-   "h": "2a637efc04eb4d9429b46a1707e4561d004149add586c6488335f88ac440c0a0",
+   "h": "ca87136e45234abb8396542655eda794021dff0c7b36292e6d74b96a20aaf541",
    "s": 493
   }
  ]
