@@ -1,8 +1,8 @@
 {
- "version": "0.11.10",
+ "version": "0.11.11",
  "shell": 1,
- "notes": "v0.11.10: 15 nowych osiągnięć",
- "date": "2026-11-29T15:39:29.915Z",
+ "notes": "v0.11.11: znajdźki widoczne w Klątwie Ciemności",
+ "date": "2026-11-29T16:36:41.409Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -25,9 +25,9 @@
    "s": 37429
   },
   {
-   "p": "assets/index-FTkjlSGP.js",
-   "h": "fc9c1fe91a0be0c834b7f67cb0e639c40cf3d2d3253c63c97f1b62120e6f97d0",
-   "s": 688249
+   "p": "assets/index-BxJqckWf.js",
+   "h": "4877b443f458039ab77814afeca9d686a7f5a8189689d632362cd6a26207c54d",
+   "s": 688879
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -46,7 +46,7 @@
   },
   {
    "p": "index.html",
-   "h": "398defb4135ef19f99d0535552ab3aa2d9a69c3832fc5f9ad0a17cc1fd741c16",
+   "h": "a43c8a510a653e35819d26411ad0f693c7b73d45e0e7d1de21da8ceb48f2972f",
    "s": 436
   }
  ]
