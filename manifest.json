@@ -1,8 +1,8 @@
 {
- "version": "0.11.4",
+ "version": "0.11.5",
  "shell": 1,
- "notes": "v0.11.4: spokojniejszy start, mniej wrogów przez pierwsze 5 minut",
- "date": "2026-11-29T12:02:09.241Z",
+ "notes": "v0.11.5: Przeklęty Ołtarz i 8 klątw za legendarną nagrodę",
+ "date": "2026-11-29T12:13:52.933Z",
  "files": [
   {
    "p": "assets/face_eryk_menu-FOP-39_6.jpg",
@@ -15,14 +15,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-Brk9O_sI.js",
-   "h": "fe5202e336b1c7db7e2b3c37ace674f5c5e0e2b793d0498ae378dbf877997147",
-   "s": 636789
+   "p": "assets/index-CrJJ96oT.css",
+   "h": "0be17485753c4f3064f6bfbc888472600cfa150df2792107182d1d7b653ed486",
+   "s": 31270
   },
   {
-   "p": "assets/index-CYLs-Mq2.css",
-   "h": "691964e704a9480e40c4cb549e970d9a93cf489c54dabb475427f2268fdec657",
-   "s": 31029
+   "p": "assets/index-DY3T6BFy.js",
+   "h": "a495f3408428dcdb2ab8cfd64d699efad47a64206f59bef2901a667d7dc583f5",
+   "s": 641310
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -41,7 +41,7 @@
   },
   {
    "p": "index.html",
-   "h": "4b13f57ca9dc7f2e7c0e1ab19af648352a5da716be9c135f2c1b410bda830335",
+   "h": "bf9f69ddd254b79e85bda679cfaea649a7b8982a62bdd04442f99db4e9bc17a1",
    "s": 436
   }
  ]
