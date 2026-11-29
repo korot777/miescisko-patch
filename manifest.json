@@ -1,8 +1,8 @@
 {
- "version": "0.12.1",
+ "version": "0.12.2",
  "shell": 1,
- "notes": "Skórki dopasowane do nowych modeli postaci (przemalowany strój + dodatki).",
- "date": "2026-11-29T21:01:06.493Z",
+ "notes": "Poprawione skórki: dodatki dopasowane do modeli",
+ "date": "2026-11-29T21:11:40.735Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -120,14 +120,14 @@
    "s": 20074
   },
   {
+   "p": "assets/index-BSV5cFwN.js",
+   "h": "24b3bc4d5811e9a0c76493f70e5a82001ad77581e5eccecc88f06ffdfcc8b2f2",
+   "s": 755176
+  },
+  {
    "p": "assets/index-D8ip7ZBu.css",
    "h": "babee9b6553be2611b62f3287bc96c6a9cfae827c7688c89e558c90922bf61c2",
    "s": 38649
-  },
-  {
-   "p": "assets/index-KcpOObXu.js",
-   "h": "a2b23d04551570408242903a2b739dde641b4e7a94fdf06f2504f2344fb72437",
-   "s": 754110
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -145,18 +145,18 @@
    "s": 562965
   },
   {
-   "p": "assets/web-6l55WOI6.js",
-   "h": "d45b96540067c3592ee36867e275ad1d6ab0d6add04f4a5301b7843be525464e",
+   "p": "assets/web-C5rDPwn6.js",
+   "h": "78e60af15c8d5b17db773763a0d9a187b72bac3bbc1fa6999448b1215c4399b1",
    "s": 842
   },
   {
-   "p": "assets/web-eOWelPeZ.js",
-   "h": "be7e75f231a7da62f8966451fddcee8d2eaa80f326408ea83363870ce5333859",
+   "p": "assets/web-DkTJhatc.js",
+   "h": "c1b1b449b7141e59f9aedae06940b8347175f10521b1f71dbd19cbedda9ca47f",
    "s": 1245
   },
   {
    "p": "index.html",
-   "h": "2d9702d664410ed8067494c13e3555bea06430916924c48aeed9bc019038511d",
+   "h": "2a637efc04eb4d9429b46a1707e4561d004149add586c6488335f88ac440c0a0",
    "s": 493
   }
  ]
