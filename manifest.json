@@ -1,8 +1,8 @@
 {
- "version": "0.11.9",
+ "version": "0.11.10",
  "shell": 1,
- "notes": "v0.11.9: nowe postacie Robert i Igor",
- "date": "2026-11-29T15:24:37.950Z",
+ "notes": "v0.11.10: 15 nowych osiągnięć",
+ "date": "2026-11-29T15:39:29.915Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -25,9 +25,9 @@
    "s": 37429
   },
   {
-   "p": "assets/index-COsvT7oK.js",
-   "h": "67432f1654587b6ba247de5f2aa0e467d6749fde2dc58ed8869c6ae2d366d67b",
-   "s": 684983
+   "p": "assets/index-FTkjlSGP.js",
+   "h": "fc9c1fe91a0be0c834b7f67cb0e639c40cf3d2d3253c63c97f1b62120e6f97d0",
+   "s": 688249
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -46,7 +46,7 @@
   },
   {
    "p": "index.html",
-   "h": "7055d5cbd25c1d6d23ad0bd029f549d8002c1723993de97420e38ee8c23a6e3f",
+   "h": "398defb4135ef19f99d0535552ab3aa2d9a69c3832fc5f9ad0a17cc1fd741c16",
    "s": 436
   }
  ]
