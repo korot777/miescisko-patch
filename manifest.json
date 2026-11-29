@@ -1,8 +1,8 @@
 {
- "version": "0.11.15",
+ "version": "0.11.16",
  "shell": 1,
- "notes": "Skarbce: krąg z wyborem 1 z 2; 20 nowych przedmiotów i 5 kombinacji.",
- "date": "2026-11-29T18:23:22.647Z",
+ "notes": "Poprawki zacinania w późnej grze: odporna pętla, limit rozdzielczości, automatyczna jakość.",
+ "date": "2026-11-29T18:48:18.122Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -25,9 +25,9 @@
    "s": 37429
   },
   {
-   "p": "assets/index-CjlAMd46.js",
-   "h": "114b652c55c4ea1f5819344e1ad7158bd95ae8d0a1a682608a7c0c55cd164c20",
-   "s": 708132
+   "p": "assets/index-CClbngBg.js",
+   "h": "7ab16dfb70c723f3e31907e7c934c0d962f27e92022bc1e047237160d15c1df4",
+   "s": 709243
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -46,7 +46,7 @@
   },
   {
    "p": "index.html",
-   "h": "f5ae055ab4bb9bce520098a65199f52610f020d730a0cbfa612e59207655046f",
+   "h": "57783b84687bcec9f3d0a7a7996f99f35035e2f17dc157eb946b0922a16e29c8",
    "s": 436
   }
  ]
