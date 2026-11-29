@@ -1,8 +1,8 @@
 {
- "version": "0.11.0",
+ "version": "0.11.1",
  "shell": 1,
- "notes": "v0.11.0: Kupiec, klucze, modyfikatory broni, nowe augmenty i miejsca na mapie",
- "date": "2026-11-29T03:02:15.479Z",
+ "notes": "v0.11.1: wolniejsze poziomy, Limit Break od 10:00, rzadsze legendy, 12 nowych augmentów, droższy Kupiec",
+ "date": "2026-11-29T03:24:48.024Z",
  "files": [
   {
    "p": "assets/face_eryk_menu-FOP-39_6.jpg",
@@ -15,9 +15,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BTHQZDfy.js",
-   "h": "03cba155f21ce01d856b549a45eaeba0f582f99c2b4c2cc94daa67b1d1a0cc80",
-   "s": 619408
+   "p": "assets/index-B8hJF8ie.js",
+   "h": "d088fcef37f782db5ab15bf5514f5441cc1c80f9b38de1a5264b432575521bf8",
+   "s": 624036
   },
   {
    "p": "assets/index-CHGFMDPh.css",
@@ -41,7 +41,7 @@
   },
   {
    "p": "index.html",
-   "h": "2d2b28fa0caee0f47c126386be44de35a320e65c030e9eccffd32922ed000bec",
+   "h": "2f0807960ebfe9ce962f0faf21164c1e455150c095e7b039a464546030949851",
    "s": 436
   }
  ]
