@@ -1,8 +1,8 @@
 {
- "version": "0.11.20",
+ "version": "0.12.1",
  "shell": 1,
- "notes": "Grafika z 0.11.19 i większe postacie.",
- "date": "2026-11-29T19:44:26.093Z",
+ "notes": "Skórki dopasowane do nowych modeli postaci (przemalowany strój + dodatki).",
+ "date": "2026-11-29T21:01:06.493Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -120,14 +120,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BuJo2oKa.css",
-   "h": "b4cdd2675cf597400af503d0dcdffb30523826e6f8c94918a52225b616f60615",
-   "s": 37429
+   "p": "assets/index-D8ip7ZBu.css",
+   "h": "babee9b6553be2611b62f3287bc96c6a9cfae827c7688c89e558c90922bf61c2",
+   "s": 38649
   },
   {
-   "p": "assets/index-ByIALct6.js",
-   "h": "6986bbd4eccdfe23fcf67cb2196cde8b0a544cca65d79035fb32b48f518a7b8e",
-   "s": 739821
+   "p": "assets/index-KcpOObXu.js",
+   "h": "a2b23d04551570408242903a2b739dde641b4e7a94fdf06f2504f2344fb72437",
+   "s": 754110
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -145,9 +145,19 @@
    "s": 562965
   },
   {
+   "p": "assets/web-6l55WOI6.js",
+   "h": "d45b96540067c3592ee36867e275ad1d6ab0d6add04f4a5301b7843be525464e",
+   "s": 842
+  },
+  {
+   "p": "assets/web-eOWelPeZ.js",
+   "h": "be7e75f231a7da62f8966451fddcee8d2eaa80f326408ea83363870ce5333859",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "240d8d240f9db4835cbc5d12e8381f8be4920c69663773d17fd73b320c96ea9c",
-   "s": 436
+   "h": "2d9702d664410ed8067494c13e3555bea06430916924c48aeed9bc019038511d",
+   "s": 493
   }
  ]
 }
