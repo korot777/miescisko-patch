@@ -1,8 +1,8 @@
 {
- "version": "0.11.12",
+ "version": "0.11.13",
  "shell": 1,
- "notes": "Klątwa Mroku: kryształy i monety z niewidocznych wrogów same lecą do gracza.",
- "date": "2026-11-29T16:41:11.254Z",
+ "notes": "Okienko Weź/Zostaw przy podnoszeniu przedmiotów; łagodniejsze HP bossów po 15. minucie.",
+ "date": "2026-11-29T17:26:13.633Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -20,14 +20,14 @@
    "s": 20074
   },
   {
+   "p": "assets/index-BZhKWCfv.js",
+   "h": "f7ed8de75daf4f17677ba60bde8afc605c125adbcf262046e01d357cc9427abb",
+   "s": 691525
+  },
+  {
    "p": "assets/index-BuJo2oKa.css",
    "h": "b4cdd2675cf597400af503d0dcdffb30523826e6f8c94918a52225b616f60615",
    "s": 37429
-  },
-  {
-   "p": "assets/index-W3JYzJsH.js",
-   "h": "0dacc222f6d5e45580fb9cef5b0452dc8b21aefee5f85b9b35c871d7a411547d",
-   "s": 689007
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -46,7 +46,7 @@
   },
   {
    "p": "index.html",
-   "h": "5e210f554d5bb54180b1bc2d5126f5fbaff35c6b06bacc16f1a796237d77f362",
+   "h": "524b7a4b7a77ffe2b53e4641e5021857d2d98bfc1d6c83fe510ef7ff439315e8",
    "s": 436
   }
  ]
