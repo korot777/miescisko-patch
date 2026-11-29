@@ -1,9 +1,14 @@
 {
- "version": "0.11.6",
+ "version": "0.11.7",
  "shell": 1,
- "notes": "v0.11.6: mocniejsze klątwy, Ciemność ogranicza widzenie, 2 nowe klątwy",
- "date": "2026-11-29T13:32:37.362Z",
+ "notes": "Nowa oprawa 17 map, postaci, bossow, przedmiotow, broni, HUD-u i wydarzen.",
+ "date": "2026-11-29T13:41:58.633Z",
  "files": [
+  {
+   "p": "assets/art_eryk-DXb43UTK.png",
+   "h": "d702e87ac325dec1f1fe3c65c13e9a59f6558d5123579b2ba34ac31e7cd0bc0c",
+   "s": 515503
+  },
   {
    "p": "assets/face_eryk_menu-FOP-39_6.jpg",
    "h": "36628c5c1e39a17d5d4d61ea69a1d17f28ea293f28701c9d333d0b1a9b86606d",
@@ -15,14 +20,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-C3uDQFug.js",
-   "h": "766a8ba2f2cb04e9801a627e42e19a62dee71bf290828895d474e84ce18fa580",
-   "s": 642016
+   "p": "assets/index-BuJo2oKa.css",
+   "h": "b4cdd2675cf597400af503d0dcdffb30523826e6f8c94918a52225b616f60615",
+   "s": 37429
   },
   {
-   "p": "assets/index-CrJJ96oT.css",
-   "h": "0be17485753c4f3064f6bfbc888472600cfa150df2792107182d1d7b653ed486",
-   "s": 31270
+   "p": "assets/index-CnvZG2_b.js",
+   "h": "2d7e2b4d830e4182f18d4bbffab67214aff3afcbc87744181c02bf2c1ca2a698",
+   "s": 655095
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -41,7 +46,7 @@
   },
   {
    "p": "index.html",
-   "h": "43225dac72363f4f67926ccb8e16e161be320612e015b8e1926a3900837f3b83",
+   "h": "15fe540b3099e64726b89624c287a97360b83c448ea5ad85b2458793c22a848e",
    "s": 436
   }
  ]
