@@ -1,8 +1,8 @@
 {
- "version": "0.11.8",
+ "version": "0.11.9",
  "shell": 1,
- "notes": "v0.11.8: unikalne efekty 52 przedmiotów, 20 Wielkich Kombinacji, obrażenia przedmiotów rosną z czasem",
- "date": "2026-11-29T15:15:22.409Z",
+ "notes": "v0.11.9: nowe postacie Robert i Igor",
+ "date": "2026-11-29T15:24:37.950Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -25,9 +25,9 @@
    "s": 37429
   },
   {
-   "p": "assets/index-C8txNmkJ.js",
-   "h": "7b47d4228aad45ad110594c7ab4a618b8ac2793d3a06ae51a4f92babefa10285",
-   "s": 675724
+   "p": "assets/index-COsvT7oK.js",
+   "h": "67432f1654587b6ba247de5f2aa0e467d6749fde2dc58ed8869c6ae2d366d67b",
+   "s": 684983
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -46,7 +46,7 @@
   },
   {
    "p": "index.html",
-   "h": "d4b861a69673c98ca289e0367202d0f6da02a051959a395a760a70b8ca540bf9",
+   "h": "7055d5cbd25c1d6d23ad0bd029f549d8002c1723993de97420e38ee8c23a6e3f",
    "s": 436
   }
  ]
