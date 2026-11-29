@@ -1,8 +1,8 @@
 {
- "version": "0.11.2",
+ "version": "0.11.3",
  "shell": 1,
- "notes": "v0.11.2: Skrzynia Ewolucji, mniej złota i skrzyń, wybór 1 z 2 w skarbcach, przedmioty z wydarzeń, 16 nowych modyfikatorów broni",
- "date": "2026-11-29T03:45:00.656Z",
+ "notes": "v0.11.3: podpowiedzi po najechaniu myszką na przedmioty i efekty, augmenty na HUD",
+ "date": "2026-11-29T04:10:00.904Z",
  "files": [
   {
    "p": "assets/face_eryk_menu-FOP-39_6.jpg",
@@ -15,14 +15,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BfXmMIh0.css",
-   "h": "b63761cdd57d510a328fb5833ee122b341f7d1cc987b77372ef7ae1e865412da",
-   "s": 30713
+   "p": "assets/index-CYLs-Mq2.css",
+   "h": "691964e704a9480e40c4cb549e970d9a93cf489c54dabb475427f2268fdec657",
+   "s": 31029
   },
   {
-   "p": "assets/index-tBj6dm2d.js",
-   "h": "1cbf297de03efe8148aae158739b8f4cc0e89c42aee7e10b8f7fca7486040f31",
-   "s": 631974
+   "p": "assets/index-D8qyPrZE.js",
+   "h": "eb6a14a120d5c2c03972816367b675e85730856d49c1b7ef3dedf4f36b166110",
+   "s": 636687
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -41,7 +41,7 @@
   },
   {
    "p": "index.html",
-   "h": "b0e50fdba9813f73548d6006bf18fc7f1749ebc8acb1347e76fab1b2d9adcec9",
+   "h": "8d85f5ff6bcf0bd331e789235245c1745ee61452eb678218d224bf97c2753b54",
    "s": 436
   }
  ]
