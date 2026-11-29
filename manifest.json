@@ -1,8 +1,8 @@
 {
- "version": "0.11.7",
+ "version": "0.11.8",
  "shell": 1,
- "notes": "Nowa oprawa 17 map, postaci, bossow, przedmiotow, broni, HUD-u i wydarzen.",
- "date": "2026-11-29T13:41:58.633Z",
+ "notes": "v0.11.8: unikalne efekty 52 przedmiotów, 20 Wielkich Kombinacji, obrażenia przedmiotów rosną z czasem",
+ "date": "2026-11-29T15:15:22.409Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -25,9 +25,9 @@
    "s": 37429
   },
   {
-   "p": "assets/index-CnvZG2_b.js",
-   "h": "2d7e2b4d830e4182f18d4bbffab67214aff3afcbc87744181c02bf2c1ca2a698",
-   "s": 655095
+   "p": "assets/index-C8txNmkJ.js",
+   "h": "7b47d4228aad45ad110594c7ab4a618b8ac2793d3a06ae51a4f92babefa10285",
+   "s": 675724
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -46,7 +46,7 @@
   },
   {
    "p": "index.html",
-   "h": "15fe540b3099e64726b89624c287a97360b83c448ea5ad85b2458793c22a848e",
+   "h": "d4b861a69673c98ca289e0367202d0f6da02a051959a395a760a70b8ca540bf9",
    "s": 436
   }
  ]
