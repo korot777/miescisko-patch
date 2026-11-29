@@ -1,0 +1,48 @@
+{
+ "version": "0.11.0",
+ "shell": 1,
+ "notes": "v0.11.0: Kupiec, klucze, modyfikatory broni, nowe augmenty i miejsca na mapie",
+ "date": "2026-11-29T03:02:15.479Z",
+ "files": [
+  {
+   "p": "assets/face_eryk_menu-FOP-39_6.jpg",
+   "h": "36628c5c1e39a17d5d4d61ea69a1d17f28ea293f28701c9d333d0b1a9b86606d",
+   "s": 14407
+  },
+  {
+   "p": "assets/face_korot_menu-B1eGeQw5.jpg",
+   "h": "e35cd970012b850bb16018c563c70c74c2db83683d39725260c5249e327c359e",
+   "s": 20074
+  },
+  {
+   "p": "assets/index-BTHQZDfy.js",
+   "h": "03cba155f21ce01d856b549a45eaeba0f582f99c2b4c2cc94daa67b1d1a0cc80",
+   "s": 619408
+  },
+  {
+   "p": "assets/index-CHGFMDPh.css",
+   "h": "2d1ed57e468c9196bb77de92dfc91acb0933a3c26c8a8d3cfd3bed30b1b2bc07",
+   "s": 30620
+  },
+  {
+   "p": "assets/kasper-DPKXIUOV.mp3",
+   "h": "698add66ec021826af796b3ee63ed503b48eb4c23651226772e5605eab64d58f",
+   "s": 1772085
+  },
+  {
+   "p": "assets/menu-WKQTyzIC.mp3",
+   "h": "757731e038da5d9cf82f72467b805a5ffd598b8c490059e72b5b6f025a34b697",
+   "s": 2882082
+  },
+  {
+   "p": "assets/miescisko_bg-pkjy9pts.jpg",
+   "h": "0cf73169a7402899966a863e2e2ea10588cbcd15e4f5c035256529d514392ae1",
+   "s": 562965
+  },
+  {
+   "p": "index.html",
+   "h": "2d2b28fa0caee0f47c126386be44de35a320e65c030e9eccffd32922ed000bec",
+   "s": 436
+  }
+ ]
+}
