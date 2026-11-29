@@ -1,8 +1,8 @@
 {
- "version": "0.11.14",
+ "version": "0.11.15",
  "shell": 1,
- "notes": "Dogrywka mocy po 15:00 w Bez Końca: skarbce, Pokoje Wyzwań, częstszy Kupiec, augmenty co 10 poziomów, więcej klątw.",
- "date": "2026-11-29T17:30:32.115Z",
+ "notes": "Skarbce: krąg z wyborem 1 z 2; 20 nowych przedmiotów i 5 kombinacji.",
+ "date": "2026-11-29T18:23:22.647Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -20,14 +20,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-Be1-qFCh.js",
-   "h": "e35e39bbaf22ae50d5f3264ce29a2c360103d9e27aeb3223c5b46d7218b2ff7f",
-   "s": 693235
-  },
-  {
    "p": "assets/index-BuJo2oKa.css",
    "h": "b4cdd2675cf597400af503d0dcdffb30523826e6f8c94918a52225b616f60615",
    "s": 37429
+  },
+  {
+   "p": "assets/index-CjlAMd46.js",
+   "h": "114b652c55c4ea1f5819344e1ad7158bd95ae8d0a1a682608a7c0c55cd164c20",
+   "s": 708132
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -46,7 +46,7 @@
   },
   {
    "p": "index.html",
-   "h": "1fdce851081834bd51cbaf7fbb9fadf2608fb7201fa2613e4bcf45efefe75d8f",
+   "h": "f5ae055ab4bb9bce520098a65199f52610f020d730a0cbfa612e59207655046f",
    "s": 436
   }
  ]
