@@ -1,8 +1,8 @@
 {
- "version": "0.11.3",
+ "version": "0.11.4",
  "shell": 1,
- "notes": "v0.11.3: podpowiedzi po najechaniu myszką na przedmioty i efekty, augmenty na HUD",
- "date": "2026-11-29T04:10:00.904Z",
+ "notes": "v0.11.4: spokojniejszy start, mniej wrogów przez pierwsze 5 minut",
+ "date": "2026-11-29T12:02:09.241Z",
  "files": [
   {
    "p": "assets/face_eryk_menu-FOP-39_6.jpg",
@@ -15,14 +15,14 @@
    "s": 20074
   },
   {
+   "p": "assets/index-Brk9O_sI.js",
+   "h": "fe5202e336b1c7db7e2b3c37ace674f5c5e0e2b793d0498ae378dbf877997147",
+   "s": 636789
+  },
+  {
    "p": "assets/index-CYLs-Mq2.css",
    "h": "691964e704a9480e40c4cb549e970d9a93cf489c54dabb475427f2268fdec657",
    "s": 31029
-  },
-  {
-   "p": "assets/index-D8qyPrZE.js",
-   "h": "eb6a14a120d5c2c03972816367b675e85730856d49c1b7ef3dedf4f36b166110",
-   "s": 636687
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -41,7 +41,7 @@
   },
   {
    "p": "index.html",
-   "h": "8d85f5ff6bcf0bd331e789235245c1745ee61452eb678218d224bf97c2753b54",
+   "h": "4b13f57ca9dc7f2e7c0e1ab19af648352a5da716be9c135f2c1b410bda830335",
    "s": 436
   }
  ]
