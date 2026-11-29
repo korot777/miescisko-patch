@@ -1,8 +1,8 @@
 {
- "version": "0.11.1",
+ "version": "0.11.2",
  "shell": 1,
- "notes": "v0.11.1: wolniejsze poziomy, Limit Break od 10:00, rzadsze legendy, 12 nowych augmentów, droższy Kupiec",
- "date": "2026-11-29T03:24:48.024Z",
+ "notes": "v0.11.2: Skrzynia Ewolucji, mniej złota i skrzyń, wybór 1 z 2 w skarbcach, przedmioty z wydarzeń, 16 nowych modyfikatorów broni",
+ "date": "2026-11-29T03:45:00.656Z",
  "files": [
   {
    "p": "assets/face_eryk_menu-FOP-39_6.jpg",
@@ -15,14 +15,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-B8hJF8ie.js",
-   "h": "d088fcef37f782db5ab15bf5514f5441cc1c80f9b38de1a5264b432575521bf8",
-   "s": 624036
+   "p": "assets/index-BfXmMIh0.css",
+   "h": "b63761cdd57d510a328fb5833ee122b341f7d1cc987b77372ef7ae1e865412da",
+   "s": 30713
   },
   {
-   "p": "assets/index-CHGFMDPh.css",
-   "h": "2d1ed57e468c9196bb77de92dfc91acb0933a3c26c8a8d3cfd3bed30b1b2bc07",
-   "s": 30620
+   "p": "assets/index-tBj6dm2d.js",
+   "h": "1cbf297de03efe8148aae158739b8f4cc0e89c42aee7e10b8f7fca7486040f31",
+   "s": 631974
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -41,7 +41,7 @@
   },
   {
    "p": "index.html",
-   "h": "2f0807960ebfe9ce962f0faf21164c1e455150c095e7b039a464546030949851",
+   "h": "b0e50fdba9813f73548d6006bf18fc7f1749ebc8acb1347e76fab1b2d9adcec9",
    "s": 436
   }
  ]
