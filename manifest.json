@@ -1,8 +1,8 @@
 {
- "version": "0.12.4",
+ "version": "0.12.5",
  "shell": 1,
- "notes": "Starka rzuca CV",
- "date": "2026-11-29T21:33:54.629Z",
+ "notes": "Telefon pobiera łatki z GitHuba",
+ "date": "2026-11-29T22:46:22.157Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -120,14 +120,14 @@
    "s": 20074
   },
   {
+   "p": "assets/index-B7tLENig.js",
+   "h": "e4317b39d7d1bff31e9fc8b335bb3c1c500cd20d24aadb33dc46efb5e237c4e4",
+   "s": 763295
+  },
+  {
    "p": "assets/index-D8ip7ZBu.css",
    "h": "babee9b6553be2611b62f3287bc96c6a9cfae827c7688c89e558c90922bf61c2",
    "s": 38649
-  },
-  {
-   "p": "assets/index-PSU0xnZK.js",
-   "h": "a5b696f99ec0cf68f0bd3167dda526e640320de4f1a194944fcf7524324a3947",
-   "s": 758690
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -145,18 +145,23 @@
    "s": 562965
   },
   {
-   "p": "assets/web-BoVa3b7L.js",
-   "h": "53bca117cdba25d1f9ed816202e044b31d0455f3473777bc799b668ed3c37f23",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DJd5U6XI.js",
-   "h": "b12e56047c227141abb7110a8f45d880d318ab8ff2b59d2c6cc6ff1266feebdd",
+   "p": "assets/web-BGqqMnzw.js",
+   "h": "47a8e0038ad37d0cc2d98c88723445e12f415ae399d844dcf8be1bdc4e505c8d",
    "s": 842
   },
   {
+   "p": "assets/web-CN9c0Pex.js",
+   "h": "4d3c481c51c6ee372a884ebb80a73d5a88ef9a87b311bc00afad7770345830bd",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-DUhULfWh.js",
+   "h": "fb7bdd491161db8c5e0783eac366585666dc41937cca6d6a140307c5e69081e7",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "8e0e8f8e14a75361124df89c3c5c9804c5e32a78adbca7062391790260c06e86",
+   "h": "5273faef147bc9457b9b3ea76424d4b2bfe2c4ead544ba47772214b6657812e2",
    "s": 493
   }
  ]
