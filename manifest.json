@@ -1,8 +1,8 @@
 {
- "version": "0.11.18",
+ "version": "0.11.20",
  "shell": 1,
- "notes": "Nowa grafika (0.11.17), naprawa brakujących kryształów XP w długich runach, widoczność broni do 0%.",
- "date": "2026-11-29T19:19:30.903Z",
+ "notes": "Grafika z 0.11.19 i większe postacie.",
+ "date": "2026-11-29T19:44:26.093Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -120,14 +120,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BM-b7WL6.js",
-   "h": "a5e498f85ff422c02867a795aefd7b4d6f9f379ddce6a486e7e42bc52eb9f161",
-   "s": 715625
-  },
-  {
    "p": "assets/index-BuJo2oKa.css",
    "h": "b4cdd2675cf597400af503d0dcdffb30523826e6f8c94918a52225b616f60615",
    "s": 37429
+  },
+  {
+   "p": "assets/index-ByIALct6.js",
+   "h": "6986bbd4eccdfe23fcf67cb2196cde8b0a544cca65d79035fb32b48f518a7b8e",
+   "s": 739821
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -146,7 +146,7 @@
   },
   {
    "p": "index.html",
-   "h": "9804499308f0cae3ebf6da12af0028cc4d0b365a1783e9d6e2462f364e98c5cc",
+   "h": "240d8d240f9db4835cbc5d12e8381f8be4920c69663773d17fd73b320c96ea9c",
    "s": 436
   }
  ]
