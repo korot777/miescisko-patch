@@ -1,8 +1,8 @@
 {
- "version": "0.12.13",
+ "version": "0.12.14",
  "shell": 1,
- "notes": "Kettlebell i Kolczuga (obrażenia od HP i pancerza), Limit Break znika, gdy daje <1%, Tarcza z Trofeów z cooldownem, bez limitu poziomu postaci",
- "date": "2026-11-30T01:48:19.943Z",
+ "notes": "Mocniejsze Karty Losu (obrażenia rosną z HP wrogów), 9 nowych kart, ciemniejsza noc",
+ "date": "2026-11-30T01:57:34.029Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -125,9 +125,9 @@
    "s": 46512
   },
   {
-   "p": "assets/index-tXCcYSU8.js",
-   "h": "9c4bf20480f039abdbe02757451d505f43218bb6a225c43c7b5c0572c2154803",
-   "s": 786346
+   "p": "assets/index-DkVhxmIm.js",
+   "h": "d7d493fc589274893625e11a976cb1ef2d1c8d90593348c7395e0393eac3b9c1",
+   "s": 788949
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -430,23 +430,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-CJ8SQBi3.js",
-   "h": "313ec3a8d9121f5c119ad315af5aa431af1a1846e037db058d82810fc1a06b4f",
+   "p": "assets/web-BYpT4rsJ.js",
+   "h": "bf7b92e3e26885586bda2e9861e61ae2673169fd78bb317e07c7efd7ec44410e",
    "s": 842
   },
   {
-   "p": "assets/web-DZgpyLKK.js",
-   "h": "505b33246e732cf90e51e5d191753d9c82c496570763ff96c23609a5371e5c65",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DalFBsU_.js",
-   "h": "c57e25e0f693f364fe812124b9ceb8cfb79785240e71b459697f20dc169f12af",
+   "p": "assets/web-FofLnle3.js",
+   "h": "a0a0e6da97ba98b9af37a5fb3f2defc6f4e9b7f9eea9926265723fc4f34c4268",
    "s": 8672
   },
   {
+   "p": "assets/web-v8u8rz54.js",
+   "h": "4a54ced239e1d9429e6b35597b477d42d289fb2ea8c4f66a2750d2aa5b100312",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "6fc0552e58a6eae3a95a62310b6393e3bb55febb47f3427739dd2afcb3d5865c",
+   "h": "2022fa16d8d843a74e1e6b8d1a81ab151fbb53822772d114eab8a1366caa72d3",
    "s": 493
   }
  ]
