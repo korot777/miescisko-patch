@@ -1,8 +1,8 @@
 {
- "version": "0.12.15",
+ "version": "0.12.16",
  "shell": 1,
- "notes": "Przedmioty aktywne z minimalnym czasem ładowania (koniec nieśmiertelności z Telefonem i Runą Teleportacji)",
- "date": "2026-11-30T02:16:01.741Z",
+ "notes": "Przeklęte przedmioty (szansa rośnie z klątwami), okienko z legendarnym augmentem",
+ "date": "2026-11-30T02:37:04.944Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -125,9 +125,9 @@
    "s": 46512
   },
   {
-   "p": "assets/index-BjWh-4eH.js",
-   "h": "e8834c0f2c639d0c7819d7bd41960a8b875c86376aa5c5aa53a38a64c4ebc21a",
-   "s": 789189
+   "p": "assets/index-DHS7E9Rd.js",
+   "h": "c0dc68bda25ac38c95dce03253977a17bec6d7c6c24571546a8d5717333cafb4",
+   "s": 794588
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -430,23 +430,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-B9Y9O3dK.js",
-   "h": "e09d30d2ced092268a1814f3402f4cc2edb9bad538648e5049378bb395eea7e1",
+   "p": "assets/web-BLUZomZU.js",
+   "h": "006d00334e9f8eceeb51d210852bbb3044545738d1e00b6936b9b86bae35ae95",
    "s": 8672
   },
   {
-   "p": "assets/web-CqRXBzME.js",
-   "h": "644853882e121aefc52829cdc45c7597fae82bb1cc97c4b47c57ed716daa6cfe",
-   "s": 842
-  },
-  {
-   "p": "assets/web-zgjmsStn.js",
-   "h": "1680dec7bb3096a524ba44588c9703aafa29fbfe01339331ea26c07ed916bfe9",
+   "p": "assets/web-CAGpHfqe.js",
+   "h": "ff5d7c096a30e35ef5b7e3d043270196bbf175d38489518da8cf3845f8f8ca4f",
    "s": 1245
   },
   {
+   "p": "assets/web-DepsYCkJ.js",
+   "h": "1620cd6b8a31ddccbf9bfdc8cca14e1532b6d390dd845e39951901ae33eda415",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "10875085d252c8f8f7affd3343a550112514f2e832679389fa7855f12b6b8ed2",
+   "h": "80780722fb3e6d70227683eea6b22d9231ba561580f480c785b7a75d0fe25bad",
    "s": 493
   }
  ]
