@@ -1,8 +1,8 @@
 {
- "version": "0.12.30",
+ "version": "0.12.31",
  "shell": 1,
- "notes": "Wycofanie zmian strzałek z 0.12.29 (jak w 0.12.28)",
- "date": "2026-11-30T18:43:02.095Z",
+ "notes": "Krok i oddech postaci. Indywidualne modele 47 bossów, nowe sylwetki Lewangolskiego i Bukmachera.",
+ "date": "2026-11-30T21:52:54.628611+00:00",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -105,6 +105,16 @@
    "s": 11406
   },
   {
+   "p": "assets/enemy_boss_golab-G9DNNQsB.png",
+   "h": "b3b053e7f703aca315227df33a282faa8906a3918b3964701f5d0183cf9b5334",
+   "s": 18894
+  },
+  {
+   "p": "assets/enemy_boss_kanar-BnirpEOQ.png",
+   "h": "a61f92e5c233732679b9cc5df6bb3eaf2c3cb57eb76ea62cd7a3b8950482db01",
+   "s": 18335
+  },
+  {
    "p": "assets/face_eryk_menu-FOP-39_6.jpg",
    "h": "36628c5c1e39a17d5d4d61ea69a1d17f28ea293f28701c9d333d0b1a9b86606d",
    "s": 14407
@@ -115,14 +125,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BpPA-Z6c.js",
-   "h": "b779ff24890a73782c9d6dfe9f48879ffbe1dcd1754f87d608a79a7b7edba01f",
-   "s": 835310
-  },
-  {
    "p": "assets/index-Bw_kKvbM.css",
    "h": "a32eccebf5dd88b102293c2f13bf561f9b36ae8c0d167edd41a0f6c29e1a6a6d",
    "s": 47076
+  },
+  {
+   "p": "assets/index-DQFsh4zk.js",
+   "h": "cfa30ed7abb0dc82e51681bfb480509d25cefc834a259d442137832364161ea5",
+   "s": 829605
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -525,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-C-irlcVj.js",
-   "h": "0dc6f34df4ec1bf1f0f5769ef1a26673ecaeec7529a8ee746eead7aa78302af4",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DF-wU0F8.js",
-   "h": "a2e7e30f9a59478ec77339e5fb89f9075a93c67f1a3c8451545d83b27a447f28",
+   "p": "assets/web-CD36oFKX.js",
+   "h": "de3888984023983e37f69a8b8fd8cb69e62d19b8d18d819fd41f15b96cdef94b",
    "s": 8672
   },
   {
-   "p": "assets/web-kKz0znjd.js",
-   "h": "bc5b1267b61882b74a5da815b04fce0ad2a1ab68f51a0e99631ba496fc108ea4",
+   "p": "assets/web-DZFmikJQ.js",
+   "h": "7896738f543d3c2115e380285465aa5ee9ad3cb1704240b682278d306ef70a01",
    "s": 1245
   },
   {
+   "p": "assets/web-DlaoJuMf.js",
+   "h": "1614a72ca7d3f4df29941569522bcab9a8fed493df29ce249ecf8f2cc45cdc2c",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "cf66c21ae13bef01dd60cbe7e36673693e9fb201a3ee0ab03f973b06150fc421",
+   "h": "722ec5258edad1e72e3310900f3681601490e797f232c18f50946eda92d323d4",
    "s": 493
   }
  ]
