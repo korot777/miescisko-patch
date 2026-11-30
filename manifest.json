@@ -1,8 +1,8 @@
 {
- "version": "0.12.9",
+ "version": "0.12.10",
  "shell": 1,
- "notes": "Ranga maestrii na kole postaci",
- "date": "2026-11-30T00:39:38.017Z",
+ "notes": "Maestria: rosnący efekt obwódki",
+ "date": "2026-11-30T00:41:44.088Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -120,14 +120,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-CtsJ7y1H.css",
-   "h": "17b8c5f39175cda5a9c67900d2e03af8a31af7cf328f085505decc7cd7b63e8f",
-   "s": 45232
+   "p": "assets/index--w_lD_Np.css",
+   "h": "f90127930f0bd19e6f0bae136d5427c55aa247c5acdc41f6242e54d200d654a8",
+   "s": 46512
   },
   {
-   "p": "assets/index-JCMh-16s.js",
-   "h": "f378e4a0e23ffe4c634ff818b8ab211ac95e3a3145fc4cab7f9082aaf53ed323",
-   "s": 779102
+   "p": "assets/index-XyKIJUfB.js",
+   "h": "8cdf0478480e040b4c046cdfa00553ab21dc0836c516723921544e8865d692e9",
+   "s": 779021
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -430,23 +430,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-B19gWzO2.js",
-   "h": "ef7fedfd526071aa434245d0bfc24306195afae6d9215c497fec56347dfe115a",
+   "p": "assets/web-CgZnJiJ7.js",
+   "h": "59fcd12c89453afbad03e7723cad4fb22d3f37df7cd898c0cc72b8410f9d1c7a",
    "s": 8672
   },
   {
-   "p": "assets/web-Bib1sRFj.js",
-   "h": "9d9afe57fa5ab63c2a7567ad38ae799a2204f5c846b35a4612b3a2d1afbb24a5",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DJi6JDCo.js",
-   "h": "2735956abb9c3214ac12b8ed88afe6b4315adc1165e7e1ea2bdc693e5f6cef3a",
+   "p": "assets/web-D4NvmtiI.js",
+   "h": "63f48b99d87a56afb0c53a88416f331c64787f7a54d89d7efd044e62ce6fcc7b",
    "s": 1245
   },
   {
+   "p": "assets/web-eoxS4CYp.js",
+   "h": "d196cea1dc17c2be4db3f1262a37eed4900dabab791af92ccab24546fa764e4f",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "48b3b860e2adfee8b63e0cf1e1fc639b40b73df8dfd5951192f8a77cb1280ae4",
+   "h": "db327bc20df2b12db5a43c08aac600eb25135acc1b8197c1d4d198e350834b67",
    "s": 493
   }
  ]
