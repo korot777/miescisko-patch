@@ -1,8 +1,8 @@
 {
- "version": "0.12.12",
+ "version": "0.12.13",
  "shell": 1,
- "notes": "Limit poziomów postaci (60), nowa Kostka Losu, Zbroja Strażnika -35% zamiast limitu 5 obrażeń",
- "date": "2026-11-30T01:36:38.953Z",
+ "notes": "Kettlebell i Kolczuga (obrażenia od HP i pancerza), Limit Break znika, gdy daje <1%, Tarcza z Trofeów z cooldownem, bez limitu poziomu postaci",
+ "date": "2026-11-30T01:48:19.943Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -125,9 +125,9 @@
    "s": 46512
   },
   {
-   "p": "assets/index-D_krKFvm.js",
-   "h": "7d8d9e21a951145f42546e6fb318836979dbda7f9517f43274c2baf343afa7a3",
-   "s": 784806
+   "p": "assets/index-tXCcYSU8.js",
+   "h": "9c4bf20480f039abdbe02757451d505f43218bb6a225c43c7b5c0572c2154803",
+   "s": 786346
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -430,23 +430,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BMbCUHWz.js",
-   "h": "dde542d8f49ddb40c5a058ee881b0ad95fd60cc4786d016f884354c674789e5d",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-BitqphV6.js",
-   "h": "a2e8e612fa77aee73aee3813da361013dfd0ba1b73d129f5dbf4e2b2c6882683",
+   "p": "assets/web-CJ8SQBi3.js",
+   "h": "313ec3a8d9121f5c119ad315af5aa431af1a1846e037db058d82810fc1a06b4f",
    "s": 842
   },
   {
-   "p": "assets/web-CKYfiJOs.js",
-   "h": "5cc36b00ece1aaad87115edb13cc29c3fa5174e449050df6cd3c6dfe2a590414",
+   "p": "assets/web-DZgpyLKK.js",
+   "h": "505b33246e732cf90e51e5d191753d9c82c496570763ff96c23609a5371e5c65",
    "s": 1245
   },
   {
+   "p": "assets/web-DalFBsU_.js",
+   "h": "c57e25e0f693f364fe812124b9ceb8cfb79785240e71b459697f20dc169f12af",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "bc0cbc24b5bf535176efe54950f32b571bcc49b369af1815f29234711b1ef704",
+   "h": "6fc0552e58a6eae3a95a62310b6393e3bb55febb47f3427739dd2afcb3d5865c",
    "s": 493
   }
  ]
