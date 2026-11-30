@@ -1,8 +1,8 @@
 {
- "version": "0.12.29",
+ "version": "0.12.30",
  "shell": 1,
- "notes": "Strzałki do wszystkich miejsc na mapie (skarbce, automaty, studnie, ołtarze, kapliczki)",
- "date": "2026-11-30T18:41:13.252Z",
+ "notes": "Wycofanie zmian strzałek z 0.12.29 (jak w 0.12.28)",
+ "date": "2026-11-30T18:43:02.095Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -115,14 +115,14 @@
    "s": 20074
   },
   {
+   "p": "assets/index-BpPA-Z6c.js",
+   "h": "b779ff24890a73782c9d6dfe9f48879ffbe1dcd1754f87d608a79a7b7edba01f",
+   "s": 835310
+  },
+  {
    "p": "assets/index-Bw_kKvbM.css",
    "h": "a32eccebf5dd88b102293c2f13bf561f9b36ae8c0d167edd41a0f6c29e1a6a6d",
    "s": 47076
-  },
-  {
-   "p": "assets/index-D_3oAhO0.js",
-   "h": "ec62de0486219ad6e1c2c3f23054ced38da021df355a84dc07af7b9b01ca60ce",
-   "s": 835302
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -525,23 +525,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-Cjj_hP8U.js",
-   "h": "ca62695bf3c459604dcdcdfa436c9e740950c489c35c16a420ef1b89eb7c170c",
+   "p": "assets/web-C-irlcVj.js",
+   "h": "0dc6f34df4ec1bf1f0f5769ef1a26673ecaeec7529a8ee746eead7aa78302af4",
    "s": 842
   },
   {
-   "p": "assets/web-DA51b17B.js",
-   "h": "62edb76fb4c35d682a4d8931fef6edf7074827ea86c48e1c6dee4512535227bc",
+   "p": "assets/web-DF-wU0F8.js",
+   "h": "a2e7e30f9a59478ec77339e5fb89f9075a93c67f1a3c8451545d83b27a447f28",
    "s": 8672
   },
   {
-   "p": "assets/web-Jq-rDbCT.js",
-   "h": "0a6fff83198aa060cd1785ab5f73f3380166bbd677a2f53f5046930d14ebbbc4",
+   "p": "assets/web-kKz0znjd.js",
+   "h": "bc5b1267b61882b74a5da815b04fce0ad2a1ab68f51a0e99631ba496fc108ea4",
    "s": 1245
   },
   {
    "p": "index.html",
-   "h": "4fbf6c434592db32c50e87778f4f40d822c0cc607852762d39f741ce1b4a638d",
+   "h": "cf66c21ae13bef01dd60cbe7e36673693e9fb201a3ee0ab03f973b06150fc421",
    "s": 493
   }
  ]
