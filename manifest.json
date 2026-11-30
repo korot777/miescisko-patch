@@ -1,8 +1,8 @@
 {
- "version": "0.12.7",
+ "version": "0.12.8",
  "shell": 1,
- "notes": "Nowe skórki z efektami, Limit Break bez HP wrogów, koło postaci",
- "date": "2026-11-30T00:09:18.048Z",
+ "notes": "Telefon: poprawiony ekran wyboru postaci",
+ "date": "2026-11-30T00:24:52.822Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -120,14 +120,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-Chjmobns.js",
-   "h": "8baddfd18513eec1e921b659b2e518bcbe247681aeea01459e367e4a39cddb95",
-   "s": 778965
+   "p": "assets/index-Bc_fS0Se.js",
+   "h": "274d8c231fceaf028ce995cc312181e1c10d481f08093d159219b33389d8ad37",
+   "s": 778946
   },
   {
-   "p": "assets/index-DBYABa96.css",
-   "h": "f50ab4ce2313a207afabfbc63820130ec9b6a38bbf83761c876bc77cb796675c",
-   "s": 43257
+   "p": "assets/index-aVCMgVwn.css",
+   "h": "603818e6cacdae767a0dfe57abe59da51ae530abbb95d96c15c0406750974f5e",
+   "s": 44309
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -430,23 +430,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-Aifv_mcZ.js",
-   "h": "d7e91444acc58cbe7e2b3baf39685eea9cc2892e77480ce1faf1c901364e623b",
-   "s": 842
-  },
-  {
-   "p": "assets/web-C4y-kki5.js",
-   "h": "6b656182a194369631ed28bf2b18ab5d2b87218e17c0fa369eefe7892c13a96f",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DudRkAeL.js",
-   "h": "42fd57ae0955a0eeaf5dadfe5257a4ba88dd8cd85307bfd059044c9082e9c9f3",
+   "p": "assets/web-CLcw8lQk.js",
+   "h": "8416174fdba9b99900734a1e4c03daf8c2bc52c4c65f7ee33699b54213768576",
    "s": 8672
   },
   {
+   "p": "assets/web-CclUOPu8.js",
+   "h": "413752257fe369bd4ce533672176d814fe7e9848d29abd52ac4f1d217473d9c0",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-nZ929IWq.js",
+   "h": "b9835587a0474aca1b7ec1778ad116e18b5f8f34c34b8d54eff50f313a6994cb",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "6f3282362448246ca8e6aa3a58d4c1f350fb0cb6c19287a9a7769790a5899fb8",
+   "h": "cbb722cc7c801c9f591ff6ea8e22bd3d6dcb461e0563ba252ac2e87fba91302e",
    "s": 493
   }
  ]
