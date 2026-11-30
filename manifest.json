@@ -1,8 +1,8 @@
 {
- "version": "0.12.22",
+ "version": "0.12.23",
  "shell": 1,
- "notes": "Większe postacie, skórki maestrii, warianty Kaspera, ranking Archolos, szybki restart i balans.",
- "date": "2026-11-30T16:23:20.766178+00:00",
+ "notes": "Nowe sprite’y 19 skórek za Złotą maestrię, wariant wilkołaka Igora i wzmocnione premie.",
+ "date": "2026-11-30T16:51:43.759174+00:00",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -115,14 +115,14 @@
    "s": 20074
   },
   {
+   "p": "assets/index-B6YvJVal.js",
+   "h": "4056c185800912bf62a00cbb40bc9d393c8dabc88b5a935ef7fac23a62a304b3",
+   "s": 826988
+  },
+  {
    "p": "assets/index-CCos4nFL.css",
    "h": "a7070ec984e046598cb210a6c2a77712eea8079108ffd1cdcae156092befc9c3",
    "s": 46978
-  },
-  {
-   "p": "assets/index-Jr0bjpb_.js",
-   "h": "3825e128a8a445a4602e3e06cbcdd060a819574b1151cb6ea28782c20ea1c72e",
-   "s": 826152
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -345,6 +345,106 @@
    "s": 14154
   },
   {
+   "p": "assets/skin_gold_adam-htzIXMLS.png",
+   "h": "4975735f81e80bf1fa65fa59971a6f64df7effe736dd3983dddd689f4aa37ff7",
+   "s": 15444
+  },
+  {
+   "p": "assets/skin_gold_agnieszka-BIMW4BIR.png",
+   "h": "d8a9466566e1ce4c1e0a0906758a592c4a985c5632bd8aea72b3357daf8f7e3d",
+   "s": 15365
+  },
+  {
+   "p": "assets/skin_gold_eryk-CUcQIUz3.png",
+   "h": "44065cda3614f8211ba365c55b833ad31411a3750eae8f82c3f53f67b939d593",
+   "s": 13116
+  },
+  {
+   "p": "assets/skin_gold_igor-D_qNURzG.png",
+   "h": "131eb8dde2be6a7910a3a74f48ff80d0d91e696f6329338c80776fb359997ded",
+   "s": 12580
+  },
+  {
+   "p": "assets/skin_gold_igor_wilk-HHWEV0Oh.png",
+   "h": "990143a0a226e28dab761a676095275271cc4e4531f250400483281db9a622f2",
+   "s": 14044
+  },
+  {
+   "p": "assets/skin_gold_juras-DiN7lnWV.png",
+   "h": "f0609e141d7255bd29e074bae6cb92ec51c71137dd1b9b142f47ae461e466041",
+   "s": 12630
+  },
+  {
+   "p": "assets/skin_gold_kanek-BePEIOxF.png",
+   "h": "8b9747982397fc125d99be18651b9cefe2fb1bab4a118459da897eb4ef95c439",
+   "s": 13911
+  },
+  {
+   "p": "assets/skin_gold_karol-Dz1RM02w.png",
+   "h": "99ee9d51fe910d19930feb7936edbf6238cbe1872992675d964f0af21c984dd2",
+   "s": 14187
+  },
+  {
+   "p": "assets/skin_gold_klekotek-D4b7FUvp.png",
+   "h": "68ef5e74993ae8ee4c9e9c928b85117914f176dc1352c28eefda95f68bd2a8c4",
+   "s": 13094
+  },
+  {
+   "p": "assets/skin_gold_korot-C2Tjuq6x.png",
+   "h": "fae35fd50068ffdebf049266a15b25262ea522f6c2983a8dd623daaf8424ca0a",
+   "s": 13785
+  },
+  {
+   "p": "assets/skin_gold_kristov-B4nSZOGf.png",
+   "h": "a62f92fccea01431db29f99b8ab3a9ac3692b5ec65aa5873ebab552a54a2b6bd",
+   "s": 12563
+  },
+  {
+   "p": "assets/skin_gold_madzia-AgbckBW4.png",
+   "h": "7c07eb4e408b87b5c12ec43e97d63b469b24de1dbd81628bc763ba724dbe7761",
+   "s": 13608
+  },
+  {
+   "p": "assets/skin_gold_mati-D4ZN70jh.png",
+   "h": "9af4a58bc4717e904edcf4548d9bc43644e678e75f6c54e8cb78cea17db2d6cb",
+   "s": 13654
+  },
+  {
+   "p": "assets/skin_gold_mezi-DqkWU7L0.png",
+   "h": "5746865d7351aa11f4ddb845fadf44d556c6f2f242ac526ac86ec16491381aa5",
+   "s": 12755
+  },
+  {
+   "p": "assets/skin_gold_miazga-Cav0XwV7.png",
+   "h": "3520af9ce8e89e81eec72bcbd43e2c808fc9450f0c396aa24f2032ee51411f5b",
+   "s": 11068
+  },
+  {
+   "p": "assets/skin_gold_natalia-CEKm6cwY.png",
+   "h": "14ca10dd5453fefc2159dd0f926676754d564bcb8b7c9a0fc8206fddf0801594",
+   "s": 16442
+  },
+  {
+   "p": "assets/skin_gold_patrycja-C_KMv7Ly.png",
+   "h": "e4c249efdfcc1d9c4bf1af1c16fafd027de709195ef79b92f65b8caf33420c8d",
+   "s": 14584
+  },
+  {
+   "p": "assets/skin_gold_pawel-DzjcJP3U.png",
+   "h": "37ce0356b19dc168c5de60d73e821c8e759ff2ae1a4c08cd40d03a7f6495f03f",
+   "s": 11853
+  },
+  {
+   "p": "assets/skin_gold_potas-krLCTHsj.png",
+   "h": "afa33eb28bfa2784e2271658ff09993e4325bf8c49b359929d07b3c540a1089f",
+   "s": 10800
+  },
+  {
+   "p": "assets/skin_gold_robert-CmGNgZba.png",
+   "h": "6eda5aec90a5ecd39285672b22bf30c9c3743155dd93726ee59fcab013518c6f",
+   "s": 14925
+  },
+  {
    "p": "assets/skin_igor-BBCMhuIN.png",
    "h": "471b8f56f3ca44166cd93a42f24cb768df0b9edf36814e227ae683400f931653",
    "s": 11812
@@ -425,23 +525,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-9wX6VecH.js",
-   "h": "a541c9d9173ffc354a57d276b9c95cf61681353094dd32501af7bd61e626db7d",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DnGJCVai.js",
-   "h": "c4ff83b83e523966dd3f5e865cb55c0e2094e219f371d922491b3f3a70d7836e",
-   "s": 842
-  },
-  {
-   "p": "assets/web-Vblb3_s2.js",
-   "h": "0e4c7ea01f8855ba46ac5e1c2de8119d27d1523a70de8ef9c7f0be919ed8e924",
+   "p": "assets/web-DS1n5i67.js",
+   "h": "2e3f5d4dcca7b79e3dcd5d08a9bcdb22d6394c2e0bf95db9d3b38fa188c9f394",
    "s": 8672
   },
   {
+   "p": "assets/web-DX-zgJ44.js",
+   "h": "257cf801bea790967e5f8ca4a7a96c9f76d262ca040e961e2b2fbbc806743f69",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-HkdFMjZk.js",
+   "h": "e152521491449433ddea74beea861838a6eed2d2d82a807aeff335d23161e45d",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "bc0fa205608f385d12c0f2fc04308c5ff6b18017d8e9cc8b96f30e26b439230e",
+   "h": "acf1a28d70fd3dbd3be590e548b8c0e6fa23261b0686e40e6282c9ef9df336d4",
    "s": 493
   }
  ]
