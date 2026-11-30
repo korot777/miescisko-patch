@@ -1,8 +1,8 @@
 {
- "version": "0.12.28",
+ "version": "0.12.29",
  "shell": 1,
- "notes": "Licznik czasu gry w menu (jak na Steamie)",
- "date": "2026-11-30T18:22:25.790Z",
+ "notes": "Strzałki do wszystkich miejsc na mapie (skarbce, automaty, studnie, ołtarze, kapliczki)",
+ "date": "2026-11-30T18:41:13.252Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -120,9 +120,9 @@
    "s": 47076
   },
   {
-   "p": "assets/index-Cryf9DQ3.js",
-   "h": "7c3262adc22c44622db949cf7a15f73d612768b155c7ae9faea8a23d159ef5d1",
-   "s": 835310
+   "p": "assets/index-D_3oAhO0.js",
+   "h": "ec62de0486219ad6e1c2c3f23054ced38da021df355a84dc07af7b9b01ca60ce",
+   "s": 835302
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -525,23 +525,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BdofMHPS.js",
-   "h": "1852b1bcc6c328a3331505e780dbc4bfc00b09c1d3f5d849a3db2adf89b91c48",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-BqJeyXzm.js",
-   "h": "bda77594f099eff9b819c3f3ee4ef21ac069086657320d4b309c48ed593d32d6",
+   "p": "assets/web-Cjj_hP8U.js",
+   "h": "ca62695bf3c459604dcdcdfa436c9e740950c489c35c16a420ef1b89eb7c170c",
    "s": 842
   },
   {
-   "p": "assets/web-DuFWPx42.js",
-   "h": "5e9c5856acfb62bfb3f0b350bb2c26f870516ecf5a1a02dedb9deead1bcbb1d9",
+   "p": "assets/web-DA51b17B.js",
+   "h": "62edb76fb4c35d682a4d8931fef6edf7074827ea86c48e1c6dee4512535227bc",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-Jq-rDbCT.js",
+   "h": "0a6fff83198aa060cd1785ab5f73f3380166bbd677a2f53f5046930d14ebbbc4",
    "s": 1245
   },
   {
    "p": "index.html",
-   "h": "3776cca396c7c94ea2bd2a4037c7f12bcf5490606b5a7deafffeb9b600ce337c",
+   "h": "4fbf6c434592db32c50e87778f4f40d822c0cc607852762d39f741ce1b4a638d",
    "s": 493
   }
  ]
