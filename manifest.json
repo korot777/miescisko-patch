@@ -1,14 +1,9 @@
 {
- "version": "0.12.18",
+ "version": "0.12.21",
  "shell": 1,
- "notes": "Przeklęte: Magnes bez dodatkowych wrogów, mocniejsze minusy Kiełbasy i Lupy",
- "date": "2026-11-30T02:49:11.572Z",
+ "notes": "47 nowych modeli bossów w pixel arcie. Pozy ostrzegawcze i animacje ataków we wszystkich trybach.",
+ "date": "2026-11-30T09:01:02.364Z",
  "files": [
-  {
-   "p": "assets/art_eryk-DXb43UTK.png",
-   "h": "d702e87ac325dec1f1fe3c65c13e9a59f6558d5123579b2ba34ac31e7cd0bc0c",
-   "s": 515503
-  },
   {
    "p": "assets/char_adam-19CNBOwN.png",
    "h": "3fa079ccf22013a9e42ceeb4de206908298552a48181cc66075f643dad29720e",
@@ -20,9 +15,19 @@
    "s": 14961
   },
   {
+   "p": "assets/char_eryk-Btwi_seq.png",
+   "h": "f2659d586b2ba107461075ec11a905a69b27559fcfd757e98244dceded6dc720",
+   "s": 14290
+  },
+  {
    "p": "assets/char_igor-B6FKYAgb.png",
    "h": "81f969eedbc0a2d0ab01aeff0103f2685791a063d4dd951222560505d2c0c6e4",
    "s": 13275
+  },
+  {
+   "p": "assets/char_igor_wilk-DMeIej-f.png",
+   "h": "8f639387ad680797e10f9e4c622f7fe5aa0bf010048d3df6fe6b13afc68b7e48",
+   "s": 14123
   },
   {
    "p": "assets/char_juras-IzT570YE.png",
@@ -100,16 +105,6 @@
    "s": 11406
   },
   {
-   "p": "assets/enemy_boss_golab-DTWAGduB.png",
-   "h": "f49e929acaffdb6aa48709078cae90758feffdf674b699802c27379ede5244ba",
-   "s": 19727
-  },
-  {
-   "p": "assets/enemy_boss_kanar-CLIvJ9wk.png",
-   "h": "e51779c942ca6d273d4e8c4ba5810df8c4f3bd7f8ae443b566d05fc45a795251",
-   "s": 21101
-  },
-  {
    "p": "assets/face_eryk_menu-FOP-39_6.jpg",
    "h": "36628c5c1e39a17d5d4d61ea69a1d17f28ea293f28701c9d333d0b1a9b86606d",
    "s": 14407
@@ -125,9 +120,9 @@
    "s": 46512
   },
   {
-   "p": "assets/index-BGlC8L0A.js",
-   "h": "8ba2d728ce4e616a6e1a3e57d0e78b287dec2a4cb132e84e64fbf8a5bdb992b5",
-   "s": 795499
+   "p": "assets/index-C-KSNf86.js",
+   "h": "b8914cf65cdb17a82713ffd9e3cb4b105b23b5cade3b014971bbf36c71be9846",
+   "s": 813084
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -155,9 +150,9 @@
    "s": 14183
   },
   {
-   "p": "assets/skin2_eryk-CkhD84jG.png",
-   "h": "8f00625077a130b55c620e8104b2d05f4e90571349844b2b8a62c7cabccef100",
-   "s": 16979
+   "p": "assets/skin2_eryk-jFwIHhEW.png",
+   "h": "87c631022c109d9848a2cacd2712a9a8ebc2f6f072fd9bdbe515135ec28e7359",
+   "s": 14226
   },
   {
    "p": "assets/skin2_igor-CzZ95YLY.png",
@@ -250,9 +245,9 @@
    "s": 13199
   },
   {
-   "p": "assets/skin3_eryk-Bv0jldgU.png",
-   "h": "d3574634a14acf2eac1cb9952798a89ba1982d06579d46429770f2f742b96334",
-   "s": 15343
+   "p": "assets/skin3_eryk-BzLTuaQT.png",
+   "h": "13c22377750466aa0def80eb5e25ba6f1aedef3dd0def3311cfe5ecd9f468eff",
+   "s": 13096
   },
   {
    "p": "assets/skin3_igor-m8q6S_v8.png",
@@ -345,9 +340,9 @@
    "s": 12982
   },
   {
-   "p": "assets/skin_eryk-tI6LEyLu.png",
-   "h": "4a13e121868b6e32af4a39de3c93b76a0b339171cc24db2533e26cc6eaad3159",
-   "s": 17444
+   "p": "assets/skin_eryk-COXF0EQx.png",
+   "h": "b1328eef220b17212a4590da310bb61cf19cf4494d84c360fa0e0e94eb35f8b2",
+   "s": 14154
   },
   {
    "p": "assets/skin_igor-BBCMhuIN.png",
@@ -430,23 +425,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BRxLvZVp.js",
-   "h": "e3609702dd7b51ea86ff5e865cef76ced4e77244f3ae36b494bde134c9cc8264",
-   "s": 842
-  },
-  {
-   "p": "assets/web-BysyxhD8.js",
-   "h": "476996ecb022efc79c489f870fe8537bef29792f5b6dbf9b0bbd1a6a4a18ee1d",
+   "p": "assets/web-C9x_iSIA.js",
+   "h": "d535b9d562875d96719c04f46ba2432d5df62b5ad1f2f740763ed52e1be0c3c0",
    "s": 1245
   },
   {
-   "p": "assets/web-DK8rBglY.js",
-   "h": "14582e0af1f33f1ced8eaae831ad398bdc7b9c4e35e51aefcdf7a29bc54957e2",
+   "p": "assets/web-CUVc2ZbY.js",
+   "h": "ab29f50d76aa751ad312be22c54025c36e6c56d953781e6173f0a1122d0ed141",
+   "s": 842
+  },
+  {
+   "p": "assets/web-D4AOV66V.js",
+   "h": "778d2bb10526fabeb3c637b9fbbdfb226d3867e8e2e2fc1fb7163c2058fdcca5",
    "s": 8672
   },
   {
    "p": "index.html",
-   "h": "683fb7d23af34b60940c613471d4304399d168f0ab7d9e67430816bad0b701cb",
+   "h": "67cc3b63e6e569246c7bfdf0f1b5a509704a75c58124fb7b3f1b5223bbfbfcd4",
    "s": 493
   }
  ]
