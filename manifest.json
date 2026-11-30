@@ -1,8 +1,8 @@
 {
- "version": "0.12.5",
+ "version": "0.12.7",
  "shell": 1,
- "notes": "Telefon pobiera łatki z GitHuba",
- "date": "2026-11-29T22:46:22.157Z",
+ "notes": "Nowe skórki z efektami, Limit Break bez HP wrogów, koło postaci",
+ "date": "2026-11-30T00:09:18.048Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -80,9 +80,9 @@
    "s": 14262
   },
   {
-   "p": "assets/char_patrycja-CHF3OUiy.png",
-   "h": "9505e6c885a6f60b9b977da2d474d0575f73d6ea14c470da7932a253afe55b76",
-   "s": 15898
+   "p": "assets/char_patrycja-D-4iOAMM.png",
+   "h": "02a011fd004ed045d3f039103a6692d71d38775a2ab18ad6fcab5646a5552336",
+   "s": 14282
   },
   {
    "p": "assets/char_pawel-nityGdzt.png",
@@ -120,14 +120,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-B7tLENig.js",
-   "h": "e4317b39d7d1bff31e9fc8b335bb3c1c500cd20d24aadb33dc46efb5e237c4e4",
-   "s": 763295
+   "p": "assets/index-Chjmobns.js",
+   "h": "8baddfd18513eec1e921b659b2e518bcbe247681aeea01459e367e4a39cddb95",
+   "s": 778965
   },
   {
-   "p": "assets/index-D8ip7ZBu.css",
-   "h": "babee9b6553be2611b62f3287bc96c6a9cfae827c7688c89e558c90922bf61c2",
-   "s": 38649
+   "p": "assets/index-DBYABa96.css",
+   "h": "f50ab4ce2313a207afabfbc63820130ec9b6a38bbf83761c876bc77cb796675c",
+   "s": 43257
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -145,23 +145,308 @@
    "s": 562965
   },
   {
-   "p": "assets/web-BGqqMnzw.js",
-   "h": "47a8e0038ad37d0cc2d98c88723445e12f415ae399d844dcf8be1bdc4e505c8d",
+   "p": "assets/skin2_adam-Bdl5M1nV.png",
+   "h": "d3735fb9b51281516f120e0d29242f923f8b3f157d39c8a3f85a88bb321b5202",
+   "s": 13792
+  },
+  {
+   "p": "assets/skin2_agnieszka-D0mQ4Mzh.png",
+   "h": "34eea2e732312aa44242af15c675d1326b34b9901fa3c246129c445cbaf2d429",
+   "s": 14183
+  },
+  {
+   "p": "assets/skin2_eryk-CkhD84jG.png",
+   "h": "8f00625077a130b55c620e8104b2d05f4e90571349844b2b8a62c7cabccef100",
+   "s": 16979
+  },
+  {
+   "p": "assets/skin2_igor-CzZ95YLY.png",
+   "h": "4afc4ceb7875ce3625d1ad9d1d3c1c00e8c89c90533dd3c6039a78eece275fe8",
+   "s": 12206
+  },
+  {
+   "p": "assets/skin2_juras-BsG-mZTb.png",
+   "h": "67e2547dd5ef8a015b70f37e4a22312f20ff9bd95746e910005f9223cbfcae4e",
+   "s": 12162
+  },
+  {
+   "p": "assets/skin2_kanek-BJLqyJP_.png",
+   "h": "5a4b7dc2fc81ac87749fe693a900462df06ad583f719f1c93795d67395d32da4",
+   "s": 12872
+  },
+  {
+   "p": "assets/skin2_karol-BDOwzgYr.png",
+   "h": "3ee7d2352e1a7d3f0f8b7fd34e3517998a02e47b79ba5013bf0e732c75d10956",
+   "s": 12913
+  },
+  {
+   "p": "assets/skin2_klekotek-D901Xsbl.png",
+   "h": "ed48e1d21400a6c31944f3d52da57af09dd96503e129b7e7c6c897e7d884a843",
+   "s": 12718
+  },
+  {
+   "p": "assets/skin2_korot-CnDfTgzx.png",
+   "h": "b03ffae2ceed7cb4bd9bee18ec07ed343c4ed07a229386197657db56776579ff",
+   "s": 11492
+  },
+  {
+   "p": "assets/skin2_kristov-BALI9vXl.png",
+   "h": "a9f74c62b3f4e452228ad53818990e5918f4da317f93e12f83b3ac80d9f4c9ea",
+   "s": 11163
+  },
+  {
+   "p": "assets/skin2_madzia-vl8wXg2r.png",
+   "h": "9c141fb994fbba7f499904c04d2247266943811f761e914416e33d3fa5c5e29b",
+   "s": 13093
+  },
+  {
+   "p": "assets/skin2_mati-BKSPBEHW.png",
+   "h": "1843ce72766267ae5f7a0eb09958cadcf9c5a18708d9a6ecdc91862916228c4b",
+   "s": 13416
+  },
+  {
+   "p": "assets/skin2_mezi-3hNQikmJ.png",
+   "h": "168cf494eefe9ca1993f0b25709a83be7c3021005295c39ca0d77434a618cb1c",
+   "s": 10309
+  },
+  {
+   "p": "assets/skin2_miazga-DHjneaeY.png",
+   "h": "61c6d712cfab893f83c0742725d8819a6b318c7e56bb0d39fe26e6e33eee409c",
+   "s": 11926
+  },
+  {
+   "p": "assets/skin2_natalia-DbAVUj22.png",
+   "h": "6cbce29e96f976cc06c5bff2be403ce686d403491947252f28f563fc6ffbe537",
+   "s": 14452
+  },
+  {
+   "p": "assets/skin2_patrycja-BJbZn577.png",
+   "h": "9d7735544989c032c9100e6461410d5f4099c16ddd1e9d4e78313ba001d02b2c",
+   "s": 12157
+  },
+  {
+   "p": "assets/skin2_pawel-BWFwCQux.png",
+   "h": "6fcf96d8e6569d96a3ee9c4212e27966ff0a14e2797fe5f0e68c3181e201bc14",
+   "s": 11541
+  },
+  {
+   "p": "assets/skin2_potas-gUQ63QyJ.png",
+   "h": "c0d7981d8d4b2b444b4fd87b4c7b8ccbd3033b86fb66dc8525048678777b23df",
+   "s": 9609
+  },
+  {
+   "p": "assets/skin2_robert-Bskf3272.png",
+   "h": "bba9101dbef8471b124745eaa6a6b68cbb6ba1bf23cfe09ea8080055491034b0",
+   "s": 11830
+  },
+  {
+   "p": "assets/skin3_adam-DGSenSyl.png",
+   "h": "1d1c830768bdb67e5f725ceb29ece53dae3d32845cc7e93aeb72ec42b08ec61e",
+   "s": 13392
+  },
+  {
+   "p": "assets/skin3_agnieszka-BTqSVJRu.png",
+   "h": "68df2e1187b69297f85addd04b5ed9fec2986b7bd437e1b73b2e36ddc9a748d8",
+   "s": 13199
+  },
+  {
+   "p": "assets/skin3_eryk-Bv0jldgU.png",
+   "h": "d3574634a14acf2eac1cb9952798a89ba1982d06579d46429770f2f742b96334",
+   "s": 15343
+  },
+  {
+   "p": "assets/skin3_igor-m8q6S_v8.png",
+   "h": "2f2fee33be2a52f9284f979ed58d781b63b709a30d319416f192e05f6075ad50",
+   "s": 11569
+  },
+  {
+   "p": "assets/skin3_juras-DZspUTlk.png",
+   "h": "e87a91e29bd822612d85134f667fad4cf4883f7d984efcdc55068b102f687dc4",
+   "s": 10810
+  },
+  {
+   "p": "assets/skin3_kanek-Dsb_PAHf.png",
+   "h": "88347d499a074324a2119771cb9c424b604895d1dca246cb4eaea85d1b93af8e",
+   "s": 13532
+  },
+  {
+   "p": "assets/skin3_karol-C8UFhZcT.png",
+   "h": "26f765be68995acb796c022f6dfdd8558a628e138757c26863fcc2186d195504",
+   "s": 13643
+  },
+  {
+   "p": "assets/skin3_klekotek-DythUGAv.png",
+   "h": "3aab77cc210ab523a126aa2393f4c50da57fbb5eb50dbd04f3dedc692de85123",
+   "s": 12566
+  },
+  {
+   "p": "assets/skin3_korot-B5w_dfCa.png",
+   "h": "81fe9b6d43775a3708c1d911446eb276dcd1ee320ce37f65c002d2518dc25e92",
+   "s": 13309
+  },
+  {
+   "p": "assets/skin3_kristov-DtBXi-wz.png",
+   "h": "72f13b566327bd3a01717f944d69f5d52de0b5406e01c9e2cafb58df71140629",
+   "s": 12286
+  },
+  {
+   "p": "assets/skin3_madzia-DECAs-Cz.png",
+   "h": "3dab73ac046e3be3aeabf1b42d9d89a304dd8043475a9bc2301b834cec89e90f",
+   "s": 13524
+  },
+  {
+   "p": "assets/skin3_mati-IyQbt3Fl.png",
+   "h": "a29232c94204c21598b838678e8976fc7a834bbc106e5eea91e9b5523e679eec",
+   "s": 16148
+  },
+  {
+   "p": "assets/skin3_mezi-FameCdap.png",
+   "h": "75f48c0e3e20af161bcec9072c32b10fb517d8a3af430ef910c9ef42e2d0c58c",
+   "s": 10300
+  },
+  {
+   "p": "assets/skin3_miazga-CJDF3rKC.png",
+   "h": "244cc02e6367830663b5c07692967c001b7675dd6b4f835fdd085b5809a67996",
+   "s": 12108
+  },
+  {
+   "p": "assets/skin3_natalia-Bj_v7p4j.png",
+   "h": "d56da364089835bdb70f9f2614f15086c043ff7c1951f0ff2f97293ce2078446",
+   "s": 15436
+  },
+  {
+   "p": "assets/skin3_patrycja-BxkjdEP8.png",
+   "h": "bdf6b24f39dff05f908a6520be67df4ec5d8dfd7c2a279d82a03ce8ca8fef009",
+   "s": 13419
+  },
+  {
+   "p": "assets/skin3_pawel-CQPODjzM.png",
+   "h": "f3c27026ad7b6d3245abecbd251c60ec822bbb4e57f0c91e8419547757ff8c94",
+   "s": 11165
+  },
+  {
+   "p": "assets/skin3_potas-DNukemLB.png",
+   "h": "26f7efe41cbc8129dda14bf8cdcd2f2fae82e2d0dbb4441051bf54f3ebacc84c",
+   "s": 9834
+  },
+  {
+   "p": "assets/skin3_robert-DeWWByxo.png",
+   "h": "2f35f9f326bf80de334ff56e4b9517fcc2a81145ebc82526f465ea20f1b1831a",
+   "s": 12913
+  },
+  {
+   "p": "assets/skin_adam-Cb4ockbP.png",
+   "h": "0989c7b033193f60d1ef27ca351afaf9165386d7ec955d6a7700e00c7c8dd813",
+   "s": 14623
+  },
+  {
+   "p": "assets/skin_agnieszka-Db6RQ06k.png",
+   "h": "49e03747c979b8bd42defb00cea3d4a172cf21a86f27223209bd1f4ea666db9a",
+   "s": 12982
+  },
+  {
+   "p": "assets/skin_eryk-tI6LEyLu.png",
+   "h": "4a13e121868b6e32af4a39de3c93b76a0b339171cc24db2533e26cc6eaad3159",
+   "s": 17444
+  },
+  {
+   "p": "assets/skin_igor-BBCMhuIN.png",
+   "h": "471b8f56f3ca44166cd93a42f24cb768df0b9edf36814e227ae683400f931653",
+   "s": 11812
+  },
+  {
+   "p": "assets/skin_juras-CCWtGo5K.png",
+   "h": "5040792e0571a4fb8861f404544d6b9b3bb6bba98d04b89cf4f2b72c539c7dc5",
+   "s": 11584
+  },
+  {
+   "p": "assets/skin_kanek-Bl3-AUkE.png",
+   "h": "274e90463cb860246fbb4a1d2b1ea3ce8692cd1f4f1a6806f50657c76fe045c7",
+   "s": 13390
+  },
+  {
+   "p": "assets/skin_karol-DwuTopPG.png",
+   "h": "16c749f569866d82e30013f07965161fd056dbda209bdf02e80f52e4ee825e82",
+   "s": 14171
+  },
+  {
+   "p": "assets/skin_klekotek-Dcyv-ZJC.png",
+   "h": "dd7831a9152bba1362e59fdb7a9a976175249e0f85111a23615f33d26f1e54ee",
+   "s": 12470
+  },
+  {
+   "p": "assets/skin_korot-Bi2ZaBqA.png",
+   "h": "54e70eda7300db663038220937bd4291570e7839a925b4943a6aea5a9a927771",
+   "s": 11402
+  },
+  {
+   "p": "assets/skin_kristov-DlMRJ5Ag.png",
+   "h": "8d0d72d6a2c6787d490a817ea3d63bd8fd469491a8ccb86acb4e59f14ab6af97",
+   "s": 13491
+  },
+  {
+   "p": "assets/skin_madzia-DYTsfidT.png",
+   "h": "6754734ae77c200b169b27e224fb17d91181de6b8b2c85f87f055f02ac6a3d5d",
+   "s": 15570
+  },
+  {
+   "p": "assets/skin_mati-C60hepgs.png",
+   "h": "02694d0080a28a350a0a8c73ceedb77e3641e9a258f2e697d21ed5b37eb098eb",
+   "s": 12772
+  },
+  {
+   "p": "assets/skin_mezi-DF2ptpxc.png",
+   "h": "a68f21cca45fae039cd839e8440eac4a73476cc34c6ae5d0d33c6bd6579cfdf0",
+   "s": 10227
+  },
+  {
+   "p": "assets/skin_miazga-Cs5bs6Kv.png",
+   "h": "ab2da3f3d7322e9599c990d25770a810f72c960f490e26b0065b9944b871300d",
+   "s": 9111
+  },
+  {
+   "p": "assets/skin_natalia-CAJr5koB.png",
+   "h": "e64cab95ca3461e07d591e5773e3f5c2c33aabc137f970df7a887efae1e39872",
+   "s": 12880
+  },
+  {
+   "p": "assets/skin_patrycja-DfbDL6rm.png",
+   "h": "ffada2fee2beea5b262c58ff33939e9b12eb08faf294a8317897e1680dd1fae8",
+   "s": 13514
+  },
+  {
+   "p": "assets/skin_pawel-DS09AwmK.png",
+   "h": "84f776adc789014f1c17307090839e03cb0aa465bc5ac930146418e1ba128bdb",
+   "s": 12439
+  },
+  {
+   "p": "assets/skin_potas-X-zNgTp0.png",
+   "h": "1a65da998b15f87e34db21d5ddab0e2d3009619bdbf597441d3e496348ceaa53",
+   "s": 10453
+  },
+  {
+   "p": "assets/skin_robert-BnqAoigd.png",
+   "h": "e4802859506e91d7a54062157d17464d04ac6c9bc3c7f05da240275493d2e1be",
+   "s": 13029
+  },
+  {
+   "p": "assets/web-Aifv_mcZ.js",
+   "h": "d7e91444acc58cbe7e2b3baf39685eea9cc2892e77480ce1faf1c901364e623b",
    "s": 842
   },
   {
-   "p": "assets/web-CN9c0Pex.js",
-   "h": "4d3c481c51c6ee372a884ebb80a73d5a88ef9a87b311bc00afad7770345830bd",
+   "p": "assets/web-C4y-kki5.js",
+   "h": "6b656182a194369631ed28bf2b18ab5d2b87218e17c0fa369eefe7892c13a96f",
    "s": 1245
   },
   {
-   "p": "assets/web-DUhULfWh.js",
-   "h": "fb7bdd491161db8c5e0783eac366585666dc41937cca6d6a140307c5e69081e7",
+   "p": "assets/web-DudRkAeL.js",
+   "h": "42fd57ae0955a0eeaf5dadfe5257a4ba88dd8cd85307bfd059044c9082e9c9f3",
    "s": 8672
   },
   {
    "p": "index.html",
-   "h": "5273faef147bc9457b9b3ea76424d4b2bfe2c4ead544ba47772214b6657812e2",
+   "h": "6f3282362448246ca8e6aa3a58d4c1f350fb0cb6c19287a9a7769790a5899fb8",
    "s": 493
   }
  ]
