@@ -1,8 +1,8 @@
 {
- "version": "0.12.11",
+ "version": "0.12.12",
  "shell": 1,
- "notes": "Nowe połączenia broni",
- "date": "2026-11-30T00:47:22.777Z",
+ "notes": "Limit poziomów postaci (60), nowa Kostka Losu, Zbroja Strażnika -35% zamiast limitu 5 obrażeń",
+ "date": "2026-11-30T01:36:38.953Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -125,9 +125,9 @@
    "s": 46512
   },
   {
-   "p": "assets/index-C2W2mpTP.js",
-   "h": "d52de906ef2d9643aa928d949e80b6ffe7cbd3f3c768557f409814e893a929f0",
-   "s": 784130
+   "p": "assets/index-D_krKFvm.js",
+   "h": "7d8d9e21a951145f42546e6fb318836979dbda7f9517f43274c2baf343afa7a3",
+   "s": 784806
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -430,23 +430,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BEl-Zjkn.js",
-   "h": "5706e3d9f713ec16b0a967eaf805d953a8a1d79374577f4b6b7db11955b7201d",
-   "s": 842
-  },
-  {
-   "p": "assets/web-BHfycZWD.js",
-   "h": "7a220bdc4fbe4dcd92f27545b0cad01252966e1df2a7cd20f944ddb62d27caf1",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-wfH9tWLq.js",
-   "h": "d5b56116cd831e6ff5ea8c5d9c28cd18f01a4b7c05f6b607bddb7411a656ec60",
+   "p": "assets/web-BMbCUHWz.js",
+   "h": "dde542d8f49ddb40c5a058ee881b0ad95fd60cc4786d016f884354c674789e5d",
    "s": 8672
   },
   {
+   "p": "assets/web-BitqphV6.js",
+   "h": "a2e8e612fa77aee73aee3813da361013dfd0ba1b73d129f5dbf4e2b2c6882683",
+   "s": 842
+  },
+  {
+   "p": "assets/web-CKYfiJOs.js",
+   "h": "5cc36b00ece1aaad87115edb13cc29c3fa5174e449050df6cd3c6dfe2a590414",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "c9eca2c6e95ac1c1098448d31afe91ee8e63269983d0ed44b3ee91008cefa408",
+   "h": "bc0cbc24b5bf535176efe54950f32b571bcc49b369af1815f29234711b1ef704",
    "s": 493
   }
  ]
