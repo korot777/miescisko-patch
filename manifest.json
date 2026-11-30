@@ -1,8 +1,8 @@
 {
- "version": "0.12.10",
+ "version": "0.12.11",
  "shell": 1,
- "notes": "Maestria: rosnący efekt obwódki",
- "date": "2026-11-30T00:41:44.088Z",
+ "notes": "Nowe połączenia broni",
+ "date": "2026-11-30T00:47:22.777Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -125,9 +125,9 @@
    "s": 46512
   },
   {
-   "p": "assets/index-XyKIJUfB.js",
-   "h": "8cdf0478480e040b4c046cdfa00553ab21dc0836c516723921544e8865d692e9",
-   "s": 779021
+   "p": "assets/index-C2W2mpTP.js",
+   "h": "d52de906ef2d9643aa928d949e80b6ffe7cbd3f3c768557f409814e893a929f0",
+   "s": 784130
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -430,23 +430,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-CgZnJiJ7.js",
-   "h": "59fcd12c89453afbad03e7723cad4fb22d3f37df7cd898c0cc72b8410f9d1c7a",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-D4NvmtiI.js",
-   "h": "63f48b99d87a56afb0c53a88416f331c64787f7a54d89d7efd044e62ce6fcc7b",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-eoxS4CYp.js",
-   "h": "d196cea1dc17c2be4db3f1262a37eed4900dabab791af92ccab24546fa764e4f",
+   "p": "assets/web-BEl-Zjkn.js",
+   "h": "5706e3d9f713ec16b0a967eaf805d953a8a1d79374577f4b6b7db11955b7201d",
    "s": 842
   },
   {
+   "p": "assets/web-BHfycZWD.js",
+   "h": "7a220bdc4fbe4dcd92f27545b0cad01252966e1df2a7cd20f944ddb62d27caf1",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-wfH9tWLq.js",
+   "h": "d5b56116cd831e6ff5ea8c5d9c28cd18f01a4b7c05f6b607bddb7411a656ec60",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "db327bc20df2b12db5a43c08aac600eb25135acc1b8197c1d4d198e350834b67",
+   "h": "c9eca2c6e95ac1c1098448d31afe91ee8e63269983d0ed44b3ee91008cefa408",
    "s": 493
   }
  ]
