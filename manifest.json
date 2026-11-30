@@ -1,8 +1,8 @@
 {
- "version": "0.12.27",
+ "version": "0.12.28",
  "shell": 1,
- "notes": "0.12.27: wyraźniejszy pixel art skórek maestrii",
- "date": "2026-11-30T18:07:32.438Z",
+ "notes": "Licznik czasu gry w menu (jak na Steamie)",
+ "date": "2026-11-30T18:22:25.790Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -115,14 +115,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-B6Zo9nQe.js",
-   "h": "0458c59e36d82a3d6c73c5a37a2ac64cc8b090f7ca59f46f0c72044a8424aaf0",
-   "s": 834783
+   "p": "assets/index-Bw_kKvbM.css",
+   "h": "a32eccebf5dd88b102293c2f13bf561f9b36ae8c0d167edd41a0f6c29e1a6a6d",
+   "s": 47076
   },
   {
-   "p": "assets/index-CCos4nFL.css",
-   "h": "a7070ec984e046598cb210a6c2a77712eea8079108ffd1cdcae156092befc9c3",
-   "s": 46978
+   "p": "assets/index-Cryf9DQ3.js",
+   "h": "7c3262adc22c44622db949cf7a15f73d612768b155c7ae9faea8a23d159ef5d1",
+   "s": 835310
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -525,23 +525,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-B_NH7SVT.js",
-   "h": "61118001a7fdaee4b9fca739a9cf6bb575ad2ad955cdb45715e2427ca9136215",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-fqlXiaEr.js",
-   "h": "173da9581a0cf57324fec5a4dd0b12f484890b52b523c5cd2ad410af57acacb0",
-   "s": 842
-  },
-  {
-   "p": "assets/web-rFUQYDGK.js",
-   "h": "5e05d7798767457b33aa1e28ac4cae0fdd0cf9a3a6e3004e3f67001709dfe8c3",
+   "p": "assets/web-BdofMHPS.js",
+   "h": "1852b1bcc6c328a3331505e780dbc4bfc00b09c1d3f5d849a3db2adf89b91c48",
    "s": 8672
   },
   {
+   "p": "assets/web-BqJeyXzm.js",
+   "h": "bda77594f099eff9b819c3f3ee4ef21ac069086657320d4b309c48ed593d32d6",
+   "s": 842
+  },
+  {
+   "p": "assets/web-DuFWPx42.js",
+   "h": "5e9c5856acfb62bfb3f0b350bb2c26f870516ecf5a1a02dedb9deead1bcbb1d9",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "0275ee12ebf4d098fcb3fb3a5813b9f1fb7e0a1cb0d9da3e1151caa4ab1bfb19",
+   "h": "3776cca396c7c94ea2bd2a4037c7f12bcf5490606b5a7deafffeb9b600ce337c",
    "s": 493
   }
  ]
