@@ -1,8 +1,8 @@
 {
- "version": "0.12.16",
+ "version": "0.12.17",
  "shell": 1,
- "notes": "Przeklęte przedmioty (szansa rośnie z klątwami), okienko z legendarnym augmentem",
- "date": "2026-11-30T02:37:04.944Z",
+ "notes": "Przeklęte przedmioty: mnożniki i mocne haczyki",
+ "date": "2026-11-30T02:40:47.118Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -125,9 +125,9 @@
    "s": 46512
   },
   {
-   "p": "assets/index-DHS7E9Rd.js",
-   "h": "c0dc68bda25ac38c95dce03253977a17bec6d7c6c24571546a8d5717333cafb4",
-   "s": 794588
+   "p": "assets/index-B6Cj4Yz9.js",
+   "h": "7c47162024dc2220caea26c70da3568b6c98643d6533d0e34da88ee289ba3404",
+   "s": 795416
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -430,23 +430,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BLUZomZU.js",
-   "h": "006d00334e9f8eceeb51d210852bbb3044545738d1e00b6936b9b86bae35ae95",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-CAGpHfqe.js",
-   "h": "ff5d7c096a30e35ef5b7e3d043270196bbf175d38489518da8cf3845f8f8ca4f",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DepsYCkJ.js",
-   "h": "1620cd6b8a31ddccbf9bfdc8cca14e1532b6d390dd845e39951901ae33eda415",
+   "p": "assets/web-B7z7jzcR.js",
+   "h": "ba85483417b7088054de42ada8d22fa9a4489fba82974ec77e5ae4e93664c54a",
    "s": 842
   },
   {
+   "p": "assets/web-BujknE0c.js",
+   "h": "615bfce60518b9b5f4cfb06f1422f3615b0a07600231b09423b4317b366878ef",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-DXhT10n3.js",
+   "h": "ac57b2186aa47bdf90f74f37498a4999a1730fa00c54df1cc8061295e48c87af",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "80780722fb3e6d70227683eea6b22d9231ba561580f480c785b7a75d0fe25bad",
+   "h": "2a2fffbbc5df2e4df6ee7fb94f91377ff8a498e107fea1c0dfc646f0a8252d62",
    "s": 493
   }
  ]
