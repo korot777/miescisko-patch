@@ -1,8 +1,8 @@
 {
- "version": "0.12.23",
+ "version": "0.12.24",
  "shell": 1,
- "notes": "Nowe sprite’y 19 skórek za Złotą maestrię, wariant wilkołaka Igora i wzmocnione premie.",
- "date": "2026-11-30T16:51:43.759174+00:00",
+ "notes": "Własne animacje wszystkich 19 postaci i większe sylwetki na mapie.",
+ "date": "2026-11-30T17:15:08.111011+00:00",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -115,14 +115,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-B6YvJVal.js",
-   "h": "4056c185800912bf62a00cbb40bc9d393c8dabc88b5a935ef7fac23a62a304b3",
-   "s": 826988
-  },
-  {
    "p": "assets/index-CCos4nFL.css",
    "h": "a7070ec984e046598cb210a6c2a77712eea8079108ffd1cdcae156092befc9c3",
    "s": 46978
+  },
+  {
+   "p": "assets/index-DaSKhxn4.js",
+   "h": "9ffb30f3870b1776d5daa89d59bdb37d535797bd3ccf4aba1893a01338e331c9",
+   "s": 835558
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -525,23 +525,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-DS1n5i67.js",
-   "h": "2e3f5d4dcca7b79e3dcd5d08a9bcdb22d6394c2e0bf95db9d3b38fa188c9f394",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DX-zgJ44.js",
-   "h": "257cf801bea790967e5f8ca4a7a96c9f76d262ca040e961e2b2fbbc806743f69",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-HkdFMjZk.js",
-   "h": "e152521491449433ddea74beea861838a6eed2d2d82a807aeff335d23161e45d",
+   "p": "assets/web-CH5c0IZq.js",
+   "h": "19d86335fc45125cc936ed5f255d02eef1f7059767f9be0ce5893f632ad02d88",
    "s": 842
   },
   {
+   "p": "assets/web-Cw89Jg-j.js",
+   "h": "1660d25fac925f461c46bf59a7119147776f6e686eaabe5babb5209fc212d669",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-DgnhOQT_.js",
+   "h": "8c3b5bde796533e861a76089b2dc4d71df4d7272a4cf27c9e3b846b980c2991d",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "acf1a28d70fd3dbd3be590e548b8c0e6fa23261b0686e40e6282c9ef9df336d4",
+   "h": "30fdacd5b6d8d7397e5086e421e976bb947e09f74b8cd8802b3f58024fbe32b3",
    "s": 493
   }
  ]
