@@ -1,8 +1,8 @@
 {
- "version": "0.12.8",
+ "version": "0.12.9",
  "shell": 1,
- "notes": "Telefon: poprawiony ekran wyboru postaci",
- "date": "2026-11-30T00:24:52.822Z",
+ "notes": "Ranga maestrii na kole postaci",
+ "date": "2026-11-30T00:39:38.017Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -120,14 +120,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-Bc_fS0Se.js",
-   "h": "274d8c231fceaf028ce995cc312181e1c10d481f08093d159219b33389d8ad37",
-   "s": 778946
+   "p": "assets/index-CtsJ7y1H.css",
+   "h": "17b8c5f39175cda5a9c67900d2e03af8a31af7cf328f085505decc7cd7b63e8f",
+   "s": 45232
   },
   {
-   "p": "assets/index-aVCMgVwn.css",
-   "h": "603818e6cacdae767a0dfe57abe59da51ae530abbb95d96c15c0406750974f5e",
-   "s": 44309
+   "p": "assets/index-JCMh-16s.js",
+   "h": "f378e4a0e23ffe4c634ff818b8ab211ac95e3a3145fc4cab7f9082aaf53ed323",
+   "s": 779102
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -430,23 +430,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-CLcw8lQk.js",
-   "h": "8416174fdba9b99900734a1e4c03daf8c2bc52c4c65f7ee33699b54213768576",
+   "p": "assets/web-B19gWzO2.js",
+   "h": "ef7fedfd526071aa434245d0bfc24306195afae6d9215c497fec56347dfe115a",
    "s": 8672
   },
   {
-   "p": "assets/web-CclUOPu8.js",
-   "h": "413752257fe369bd4ce533672176d814fe7e9848d29abd52ac4f1d217473d9c0",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-nZ929IWq.js",
-   "h": "b9835587a0474aca1b7ec1778ad116e18b5f8f34c34b8d54eff50f313a6994cb",
+   "p": "assets/web-Bib1sRFj.js",
+   "h": "9d9afe57fa5ab63c2a7567ad38ae799a2204f5c846b35a4612b3a2d1afbb24a5",
    "s": 842
   },
   {
+   "p": "assets/web-DJi6JDCo.js",
+   "h": "2735956abb9c3214ac12b8ed88afe6b4315adc1165e7e1ea2bdc693e5f6cef3a",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "cbb722cc7c801c9f591ff6ea8e22bd3d6dcb461e0563ba252ac2e87fba91302e",
+   "h": "48b3b860e2adfee8b63e0cf1e1fc639b40b73df8dfd5951192f8a77cb1280ae4",
    "s": 493
   }
  ]
