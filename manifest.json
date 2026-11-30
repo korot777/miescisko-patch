@@ -1,8 +1,8 @@
 {
- "version": "0.12.14",
+ "version": "0.12.15",
  "shell": 1,
- "notes": "Mocniejsze Karty Losu (obrażenia rosną z HP wrogów), 9 nowych kart, ciemniejsza noc",
- "date": "2026-11-30T01:57:34.029Z",
+ "notes": "Przedmioty aktywne z minimalnym czasem ładowania (koniec nieśmiertelności z Telefonem i Runą Teleportacji)",
+ "date": "2026-11-30T02:16:01.741Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -125,9 +125,9 @@
    "s": 46512
   },
   {
-   "p": "assets/index-DkVhxmIm.js",
-   "h": "d7d493fc589274893625e11a976cb1ef2d1c8d90593348c7395e0393eac3b9c1",
-   "s": 788949
+   "p": "assets/index-BjWh-4eH.js",
+   "h": "e8834c0f2c639d0c7819d7bd41960a8b875c86376aa5c5aa53a38a64c4ebc21a",
+   "s": 789189
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -430,23 +430,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BYpT4rsJ.js",
-   "h": "bf7b92e3e26885586bda2e9861e61ae2673169fd78bb317e07c7efd7ec44410e",
-   "s": 842
-  },
-  {
-   "p": "assets/web-FofLnle3.js",
-   "h": "a0a0e6da97ba98b9af37a5fb3f2defc6f4e9b7f9eea9926265723fc4f34c4268",
+   "p": "assets/web-B9Y9O3dK.js",
+   "h": "e09d30d2ced092268a1814f3402f4cc2edb9bad538648e5049378bb395eea7e1",
    "s": 8672
   },
   {
-   "p": "assets/web-v8u8rz54.js",
-   "h": "4a54ced239e1d9429e6b35597b477d42d289fb2ea8c4f66a2750d2aa5b100312",
+   "p": "assets/web-CqRXBzME.js",
+   "h": "644853882e121aefc52829cdc45c7597fae82bb1cc97c4b47c57ed716daa6cfe",
+   "s": 842
+  },
+  {
+   "p": "assets/web-zgjmsStn.js",
+   "h": "1680dec7bb3096a524ba44588c9703aafa29fbfe01339331ea26c07ed916bfe9",
    "s": 1245
   },
   {
    "p": "index.html",
-   "h": "2022fa16d8d843a74e1e6b8d1a81ab151fbb53822772d114eab8a1366caa72d3",
+   "h": "10875085d252c8f8f7affd3343a550112514f2e832679389fa7855f12b6b8ed2",
    "s": 493
   }
  ]
