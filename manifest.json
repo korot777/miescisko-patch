@@ -1,8 +1,8 @@
 {
- "version": "0.12.17",
+ "version": "0.12.18",
  "shell": 1,
- "notes": "Przeklęte przedmioty: mnożniki i mocne haczyki",
- "date": "2026-11-30T02:40:47.118Z",
+ "notes": "Przeklęte: Magnes bez dodatkowych wrogów, mocniejsze minusy Kiełbasy i Lupy",
+ "date": "2026-11-30T02:49:11.572Z",
  "files": [
   {
    "p": "assets/art_eryk-DXb43UTK.png",
@@ -125,9 +125,9 @@
    "s": 46512
   },
   {
-   "p": "assets/index-B6Cj4Yz9.js",
-   "h": "7c47162024dc2220caea26c70da3568b6c98643d6533d0e34da88ee289ba3404",
-   "s": 795416
+   "p": "assets/index-BGlC8L0A.js",
+   "h": "8ba2d728ce4e616a6e1a3e57d0e78b287dec2a4cb132e84e64fbf8a5bdb992b5",
+   "s": 795499
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -430,23 +430,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-B7z7jzcR.js",
-   "h": "ba85483417b7088054de42ada8d22fa9a4489fba82974ec77e5ae4e93664c54a",
+   "p": "assets/web-BRxLvZVp.js",
+   "h": "e3609702dd7b51ea86ff5e865cef76ced4e77244f3ae36b494bde134c9cc8264",
    "s": 842
   },
   {
-   "p": "assets/web-BujknE0c.js",
-   "h": "615bfce60518b9b5f4cfb06f1422f3615b0a07600231b09423b4317b366878ef",
+   "p": "assets/web-BysyxhD8.js",
+   "h": "476996ecb022efc79c489f870fe8537bef29792f5b6dbf9b0bbd1a6a4a18ee1d",
    "s": 1245
   },
   {
-   "p": "assets/web-DXhT10n3.js",
-   "h": "ac57b2186aa47bdf90f74f37498a4999a1730fa00c54df1cc8061295e48c87af",
+   "p": "assets/web-DK8rBglY.js",
+   "h": "14582e0af1f33f1ced8eaae831ad398bdc7b9c4e35e51aefcdf7a29bc54957e2",
    "s": 8672
   },
   {
    "p": "index.html",
-   "h": "2a2fffbbc5df2e4df6ee7fb94f91377ff8a498e107fea1c0dfc646f0a8252d62",
+   "h": "683fb7d23af34b60940c613471d4304399d168f0ab7d9e67430816bad0b701cb",
    "s": 493
   }
  ]
