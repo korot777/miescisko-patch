@@ -1,8 +1,8 @@
 {
- "version": "0.12.57",
+ "version": "0.12.58",
  "shell": 1,
- "notes": "Jedna premia bez wad dla każdej skórki. 76 bonusów sprawdzonych pod kątem broni i stylu 19 postaci.",
- "date": "2026-12-01T19:46:52.843Z",
+ "notes": "Większy licznik łącznego czasu gry w menu głównym.",
+ "date": "2026-12-01T21:45:45.757Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-B0Rb-C9N.js",
-   "h": "bfd86adf15f3274582c42682108792a0ea46ad107705e9a35dffe472dadc775f",
+   "p": "assets/index-CVG0epLc.js",
+   "h": "8555e8953f77fb1882064fde69cdae4ae2ef2bdfde4a5cf6496fabfe56e84989",
    "s": 872596
   },
   {
-   "p": "assets/index-tgqS_BHV.css",
-   "h": "626dc8247cc4c8a4107e134cd8cbd367227225bacdebfe2a2391f1403a7c153d",
-   "s": 48033
+   "p": "assets/index-D9u3I4xt.css",
+   "h": "4345e9d61c7c5e755fd196a4393481cd1e2a15fd286380abb3d724b01709ebb9",
+   "s": 48048
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-B7P2VeNx.js",
-   "h": "3e0b2826b2bee3d681e4bfab0d1387e817b02f1d5640bd3f49358567fdb250db",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-D882c0Sj.js",
-   "h": "f454e16f44d6072b0e454644224b9b46e33253fbf9bd95591fe9d22868fa4b32",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-Dvrj1Qz-.js",
-   "h": "eaba031a231d0f719dc73799c55e8b11dae057b46b22af11810a5accf97fcde1",
+   "p": "assets/web-CR4xjiOq.js",
+   "h": "f74884f0d0fb6679e4c9d7c100c6291ea6bae1f47e286bcd38b5b004f77ed051",
    "s": 842
   },
   {
+   "p": "assets/web-DCXtIx4c.js",
+   "h": "cd22d902725d054630a598cf432c3b957ed56d1e2822267140ad85c54ce3931f",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-YnbSkV7Q.js",
+   "h": "d25c04213f7171994af31305f1cf3d923dcc55c2379e9083f0c7c8716d76f97b",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "1b65e33e78d44e85b80d2d53e72550804bba89a40bc1e69cd43c4666047ecf73",
+   "h": "eba772054d74ca7e298ee8fa61c081bafbf47e9029b6298879528016a15cf68d",
    "s": 493
   }
  ]
