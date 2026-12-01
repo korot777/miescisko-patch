@@ -1,8 +1,8 @@
 {
- "version": "0.12.40",
+ "version": "0.12.44",
  "shell": 1,
- "notes": "Mody broni: haczyki powiązane z działaniem moda (zamiast ogólnych minusów), Obrotowe Krzesło −25%",
- "date": "2026-12-01T01:52:42.634Z",
+ "notes": "Zejście: bezpieczne wejście, minimapa, pokoje boczne oraz 10 unikalnych przedmiotów.",
+ "date": "2026-12-01T13:47:19.434299+00:00",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-DNBAiCEd.css",
-   "h": "67ef4ca3e51908f6b88e5661c8cff2cc74b5be3156593990e2b936bacf2074c0",
-   "s": 47195
+   "p": "assets/index-BgY7HVSb.js",
+   "h": "eb145c62114ad2448d973dfdc2068722ef7605440d1d0dce20170043cb8071fd",
+   "s": 860613
   },
   {
-   "p": "assets/index-NFl6-lqR.js",
-   "h": "bf8462c0034221173b0990467a4ad5e336998d87fcba1c50f276e9181f8e6380",
-   "s": 835691
+   "p": "assets/index-BuDIqJZ6.css",
+   "h": "02ac7f854f436d116fbfbb1d52d845a20d36e03dc513690e64a9a2ff3e65e4d8",
+   "s": 47749
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-C0lBJI_C.js",
-   "h": "8831cb78c039463f362b77366bc29a1e3b45a6eaf1366a73e24d5ec05239cec7",
-   "s": 842
-  },
-  {
-   "p": "assets/web-ClsJSo1f.js",
-   "h": "db0c5baa9755f3e19dadb97e7c7481908cbb34f0d6090430ab3b1ea487c83fdc",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-D67DvsPK.js",
-   "h": "1840d344ba25791e47458f360aab0dc09e59a17a63064accab41f5a318f8b6e8",
+   "p": "assets/web-BKJqDiYZ.js",
+   "h": "4220231b5e6ce5a3a8dd2bfc882f3d60acf2494bf92d865256f58df9d55423db",
    "s": 1245
   },
   {
+   "p": "assets/web-Cj7ltWss.js",
+   "h": "708738ab39e055b9844b7f8701a20a475ef8ff3e42529ffb8b673d1746e498f6",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-CsOC6x2d.js",
+   "h": "32ed2357afb459bdd1207e8f9c9c72689ab045a349d18cc1ee3c41d6dac85295",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "0a5b8201c5e69e6b8d60d7fa2694ea241df956ddf586382ec20600af2083fb68",
+   "h": "a9cb16a2418112bb5d4b4a992d081376f90db966b7b82484a6dbddd45f0eb656",
    "s": 493
   }
  ]
