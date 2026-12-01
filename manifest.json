@@ -1,8 +1,8 @@
 {
- "version": "0.12.47",
+ "version": "0.12.48",
  "shell": 1,
- "notes": "Zejście: pełnoekranowe pokoje, dopasowany HUD.",
- "date": "2026-12-01T14:30:02.731591+00:00",
+ "notes": "Zmierzch: ściana późnej fazy od 45 min, limit odrzutu, bliższe spawny, mniej lagów",
+ "date": "2026-12-01T17:13:33.963Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-DE6x3HvT.js",
-   "h": "a503ba7918299fdf8aac895fb410cd4e0c2062009461710ec61b6e8018bf413c",
-   "s": 866883
+   "p": "assets/index-B2Jr49O3.js",
+   "h": "a9edc9ed28a697aaef1c0b1bcddc20a61f9ac2f365bfbfe17c55521c2a192d3a",
+   "s": 868735
   },
   {
    "p": "assets/index-tgqS_BHV.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-C9-qkk7s.js",
-   "h": "84e2056f98f6485434c3800365befc9870a01a8a954ea44d4c2ac0c192e55aa0",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DB33lKLX.js",
-   "h": "6cd7c49628440148bf69bbcda2dd95eb736d7baed5a667bf2fdbc5dc0d0345df",
+   "p": "assets/web-DmspeDjw.js",
+   "h": "f6768dfb7dd235038518677ff4dd1c8d1f98d3c3b132576b9058f8de12c78943",
    "s": 8672
   },
   {
-   "p": "assets/web-foTyHAXK.js",
-   "h": "f2629048e0fff80e56cb1619884f74153f815430c9398ced7edf185f726b5211",
+   "p": "assets/web-KDlLxDrC.js",
+   "h": "d2e324a9942847552176abe1de00c316921ef7a81bd47b49d6a6616f6b05ef58",
+   "s": 842
+  },
+  {
+   "p": "assets/web-YevXe5K7.js",
+   "h": "e0fa02af05e98abc11dcfdc89355395e63a79d72367141d455fa4c818bf5738d",
    "s": 1245
   },
   {
    "p": "index.html",
-   "h": "854856dfbe7f0d65b20206243fd3ab7f04bf21cc52e861f9a5d6a8849c911dfc",
+   "h": "4b0354e619ccac764b756aa6e5c5020787936f91ff4dd5a83d84fd0c218d2a87",
    "s": 493
   }
  ]
