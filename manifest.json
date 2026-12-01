@@ -1,8 +1,8 @@
 {
- "version": "0.12.32",
+ "version": "0.12.33",
  "shell": 1,
- "notes": "Fioletowe oznaczenie aktywnych połączeń, czytelny licznik ładunku i bossowie 30 s później.",
- "date": "2026-11-30T23:44:08.873773+00:00",
+ "notes": "Podpowiedzi połączeń: szare gdy brakuje części, fioletowe gdy się połączy",
+ "date": "2026-12-01T00:18:07.052Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-B71gzEWY.css",
-   "h": "1cdd23526ff13b06456daa3034aeac9125b66aa0047d428ebd13ea0826dc77ac",
-   "s": 47140
+   "p": "assets/index-BVfwxVuF.js",
+   "h": "2e061bdda6498877c8b3d89abd2c1e01985812d00123ead2bfb89773636181fc",
+   "s": 831781
   },
   {
-   "p": "assets/index-Dj1AQe-M.js",
-   "h": "955254031286952d81490733d247403398d09ffa185cce292211f182f9aedcc9",
-   "s": 829574
+   "p": "assets/index-DNBAiCEd.css",
+   "h": "67ef4ca3e51908f6b88e5661c8cff2cc74b5be3156593990e2b936bacf2074c0",
+   "s": 47195
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BRphaTf1.js",
-   "h": "d46b21075c867951d713043fd1d7117e326f26e6e79e8fc220e035f3c499b6f7",
+   "p": "assets/web-BczphX34.js",
+   "h": "554a6d3171e9b83a22e3a8647f49ae1373aeb5e8c1f94c2331ebfe68ad78dab0",
    "s": 1245
   },
   {
-   "p": "assets/web-CJBxIhL9.js",
-   "h": "16cd0673ef50cdfdca3d3b0161f800364b3d37e9b58fe5ad6a43a945e41ffeeb",
+   "p": "assets/web-Bx-l6gqo.js",
+   "h": "39f08672bb9e820a0ad6032a9fa29a9ce27fc6ec5948bbc54c8f8cc5c3f837b6",
    "s": 842
   },
   {
-   "p": "assets/web-DWqJCaiC.js",
-   "h": "49e25da66a24fe6ca86cafd49718c2ba253fa7daa30da643f610ea3df446eb84",
+   "p": "assets/web-Cd6DZDiJ.js",
+   "h": "1016821c94e3b19269c82770fc63b48d205e94e63d333def4639bd92269cb2cd",
    "s": 8672
   },
   {
    "p": "index.html",
-   "h": "ef2ec597c13fbc3d4f0b96299f94e2652bd3008807de16484c5911eb83cbb7f7",
+   "h": "04a64ac754bc454cdcaaec027ba55395034091f49381275980e9e70d2deee5ef",
    "s": 493
   }
  ]
