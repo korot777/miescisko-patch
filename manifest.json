@@ -1,8 +1,8 @@
 {
- "version": "0.12.56",
+ "version": "0.12.57",
  "shell": 1,
- "notes": "Jedna premia i jedna wada dla każdej skórki. Skórka Korota za maestrię premiuje pociski na dowolnym dystansie.",
- "date": "2026-12-01T19:36:25.668Z",
+ "notes": "Jedna premia bez wad dla każdej skórki. 76 bonusów sprawdzonych pod kątem broni i stylu 19 postaci.",
+ "date": "2026-12-01T19:46:52.843Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-CBA8kWJO.js",
-   "h": "edc82391855a9509d12893badbcf824e8bc12dc484825450bdae0f819b4e0591",
-   "s": 875301
+   "p": "assets/index-B0Rb-C9N.js",
+   "h": "bfd86adf15f3274582c42682108792a0ea46ad107705e9a35dffe472dadc775f",
+   "s": 872596
   },
   {
    "p": "assets/index-tgqS_BHV.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-By-Z5zSX.js",
-   "h": "95d96a66047ce9a82e476162a97178dec673959bbc9323b89b7bc708a38f1039",
+   "p": "assets/web-B7P2VeNx.js",
+   "h": "3e0b2826b2bee3d681e4bfab0d1387e817b02f1d5640bd3f49358567fdb250db",
    "s": 8672
   },
   {
-   "p": "assets/web-D7ixzaga.js",
-   "h": "d7943c628aa27b4e7f305ca4135b35f5c5ede5403cba95c2d41ef8b520a4a22e",
-   "s": 842
-  },
-  {
-   "p": "assets/web-jtFUpIv0.js",
-   "h": "b14d117cd6ea6ca7d456754edd3b43971d72fbc6945945e588205327979104a1",
+   "p": "assets/web-D882c0Sj.js",
+   "h": "f454e16f44d6072b0e454644224b9b46e33253fbf9bd95591fe9d22868fa4b32",
    "s": 1245
   },
   {
+   "p": "assets/web-Dvrj1Qz-.js",
+   "h": "eaba031a231d0f719dc73799c55e8b11dae057b46b22af11810a5accf97fcde1",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "072d5f06ef84daa3c489a6daf12e61af839f52a6a3a326ddff1c14bbf354a0ab",
+   "h": "1b65e33e78d44e85b80d2d53e72550804bba89a40bc1e69cd43c4666047ecf73",
    "s": 493
   }
  ]
