@@ -1,8 +1,8 @@
 {
- "version": "0.12.44",
+ "version": "0.12.45",
  "shell": 1,
- "notes": "Zejście: bezpieczne wejście, minimapa, pokoje boczne oraz 10 unikalnych przedmiotów.",
- "date": "2026-12-01T13:47:19.434299+00:00",
+ "notes": "Zejście: ciemne areny w pełnym kadrze, dwukierunkowe drzwi, balans pięter i poprawka skarbców Mapy Kolonii.",
+ "date": "2026-12-01T14:12:11.080618+00:00",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BgY7HVSb.js",
-   "h": "eb145c62114ad2448d973dfdc2068722ef7605440d1d0dce20170043cb8071fd",
-   "s": 860613
+   "p": "assets/index-DPLGyddS.js",
+   "h": "c6713e4006f6ab15163c1f5e0a16fd1f62f33f455cb96c5491374341041e8f69",
+   "s": 864797
   },
   {
-   "p": "assets/index-BuDIqJZ6.css",
-   "h": "02ac7f854f436d116fbfbb1d52d845a20d36e03dc513690e64a9a2ff3e65e4d8",
-   "s": 47749
+   "p": "assets/index-tgqS_BHV.css",
+   "h": "626dc8247cc4c8a4107e134cd8cbd367227225bacdebfe2a2391f1403a7c153d",
+   "s": 48033
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BKJqDiYZ.js",
-   "h": "4220231b5e6ce5a3a8dd2bfc882f3d60acf2494bf92d865256f58df9d55423db",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-Cj7ltWss.js",
-   "h": "708738ab39e055b9844b7f8701a20a475ef8ff3e42529ffb8b673d1746e498f6",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-CsOC6x2d.js",
-   "h": "32ed2357afb459bdd1207e8f9c9c72689ab045a349d18cc1ee3c41d6dac85295",
+   "p": "assets/web-C6Z0Es44.js",
+   "h": "61026e0647bce38752e1e942b89282fe4abed5f6d41e358f4a88442c310afc97",
    "s": 842
   },
   {
+   "p": "assets/web-CHiI5t9j.js",
+   "h": "6138a90cddce579c6df0db0747dff8314c307099a7e17d9894f06d0a5b336b60",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-sAZGz850.js",
+   "h": "778a77dae071281f0ab8ae6ada60b0d27bf2e2ac2aaef7788c94497bd3218cbe",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "a9cb16a2418112bb5d4b4a992d081376f90db966b7b82484a6dbddd45f0eb656",
+   "h": "9a04e9e7d0d57677b01431d0db8daba6d0ea4e020e45b3162531be6d5cdec707",
    "s": 493
   }
  ]
