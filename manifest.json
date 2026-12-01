@@ -1,8 +1,8 @@
 {
- "version": "0.12.53",
+ "version": "0.12.54",
  "shell": 1,
- "notes": "Balans 76 skórek i stałe szanse na mody broni w skarbcach, u kupca i po bossach.",
- "date": "2026-12-01T18:59:41.432137+00:00",
+ "notes": "Różne efekty skórek każdej postaci i balans rodzin broni.",
+ "date": "2026-12-01T19:19:41.302951+00:00",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-k7SXzc3R.js",
-   "h": "b0a535936181a23de64e2746bfaec5fad44258fa609a49c8de51e71b5f2a95df",
-   "s": 873937
+   "p": "assets/index-p-BpXD6l.js",
+   "h": "908981b6eb6b7b9ddb977e03e7b0b885190e499e810722f6e2d1ded0b9ac1985",
+   "s": 876306
   },
   {
    "p": "assets/index-tgqS_BHV.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-Bjrcu-SN.js",
-   "h": "2deb2de14c0882e6abc847f0015604a1eef5808159d689c3d5c828fe84cc7962",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-BqVYjns3.js",
-   "h": "a470d77297f71d51d317d342e05f8338535e881be456f9181f1c4e59ba502b74",
+   "p": "assets/web-CNalnWSt.js",
+   "h": "b0aeb4603d68583bc4c3e4fea90ff6b423f7f494fcbd3441bacfe7ec348893e8",
    "s": 842
   },
   {
-   "p": "assets/web-bio95ZgY.js",
-   "h": "d40ddb1a5a0908bd9e8d99a8901e8844c8b07649a813738cedbd5cb700293fe3",
+   "p": "assets/web-DHdw-OYm.js",
+   "h": "5a53b8a24d33a602c2b72c512cd7712f090fc99800fd6c2843eb3fc05a8f551c",
    "s": 1245
   },
   {
+   "p": "assets/web-minXbgRq.js",
+   "h": "886c2a23fe49b87c56ec51cf2871e86870138dd629869a02656d86f348ac4bcc",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "eb99fbd0b95d8d13904a8adf170c33b877280f439e790adc10d8b7c0753516b4",
+   "h": "e860d3933feae7d0097d56b783b37ca3f33734b6c88f88875abe4bf118878a31",
    "s": 493
   }
  ]
