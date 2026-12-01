@@ -1,8 +1,8 @@
 {
- "version": "0.12.33",
+ "version": "0.12.34",
  "shell": 1,
- "notes": "Podpowiedzi połączeń: szare gdy brakuje części, fioletowe gdy się połączy",
- "date": "2026-12-01T00:18:07.052Z",
+ "notes": "Podpowiedzi ewolucji: fioletowe, gdy masz drugi składnik",
+ "date": "2026-12-01T00:31:26.455Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BVfwxVuF.js",
-   "h": "2e061bdda6498877c8b3d89abd2c1e01985812d00123ead2bfb89773636181fc",
-   "s": 831781
+   "p": "assets/index-CrdItZGq.js",
+   "h": "a6cf9fe226bf21584ef688714c853afa27f6e1ec5b8f23adc6d1ed1355beb742",
+   "s": 832110
   },
   {
    "p": "assets/index-DNBAiCEd.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BczphX34.js",
-   "h": "554a6d3171e9b83a22e3a8647f49ae1373aeb5e8c1f94c2331ebfe68ad78dab0",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-Bx-l6gqo.js",
-   "h": "39f08672bb9e820a0ad6032a9fa29a9ce27fc6ec5948bbc54c8f8cc5c3f837b6",
+   "p": "assets/web-CUhdmIog.js",
+   "h": "b9ec7821d54160700db4d53eff46ae1241e3af3b557a159f8e3e4914748bbe2d",
    "s": 842
   },
   {
-   "p": "assets/web-Cd6DZDiJ.js",
-   "h": "1016821c94e3b19269c82770fc63b48d205e94e63d333def4639bd92269cb2cd",
+   "p": "assets/web-DCDhAvHn.js",
+   "h": "b1d3f14cbcdc57f42304d00bfc98b412e900aa2f20a6679912d82d54c6db39d9",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-DwOoPEmc.js",
+   "h": "98b768b3727883cadf0a35c45abda1ee13774c509aa6003beddf990ad70f9189",
    "s": 8672
   },
   {
    "p": "index.html",
-   "h": "04a64ac754bc454cdcaaec027ba55395034091f49381275980e9e70d2deee5ef",
+   "h": "d4726efe8d5a56dbfdf0f040f46ef77d5aa689daa7f754799a00665ab31dc8a1",
    "s": 493
   }
  ]
