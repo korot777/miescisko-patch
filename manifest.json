@@ -1,8 +1,8 @@
 {
- "version": "0.12.50",
+ "version": "0.12.51",
  "shell": 1,
- "notes": "Trudny: tylko mocniejsza kara za siłę buildu",
- "date": "2026-12-01T17:19:16.491Z",
+ "notes": "Większa chorągiew Sztandaru Osiedla i wyższy maszt.",
+ "date": "2026-12-01T18:07:08.837007+00:00",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BsH4UxqX.js",
-   "h": "6ff83ef0429a7b27116f69f02b1968405b06307a650c7f0be98490d379ab19e1",
-   "s": 868972
+   "p": "assets/index-DoozIZfR.js",
+   "h": "31f5460d9078a6a4e4a96cb714fd0b08bea36e91e7fd4447278a385904c2e9a6",
+   "s": 869439
   },
   {
    "p": "assets/index-tgqS_BHV.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-C612bNOU.js",
-   "h": "2fbc95bfa03893bba14c1734976259e2623daa7604c273a2108ef6462420075b",
+   "p": "assets/web-BRJplnxL.js",
+   "h": "21fd0f255f1b7d6678a1684ea30af71cf8cf15054794eb73ad1160b82d18ed44",
    "s": 1245
   },
   {
-   "p": "assets/web-CKNpTED1.js",
-   "h": "2132e7181cd4de66fce6c1008d1fc5217e76ea2c58811727423922fb7e0e123a",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-CeCwkNU6.js",
-   "h": "0d98417ceeb30641b30a63f9297d04e91e24770a650fb692bab7b9f516bde0dc",
+   "p": "assets/web-DSsg5LBR.js",
+   "h": "60801fd33bf24a65286ec2fbf25371f2e23515af5ae2ed6d8ac72798e3a724f0",
    "s": 842
   },
   {
+   "p": "assets/web-DVnqqvaY.js",
+   "h": "b8d0b3dbb3d9f8677a45dca202bd14723de885855961edc46eb1161dc578f32c",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "92b556ea91ad7761ff559c1446a0a4b07c5ac02a17fc751abc40843304629578",
+   "h": "01bbcc6178680418455c7a674492b0a5c9af2a4cf75c5ad5352c4bee1ed5759b",
    "s": 493
   }
  ]
