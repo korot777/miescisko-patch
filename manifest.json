@@ -1,8 +1,8 @@
 {
- "version": "0.12.39",
+ "version": "0.12.40",
  "shell": 1,
- "notes": "Mody broni: większe haczyki (−30 HP, −4/−6 pancerza, −18% szybkości/obrażeń, −25% XP, +18% cooldownu)",
- "date": "2026-12-01T01:44:28.832Z",
+ "notes": "Mody broni: haczyki powiązane z działaniem moda (zamiast ogólnych minusów), Obrotowe Krzesło −25%",
+ "date": "2026-12-01T01:52:42.634Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-D3K8tj8F.js",
-   "h": "54728eae2d2b26fa1623d1a6e520dcd515b5f4a411187c3194254ac200183369",
-   "s": 835459
-  },
-  {
    "p": "assets/index-DNBAiCEd.css",
    "h": "67ef4ca3e51908f6b88e5661c8cff2cc74b5be3156593990e2b936bacf2074c0",
    "s": 47195
+  },
+  {
+   "p": "assets/index-NFl6-lqR.js",
+   "h": "bf8462c0034221173b0990467a4ad5e336998d87fcba1c50f276e9181f8e6380",
+   "s": 835691
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-CJ6yynzt.js",
-   "h": "897c01b088e5611bac6f68355c79f4c654e0dffa123ef6853e02485e13889cb2",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-CtUlsw-0.js",
-   "h": "ff26e84d6e01d36f69b0760695541ebd8b78b1bea35b262e231cf55a328144a5",
+   "p": "assets/web-C0lBJI_C.js",
+   "h": "8831cb78c039463f362b77366bc29a1e3b45a6eaf1366a73e24d5ec05239cec7",
    "s": 842
   },
   {
-   "p": "assets/web-DX2g8bbf.js",
-   "h": "cd9453e0b55ca10c37c8a8454b01d54d42588b21175b19cfb7839f2d716c1339",
+   "p": "assets/web-ClsJSo1f.js",
+   "h": "db0c5baa9755f3e19dadb97e7c7481908cbb34f0d6090430ab3b1ea487c83fdc",
    "s": 8672
   },
   {
+   "p": "assets/web-D67DvsPK.js",
+   "h": "1840d344ba25791e47458f360aab0dc09e59a17a63064accab41f5a318f8b6e8",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "931b08db7ef27d560937165fc8fcb7ec0e7808e08d4249dd52abae5a06550a33",
+   "h": "0a5b8201c5e69e6b8d60d7fa2694ea241df956ddf586382ec20600af2083fb68",
    "s": 493
   }
  ]
