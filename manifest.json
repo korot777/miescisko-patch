@@ -1,8 +1,8 @@
 {
- "version": "0.12.54",
+ "version": "0.12.55",
  "shell": 1,
- "notes": "Różne efekty skórek każdej postaci i balans rodzin broni.",
- "date": "2026-12-01T19:19:41.302951+00:00",
+ "notes": "Wspólny budżet mocy 76 skórek i uproszczone premie.",
+ "date": "2026-12-01T19:27:46.716734+00:00",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-p-BpXD6l.js",
-   "h": "908981b6eb6b7b9ddb977e03e7b0b885190e499e810722f6e2d1ded0b9ac1985",
-   "s": 876306
+   "p": "assets/index-DctLZRAx.js",
+   "h": "b0f36d81b2caf84b3404db1ecfa0fa642c5d5577ee70baa30fcc2cb8ca43347b",
+   "s": 878562
   },
   {
    "p": "assets/index-tgqS_BHV.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-CNalnWSt.js",
-   "h": "b0aeb4603d68583bc4c3e4fea90ff6b423f7f494fcbd3441bacfe7ec348893e8",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DHdw-OYm.js",
-   "h": "5a53b8a24d33a602c2b72c512cd7712f090fc99800fd6c2843eb3fc05a8f551c",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-minXbgRq.js",
-   "h": "886c2a23fe49b87c56ec51cf2871e86870138dd629869a02656d86f348ac4bcc",
+   "p": "assets/web-BOOL5soV.js",
+   "h": "feb4e8f7d0c90ca02c522f80894e4bbf7fda7237211969b319d1f9007691db1a",
    "s": 8672
   },
   {
+   "p": "assets/web-BgxB2V1r.js",
+   "h": "24400957dd70976b0be677792f4394834a6bdbce58341a33c15dc4eb1b368f23",
+   "s": 842
+  },
+  {
+   "p": "assets/web-D4WiANzb.js",
+   "h": "6171ac57f65bc73d132e300efd58639018f0b877d3aa9ee4726ad9f55d8b06b0",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "e860d3933feae7d0097d56b783b37ca3f33734b6c88f88875abe4bf118878a31",
+   "h": "4ce1db368c1a1daee7cd87b211eb30ac26057795987a96f5bc6c58dab1a98310",
    "s": 493
   }
  ]
