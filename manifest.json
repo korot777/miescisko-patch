@@ -1,8 +1,8 @@
 {
- "version": "0.12.38",
+ "version": "0.12.39",
  "shell": 1,
- "notes": "Mody broni: rzadsze (~3x), +50% obrażeń dla broni swojego typu, każdy ma haczyk (−HP/pancerz/szybkość/XP/cooldown)",
- "date": "2026-12-01T01:43:09.549Z",
+ "notes": "Mody broni: większe haczyki (−30 HP, −4/−6 pancerza, −18% szybkości/obrażeń, −25% XP, +18% cooldownu)",
+ "date": "2026-12-01T01:44:28.832Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-D-QGhVyF.js",
-   "h": "40218b945d6116f22bbfee3d914934937264533f249cf59d16fdddb872c18fa4",
-   "s": 835428
+   "p": "assets/index-D3K8tj8F.js",
+   "h": "54728eae2d2b26fa1623d1a6e520dcd515b5f4a411187c3194254ac200183369",
+   "s": 835459
   },
   {
    "p": "assets/index-DNBAiCEd.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-CeYo6Zma.js",
-   "h": "5ab3ae65b6b687c41c1bed1f4b037e5cdc0da1ac3acd4cec1d1eebeacf4a0457",
+   "p": "assets/web-CJ6yynzt.js",
+   "h": "897c01b088e5611bac6f68355c79f4c654e0dffa123ef6853e02485e13889cb2",
    "s": 1245
   },
   {
-   "p": "assets/web-DZZoSjQ-.js",
-   "h": "adca76025a8dfe198b71b6d38ffeacdfb2f74b702239d7c313440c0023228b29",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DrD4oAF4.js",
-   "h": "d2781a687dab181ef1e14ad70e5f56c87a77b39037893339ab11386c4cfb5eea",
+   "p": "assets/web-CtUlsw-0.js",
+   "h": "ff26e84d6e01d36f69b0760695541ebd8b78b1bea35b262e231cf55a328144a5",
    "s": 842
   },
   {
+   "p": "assets/web-DX2g8bbf.js",
+   "h": "cd9453e0b55ca10c37c8a8454b01d54d42588b21175b19cfb7839f2d716c1339",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "16e0f3ceb272fea3706119b48fd1a57bffa94fbee62c6293e875fb2b2e70f723",
+   "h": "931b08db7ef27d560937165fc8fcb7ec0e7808e08d4249dd52abae5a06550a33",
    "s": 493
   }
  ]
