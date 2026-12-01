@@ -1,8 +1,8 @@
 {
- "version": "0.12.35",
+ "version": "0.12.36",
  "shell": 1,
- "notes": "Balans przeklętych przedmiotów: mocniejsze minusy, maks. 2 na run",
- "date": "2026-12-01T00:51:04.493Z",
+ "notes": "Przeklęta Proca: +2 pociski, ×0,75 obrażeń",
+ "date": "2026-12-01T00:52:31.651Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BYQrNIgS.js",
-   "h": "3dba2ad9512da4ad736c92c73732836c2560c1bc40b479b0e0743477a8dbe87b",
-   "s": 832347
-  },
-  {
    "p": "assets/index-DNBAiCEd.css",
    "h": "67ef4ca3e51908f6b88e5661c8cff2cc74b5be3156593990e2b936bacf2074c0",
    "s": 47195
+  },
+  {
+   "p": "assets/index-TzMdroAO.js",
+   "h": "a4eb685da1f5dcc888ea0d50b3584a4fb29aaaa49a0d0fea389f7c19f3287c35",
+   "s": 832363
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BtscJb-z.js",
-   "h": "88ee305f07bb3c4719ae49e382f79357badf1717f469a934155d833e10fa342b",
+   "p": "assets/web-CW_4BgJO.js",
+   "h": "8434a225e8577419d8459c58b1cc4da7074133acec95c6a0f28231db81e24f83",
    "s": 842
   },
   {
-   "p": "assets/web-CrkKl5e-.js",
-   "h": "12cf63ab9ead49ee0d3db9869728ca8f33e19123252f448bf72e1083b59f78f9",
+   "p": "assets/web-D6ZVGyRr.js",
+   "h": "0b3dd42182bfe7b6668115adb0800ba2d490602c94bedab9bd9f9b6b00a89f22",
    "s": 8672
   },
   {
-   "p": "assets/web-QBT37UbM.js",
-   "h": "0a9d8bbd2120711015067bd3bfa2b134eaf109078889e8e2572e7c06c5619afb",
+   "p": "assets/web-DR7GQjEU.js",
+   "h": "04e10a183a8aceffdac40906a87b2ca0ee0580315060e1f761b3eace2fae3f27",
    "s": 1245
   },
   {
    "p": "index.html",
-   "h": "d41ccc086a8e557b0ecaa4161ca8484459314f831c101b35bcc62c282f991fe4",
+   "h": "4142b26e9672c6961a35dce7d789b9a06641c6783023058961c1f578dc966e08",
    "s": 493
   }
  ]
