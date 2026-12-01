@@ -1,8 +1,8 @@
 {
- "version": "0.12.45",
+ "version": "0.12.46",
  "shell": 1,
- "notes": "Zejście: ciemne areny w pełnym kadrze, dwukierunkowe drzwi, balans pięter i poprawka skarbców Mapy Kolonii.",
- "date": "2026-12-01T14:12:11.080618+00:00",
+ "notes": "Zejście: większa minimapa, koniec wiszących napisów, czyste areny i poprawki nagród.",
+ "date": "2026-12-01T14:22:19.282798+00:00",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-DPLGyddS.js",
-   "h": "c6713e4006f6ab15163c1f5e0a16fd1f62f33f455cb96c5491374341041e8f69",
-   "s": 864797
+   "p": "assets/index-DBohN2Jv.js",
+   "h": "017af28cb3919a0f27568d70c0210087d068f2b879d7e48c894cde4d8ebb9e13",
+   "s": 865867
   },
   {
    "p": "assets/index-tgqS_BHV.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-C6Z0Es44.js",
-   "h": "61026e0647bce38752e1e942b89282fe4abed5f6d41e358f4a88442c310afc97",
-   "s": 842
-  },
-  {
-   "p": "assets/web-CHiI5t9j.js",
-   "h": "6138a90cddce579c6df0db0747dff8314c307099a7e17d9894f06d0a5b336b60",
+   "p": "assets/web-CdFAR1XT.js",
+   "h": "17dc63db335535573f2e5a208c846ae4366a94a1bba1dedf8025f03089ac486f",
    "s": 1245
   },
   {
-   "p": "assets/web-sAZGz850.js",
-   "h": "778a77dae071281f0ab8ae6ada60b0d27bf2e2ac2aaef7788c94497bd3218cbe",
+   "p": "assets/web-DC-6WPHP.js",
+   "h": "09bcf8fe8e9b6c5338571274cf3b53549dd5c6f8f4c67f61d7ec35674b167c0b",
    "s": 8672
   },
   {
+   "p": "assets/web-DRfOvU70.js",
+   "h": "f2320d86ae72940c4827d0d4a7809d3d7077e4a8ca0034a62ace11023f9f0207",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "9a04e9e7d0d57677b01431d0db8daba6d0ea4e020e45b3162531be6d5cdec707",
+   "h": "c1f1282be36da161822435b2767083e4573d8a4fe5dfc83eec19164bf7c45fa8",
    "s": 493
   }
  ]
