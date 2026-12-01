@@ -1,8 +1,8 @@
 {
- "version": "0.12.34",
+ "version": "0.12.35",
  "shell": 1,
- "notes": "Podpowiedzi ewolucji: fioletowe, gdy masz drugi składnik",
- "date": "2026-12-01T00:31:26.455Z",
+ "notes": "Balans przeklętych przedmiotów: mocniejsze minusy, maks. 2 na run",
+ "date": "2026-12-01T00:51:04.493Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-CrdItZGq.js",
-   "h": "a6cf9fe226bf21584ef688714c853afa27f6e1ec5b8f23adc6d1ed1355beb742",
-   "s": 832110
+   "p": "assets/index-BYQrNIgS.js",
+   "h": "3dba2ad9512da4ad736c92c73732836c2560c1bc40b479b0e0743477a8dbe87b",
+   "s": 832347
   },
   {
    "p": "assets/index-DNBAiCEd.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-CUhdmIog.js",
-   "h": "b9ec7821d54160700db4d53eff46ae1241e3af3b557a159f8e3e4914748bbe2d",
+   "p": "assets/web-BtscJb-z.js",
+   "h": "88ee305f07bb3c4719ae49e382f79357badf1717f469a934155d833e10fa342b",
    "s": 842
   },
   {
-   "p": "assets/web-DCDhAvHn.js",
-   "h": "b1d3f14cbcdc57f42304d00bfc98b412e900aa2f20a6679912d82d54c6db39d9",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DwOoPEmc.js",
-   "h": "98b768b3727883cadf0a35c45abda1ee13774c509aa6003beddf990ad70f9189",
+   "p": "assets/web-CrkKl5e-.js",
+   "h": "12cf63ab9ead49ee0d3db9869728ca8f33e19123252f448bf72e1083b59f78f9",
    "s": 8672
   },
   {
+   "p": "assets/web-QBT37UbM.js",
+   "h": "0a9d8bbd2120711015067bd3bfa2b134eaf109078889e8e2572e7c06c5619afb",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "d4726efe8d5a56dbfdf0f040f46ef77d5aa689daa7f754799a00665ab31dc8a1",
+   "h": "d41ccc086a8e557b0ecaa4161ca8484459314f831c101b35bcc62c282f991fe4",
    "s": 493
   }
  ]
