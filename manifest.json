@@ -1,8 +1,8 @@
 {
- "version": "0.12.51",
+ "version": "0.12.52",
  "shell": 1,
- "notes": "Większa chorągiew Sztandaru Osiedla i wyższy maszt.",
- "date": "2026-12-01T18:07:08.837007+00:00",
+ "notes": "15 augmentów, balans tarczy i klątw, szanse modów oraz odsłonięcie broni Kaspra.",
+ "date": "2026-12-01T18:44:48.109237+00:00",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-DoozIZfR.js",
-   "h": "31f5460d9078a6a4e4a96cb714fd0b08bea36e91e7fd4447278a385904c2e9a6",
-   "s": 869439
+   "p": "assets/index-d5GC-92H.js",
+   "h": "b025095365eff0b66d71c07cdf99d93717b714bc92801d8dbd13f1a207faff20",
+   "s": 873173
   },
   {
    "p": "assets/index-tgqS_BHV.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BRJplnxL.js",
-   "h": "21fd0f255f1b7d6678a1684ea30af71cf8cf15054794eb73ad1160b82d18ed44",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DSsg5LBR.js",
-   "h": "60801fd33bf24a65286ec2fbf25371f2e23515af5ae2ed6d8ac72798e3a724f0",
+   "p": "assets/web-BDEPPRZi.js",
+   "h": "5c6c6df8f7cec92dd49861b97c2ab72ab4ef1316d10807c866704bc4a1955d1e",
    "s": 842
   },
   {
-   "p": "assets/web-DVnqqvaY.js",
-   "h": "b8d0b3dbb3d9f8677a45dca202bd14723de885855961edc46eb1161dc578f32c",
+   "p": "assets/web-C54V1va6.js",
+   "h": "928a5a5d0ef383f740191ed6d6dee04389f813383f2d5297012f1dd350f6d8e6",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-qlMfN0Fq.js",
+   "h": "146447a3483e1f41d819c5d7c4524544197f290927180be35da4dccea86b7780",
    "s": 8672
   },
   {
    "p": "index.html",
-   "h": "01bbcc6178680418455c7a674492b0a5c9af2a4cf75c5ad5352c4bee1ed5759b",
+   "h": "a932690b697de4101c6aad6fbc2ac76dd641c92175de1859c46dd0f9c302bb18",
    "s": 493
   }
  ]
