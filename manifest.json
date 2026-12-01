@@ -1,8 +1,8 @@
 {
- "version": "0.12.36",
+ "version": "0.12.37",
  "shell": 1,
- "notes": "Przeklęta Proca: +2 pociski, ×0,75 obrażeń",
- "date": "2026-12-01T00:52:31.651Z",
+ "notes": "Przeklęta Proca: +10 pocisków, ×0,5 obrażeń",
+ "date": "2026-12-01T00:54:45.238Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
+   "p": "assets/index-DGrq2hXP.js",
+   "h": "bd7c71e5978a9957f0fca217e6345f6c7bc450ca39b2316c9cfa5987c64a42f1",
+   "s": 832363
+  },
+  {
    "p": "assets/index-DNBAiCEd.css",
    "h": "67ef4ca3e51908f6b88e5661c8cff2cc74b5be3156593990e2b936bacf2074c0",
    "s": 47195
-  },
-  {
-   "p": "assets/index-TzMdroAO.js",
-   "h": "a4eb685da1f5dcc888ea0d50b3584a4fb29aaaa49a0d0fea389f7c19f3287c35",
-   "s": 832363
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-CW_4BgJO.js",
-   "h": "8434a225e8577419d8459c58b1cc4da7074133acec95c6a0f28231db81e24f83",
-   "s": 842
-  },
-  {
-   "p": "assets/web-D6ZVGyRr.js",
-   "h": "0b3dd42182bfe7b6668115adb0800ba2d490602c94bedab9bd9f9b6b00a89f22",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DR7GQjEU.js",
-   "h": "04e10a183a8aceffdac40906a87b2ca0ee0580315060e1f761b3eace2fae3f27",
+   "p": "assets/web-CTQ3p2_j.js",
+   "h": "706cd10a9bc75d68a43a00a42ae95278086257f2ddec730d65384e9661fc55ae",
    "s": 1245
   },
   {
+   "p": "assets/web-D68UK6dn.js",
+   "h": "c5de92d31e85f885d3af68a844a105799b0265007e14c87105d52d73131268c3",
+   "s": 842
+  },
+  {
+   "p": "assets/web-DxnOQvvs.js",
+   "h": "cde6b4354c413d00ee5ac18b7db561a7f370a675008936069c1b9976f48c8eb1",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "4142b26e9672c6961a35dce7d789b9a06641c6783023058961c1f578dc966e08",
+   "h": "63b62d214e0d61430aad430aaa43e539e6b60422fac2921ea43eb65473371393",
    "s": 493
   }
  ]
