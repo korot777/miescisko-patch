@@ -1,8 +1,8 @@
 {
- "version": "0.12.46",
+ "version": "0.12.47",
  "shell": 1,
- "notes": "Zejście: większa minimapa, koniec wiszących napisów, czyste areny i poprawki nagród.",
- "date": "2026-12-01T14:22:19.282798+00:00",
+ "notes": "Zejście: pełnoekranowe pokoje, dopasowany HUD.",
+ "date": "2026-12-01T14:30:02.731591+00:00",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-DBohN2Jv.js",
-   "h": "017af28cb3919a0f27568d70c0210087d068f2b879d7e48c894cde4d8ebb9e13",
-   "s": 865867
+   "p": "assets/index-DE6x3HvT.js",
+   "h": "a503ba7918299fdf8aac895fb410cd4e0c2062009461710ec61b6e8018bf413c",
+   "s": 866883
   },
   {
    "p": "assets/index-tgqS_BHV.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-CdFAR1XT.js",
-   "h": "17dc63db335535573f2e5a208c846ae4366a94a1bba1dedf8025f03089ac486f",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DC-6WPHP.js",
-   "h": "09bcf8fe8e9b6c5338571274cf3b53549dd5c6f8f4c67f61d7ec35674b167c0b",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DRfOvU70.js",
-   "h": "f2320d86ae72940c4827d0d4a7809d3d7077e4a8ca0034a62ace11023f9f0207",
+   "p": "assets/web-C9-qkk7s.js",
+   "h": "84e2056f98f6485434c3800365befc9870a01a8a954ea44d4c2ac0c192e55aa0",
    "s": 842
   },
   {
+   "p": "assets/web-DB33lKLX.js",
+   "h": "6cd7c49628440148bf69bbcda2dd95eb736d7baed5a667bf2fdbc5dc0d0345df",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-foTyHAXK.js",
+   "h": "f2629048e0fff80e56cb1619884f74153f815430c9398ced7edf185f726b5211",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "c1f1282be36da161822435b2767083e4573d8a4fe5dfc83eec19164bf7c45fa8",
+   "h": "854856dfbe7f0d65b20206243fd3ab7f04bf21cc52e861f9a5d6a8849c911dfc",
    "s": 493
   }
  ]
