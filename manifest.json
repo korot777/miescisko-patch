@@ -1,8 +1,8 @@
 {
- "version": "0.12.37",
+ "version": "0.12.38",
  "shell": 1,
- "notes": "Przeklęta Proca: +10 pocisków, ×0,5 obrażeń",
- "date": "2026-12-01T00:54:45.238Z",
+ "notes": "Mody broni: rzadsze (~3x), +50% obrażeń dla broni swojego typu, każdy ma haczyk (−HP/pancerz/szybkość/XP/cooldown)",
+ "date": "2026-12-01T01:43:09.549Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-DGrq2hXP.js",
-   "h": "bd7c71e5978a9957f0fca217e6345f6c7bc450ca39b2316c9cfa5987c64a42f1",
-   "s": 832363
+   "p": "assets/index-D-QGhVyF.js",
+   "h": "40218b945d6116f22bbfee3d914934937264533f249cf59d16fdddb872c18fa4",
+   "s": 835428
   },
   {
    "p": "assets/index-DNBAiCEd.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-CTQ3p2_j.js",
-   "h": "706cd10a9bc75d68a43a00a42ae95278086257f2ddec730d65384e9661fc55ae",
+   "p": "assets/web-CeYo6Zma.js",
+   "h": "5ab3ae65b6b687c41c1bed1f4b037e5cdc0da1ac3acd4cec1d1eebeacf4a0457",
    "s": 1245
   },
   {
-   "p": "assets/web-D68UK6dn.js",
-   "h": "c5de92d31e85f885d3af68a844a105799b0265007e14c87105d52d73131268c3",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DxnOQvvs.js",
-   "h": "cde6b4354c413d00ee5ac18b7db561a7f370a675008936069c1b9976f48c8eb1",
+   "p": "assets/web-DZZoSjQ-.js",
+   "h": "adca76025a8dfe198b71b6d38ffeacdfb2f74b702239d7c313440c0023228b29",
    "s": 8672
   },
   {
+   "p": "assets/web-DrD4oAF4.js",
+   "h": "d2781a687dab181ef1e14ad70e5f56c87a77b39037893339ab11386c4cfb5eea",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "63b62d214e0d61430aad430aaa43e539e6b60422fac2921ea43eb65473371393",
+   "h": "16e0f3ceb272fea3706119b48fd1a57bffa94fbee62c6293e875fb2b2e70f723",
    "s": 493
   }
  ]
