@@ -1,8 +1,8 @@
 {
- "version": "0.12.67",
+ "version": "0.12.68",
  "shell": 1,
- "notes": "0.12.67 — nowe grafiki wrogów i bossów",
- "date": "2026-12-02T13:38:11.382Z",
+ "notes": "0.12.68 — nowe dekoracje map, landmarki Wągrowca i Poznania",
+ "date": "2026-12-02T13:48:59.229Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -520,9 +520,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-bWMNhseu.js",
-   "h": "18e797a040fddd400a5224a58de1aecbaa07ffd3bd4299be30f6407e151b2d60",
-   "s": 920699
+   "p": "assets/index-q6UPx0K5.js",
+   "h": "616bc2c942f8f728f158e8ea1d174a919778618be4f8eadb279d49b5a671a373",
+   "s": 937060
   },
   {
    "p": "assets/index-uDnE2EcG.css",
@@ -930,23 +930,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BSHnYqpZ.js",
-   "h": "5c1804cb27fe536f91d0308e31d91ae99f98d37ca7f6d25974d7e4e22450037b",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-CJRQtn1V.js",
-   "h": "8a81909eb7b58529d7494b98d2ecb228b322471f39e66798bdf7ae92d26d26c6",
+   "p": "assets/web-CP2kSwYP.js",
+   "h": "bbd25b4b67861517bf4f349dd902a0bf9421408dfd59112822ef050085108f82",
    "s": 842
   },
   {
-   "p": "assets/web-D4-aYtgg.js",
-   "h": "915a3065adf12631c75e9953365c9907b8abddb22994c35c154ac94271dc1d6f",
+   "p": "assets/web-DYYL83gV.js",
+   "h": "6ffa95a6b1dc9fe67448909aba85462aaafbb7234efe68d2ebc6436ae905f47a",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-vqucAFg7.js",
+   "h": "68cc048a6c760332d7d7ab79bbb5c8316543574261c88a2fa09eb08d2a95d94a",
    "s": 1245
   },
   {
    "p": "index.html",
-   "h": "2f9db2a78bb404929afad5c17cabc749a7ba18ae710f1de1cb37538bf4118764",
+   "h": "e6b8657c2a98a1bf73e8aef00fa7034c90a4b8faaddf275390cc1788a03e5227",
    "s": 493
   }
  ]
