@@ -1,8 +1,8 @@
 {
- "version": "0.12.63",
+ "version": "0.12.64",
  "shell": 1,
- "notes": "Nowa muzyka: przygodowa per mapa, cięższe brzmienie przy bossie",
- "date": "2026-12-02T13:10:06.036Z",
+ "notes": "Nowe animacje postaci: obrażenia, unik, rzut, level up, idle, śmierć",
+ "date": "2026-12-02T13:11:45.645Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BB1KKhXX.js",
-   "h": "dcac92d54d99f48f479a9cf8b09b1d57fcb17abf154c3be90704e67250c93474",
-   "s": 894597
-  },
-  {
    "p": "assets/index-COluztTA.css",
    "h": "24a992ea438a0af48cb7474e3ea58dd04b9f2a6568ad08f7da89c4e84c918ab0",
    "s": 49644
+  },
+  {
+   "p": "assets/index-Cmrs5j0y.js",
+   "h": "2ba16b9d87735965f12aaa1f3610143fdbb804470faa4ed493441ba4f2b18a73",
+   "s": 898800
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BfRlY1aL.js",
-   "h": "dce1cda1f0f9db6f775f903608ee8c5bc12f798dba19e94f317892e36fe7a75e",
+   "p": "assets/web-BUeg5nwU.js",
+   "h": "c11a3f3591ae4ccdce6c848f91c015f85a10eafb16a0cf00642c1f1f3755fd19",
    "s": 8672
   },
   {
-   "p": "assets/web-Brdh8UWM.js",
-   "h": "39970813133a7554460bd6482d84b6811c0b4e377c62ad9943fe5cb9b74d51fc",
+   "p": "assets/web-DR3_U4SU.js",
+   "h": "a844ad8ddb00a6804b826b3b9e0eb25ff72e562d57eaea09a80865a55aaf8ee0",
    "s": 1245
   },
   {
-   "p": "assets/web-O28m9K7w.js",
-   "h": "c5d6c18528e289ccbfa2048819729160be112c62e88f01e86d2a54f8a854762d",
+   "p": "assets/web-xMjV_RNp.js",
+   "h": "0dd122c6dfcd92d67ae167093c25fdbd5994a40ed175d28ea1f13871700f0e40",
    "s": 842
   },
   {
    "p": "index.html",
-   "h": "06b44ec0f487161bb838fb37bea33a652802f4088c98a6a3ec0e845bc1e5d3a9",
+   "h": "12f0a01e0ec2f34fd3577996a88795f77a9d8470a26a467716573b7b441afbc3",
    "s": 493
   }
  ]
