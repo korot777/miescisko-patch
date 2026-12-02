@@ -1,8 +1,8 @@
 {
- "version": "0.12.87",
+ "version": "0.12.88",
  "shell": 1,
- "notes": "Lepsze głosy postaci",
- "date": "2026-12-02T16:57:38.761Z",
+ "notes": "Dojrzalszy głos Korota",
+ "date": "2026-12-02T17:00:23.117Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -660,8 +660,8 @@
    "s": 12118
   },
   {
-   "p": "assets/index-C7r0iNUf.js",
-   "h": "6102eccec26c0a4407066e9bfae774e9d71559e97c28d49c514197321cb0f623",
+   "p": "assets/index-BQIH7v6e.js",
+   "h": "e25660900346be89c3f561b569dfcc8706efec9a348732e53a6c2461d49f4dd0",
    "s": 1036189
   },
   {
@@ -755,9 +755,9 @@
    "s": 12246
   },
   {
-   "p": "assets/korot_fail-CKZF4gcB.ogg",
-   "h": "f795c210b863686a27aabd2207fef4e5205cc1a18ff8d1c0500c7e9ff287afc8",
-   "s": 8178
+   "p": "assets/korot_fail-DrBcI362.ogg",
+   "h": "5a915a03860fd9ff50af8c1ab8a6457cd722130f41a7f50b199de095dfddf0fd",
+   "s": 8764
   },
   {
    "p": "assets/korot_greet-CWYUs5aJ.ogg",
@@ -765,14 +765,14 @@
    "s": 5004
   },
   {
-   "p": "assets/korot_refuse-B8__L_Mf.ogg",
-   "h": "c953ef6ce1e8352c8f0f7ba16de7909fd89aa30cc04c0d5bd16077f0d031c32e",
-   "s": 6794
+   "p": "assets/korot_refuse-B9OZbC5d.ogg",
+   "h": "a65781f8ef6f9f9774bb565ba79c9bbc9bd553a80d2e9b6b765ed566600c90fd",
+   "s": 7330
   },
   {
-   "p": "assets/korot_win-MAcwGU1G.ogg",
-   "h": "45edb5ab8537eb814121c2af403d4e63321109a6e8fa191e723c2b983d7ae0e1",
-   "s": 12070
+   "p": "assets/korot_win-2zLWX2kh.ogg",
+   "h": "64bbefa25e82b4e36d0a0d87132ec82265c8880d052b4dff7136065f2eb5c52d",
+   "s": 12527
   },
   {
    "p": "assets/kristov_fail-2h94WF2l.ogg",
@@ -1385,23 +1385,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-BB_IUTQ6.js",
-   "h": "b0849f6b5b4035b9ac9c6f53e806e962ed2e5f8dc056f8d3ab0ed5598323261d",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-Cv3pErFY.js",
-   "h": "10ba86a413a85906769a2d9afe86796ee5463f5477d1c4b3cf7fe9fa97e59218",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DFkZqEjy.js",
-   "h": "eb43d390cfbd0399779dde9ba9d7bd5df802bbf594ac8ce866cf77205a7e193e",
+   "p": "assets/web-CL9LAB3b.js",
+   "h": "358ef7763754db9569ef036f4faa840e940fd1b1631d1ff4e0cf6e8ec8eeaada",
    "s": 1245
   },
   {
+   "p": "assets/web-Dl7Au0bt.js",
+   "h": "14b34ec202443fbe24477d0d118098498b1e3fa0c36683c0f8fef6e66c7d9f61",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-Hu6ZOW3z.js",
+   "h": "9bccf6b19f0706b6103786a401845c8511f0a492b1feed83944504233bf8bb79",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "9ebf5346927a30c32085286121c04e3007998a66a97682c4bbd198cc166ce144",
+   "h": "a2c8ac17abf1871ce588de720aec4adf8ab3dccc5fb80d2579744be98994122e",
    "s": 493
   }
  ]
