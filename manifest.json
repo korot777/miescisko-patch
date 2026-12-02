@@ -1,8 +1,8 @@
 {
- "version": "0.12.72",
+ "version": "0.12.73",
  "shell": 1,
- "notes": "0.12.72 — HUD na telefonie",
- "date": "2026-12-02T14:15:56.106Z",
+ "notes": "0.12.73 — menu jako kartoteka, wszystkie okna w stylu kartki",
+ "date": "2026-12-02T14:20:59.694Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -520,14 +520,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BUdqy1ve.js",
-   "h": "d0ce8c9f898dd0dd31a40ef15a183a0acd69b3f096d3243c82ad994dcf11af93",
-   "s": 969851
+   "p": "assets/index-ULZuTv80.js",
+   "h": "c6c63cb6100762514ee71ede91baa67a2577340114948029f966d73fd59a80af",
+   "s": 971316
   },
   {
-   "p": "assets/index-Bq-AGcyw.css",
-   "h": "300d909209911b3105f427b0ed6d43614f7aee1a9403ee5ad9ff858da0406017",
-   "s": 66224
+   "p": "assets/index-Yjr5iZDm.css",
+   "h": "d350a1d9a877c8256389da2370a02371d4762d3484be14f57eb3b26fe9b2f813",
+   "s": 76844
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -930,23 +930,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-Bx9uPh8s.js",
-   "h": "dbc1c5e9a7bf906558cd0ee7dd07445cf9bde9513c8c197b3142fe795ec97182",
+   "p": "assets/web-D32QQd_T.js",
+   "h": "87a5488a19621341888d6e83cc6a23bc1c58085d163ad30546168a75004b2d2a",
    "s": 842
   },
   {
-   "p": "assets/web-CJSCij91.js",
-   "h": "454a4aa5bd77dd013ea698f26c3adae8a1f165665477dd08eb419f211f3bd47f",
+   "p": "assets/web-jysUnH3M.js",
+   "h": "11bd89a8dc17abd141daa4a342d83c142a611d997ea6f919c1cc114f639d5ca9",
    "s": 1245
   },
   {
-   "p": "assets/web-CgPpyZUx.js",
-   "h": "53c4963ebfb1c6f6c932e43224a4082a0cd404e77ccf2a8a75b2d710c85531f5",
+   "p": "assets/web-ndS8IaA6.js",
+   "h": "94bf126c38a21b6c56bc10a4a29c4f909f61eda4c2c66becdc03fbf770bafa4d",
    "s": 8672
   },
   {
    "p": "index.html",
-   "h": "3dfcd58ff3f6d57eda08bfb78c25fff82fcd58c7bb154ab93f16585d77ebeef2",
+   "h": "2e945527901e47b795344c08882d9f6601f25850e370c0d9dc849765466e33f4",
    "s": 493
   }
  ]
