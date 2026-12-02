@@ -1,8 +1,8 @@
 {
- "version": "0.12.78",
+ "version": "0.12.79",
  "shell": 1,
- "notes": "Naprawione karty wyboru mapy, czytelniejsze małe przyciski i odblokowania.",
- "date": "2026-12-02T15:38:03.088Z",
+ "notes": "Prawdziwe gitary: 2 rockowe utwory na mapach na zmianę, epicki rock przy bossie",
+ "date": "2026-12-02T15:39:47.633Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -13,6 +13,11 @@
    "p": "assets/bitter-latin-wght-normal-C8X_T8j_.woff2",
    "h": "0efe0fbe6068354f3fad5a88bf31384051206652468eaa22232119354e7ea423",
    "s": 34072
+  },
+  {
+   "p": "assets/boss-CJ6wEKO2.mp3",
+   "h": "8125b1036cee8859ec531a0ed0418a5bc416e7b52aa3cb5db9e7062cf563d315",
+   "s": 2274787
   },
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -515,6 +520,16 @@
    "s": 19705
   },
   {
+   "p": "assets/explore1-BVKc6FuI.mp3",
+   "h": "f0b170caf5de585b5bd644234f6eb4b48010d3feac2baf11b996f57e3b85c5d4",
+   "s": 2691283
+  },
+  {
+   "p": "assets/explore2-X0F3wY1j.mp3",
+   "h": "2b731e63b334ff50a838789c47b7ec9d7cf2bb9106bc49e4ecc05feba3d845a4",
+   "s": 3492093
+  },
+  {
    "p": "assets/face_eryk_menu-FOP-39_6.jpg",
    "h": "36628c5c1e39a17d5d4d61ea69a1d17f28ea293f28701c9d333d0b1a9b86606d",
    "s": 14407
@@ -555,9 +570,9 @@
    "s": 12684
   },
   {
-   "p": "assets/index-B5iEfM6f.js",
-   "h": "0ee751232631ca074cf759bcc05341d7d4e466fd7be74cc7c95dab855582ef64",
-   "s": 975433
+   "p": "assets/index-C-vKJ307.js",
+   "h": "686e016564e41449e5a62c2590c4e1464b762f9ff1033028f6e1f48286dcc11f",
+   "s": 976453
   },
   {
    "p": "assets/index-D_PVkzN9.css",
@@ -965,23 +980,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-C7VMqfP6.js",
-   "h": "4a56c6e29228c4c5bfee4b1639bc56b94b7244157faf49b782306822eef52d95",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DrzwrQcx.js",
-   "h": "69d2fbaa1b6e51ee48afd56e543a6fe8797289593f36593675cf687b0742b1a1",
+   "p": "assets/web-D1q_qmOR.js",
+   "h": "87795f4310315eb282c473a01e05d2123776b376b47e2200b7344414bcffed57",
    "s": 8672
   },
   {
-   "p": "assets/web-U8DUALZx.js",
-   "h": "9cb9b383d649b386250cc62bf35dbb34bfb0252f6beb2d642be239df88fc5aef",
+   "p": "assets/web-D9hbbOH0.js",
+   "h": "1bb93c28249d20f1922be5cc991518d4c9875587d01367cd5951df750bc9d241",
+   "s": 842
+  },
+  {
+   "p": "assets/web-nTfIu0HB.js",
+   "h": "1af45d240dd74923d92f96b05a27729814711794fa47b133575729cbd9c9ae8a",
    "s": 1245
   },
   {
    "p": "index.html",
-   "h": "86f25d1888bd937ddbd965cc31ce47fa4e0b666c52cfff154f6123644de74d15",
+   "h": "619e596c9ff88b11726fc8b4b4ebb212da1a6810834bb5fdb2991341678e67d3",
    "s": 493
   }
  ]
