@@ -1,8 +1,8 @@
 {
- "version": "0.12.61",
+ "version": "0.12.62",
  "shell": 1,
- "notes": "Odświeżono otoczenie 64 landmarków na 17 mapach, w tym Jezioro Durowskie i Osiedle Michałowskie.",
- "date": "2026-12-02T00:42:50.997Z",
+ "notes": "Ostry HUD przy obniżonej jakości, bumerangi wracają do ręki, trudność na ekranie postaci, karuzela osiągnięć.",
+ "date": "2026-12-02T12:15:40.917Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-CO7iQ7mc.js",
-   "h": "ca45da4dcf253efacef915f4c71611e75a23c2abddbfbebfd57ea62729cdaf52",
-   "s": 885989
+   "p": "assets/index-COluztTA.css",
+   "h": "24a992ea438a0af48cb7474e3ea58dd04b9f2a6568ad08f7da89c4e84c918ab0",
+   "s": 49644
   },
   {
-   "p": "assets/index-CV4ud5XX.css",
-   "h": "a6cb6cbb2e7c3ba51ead4965bacbd76a9c353be9602c8ff4e9620d897af31699",
-   "s": 48264
+   "p": "assets/index-DKo9xLLB.js",
+   "h": "07043596352d42ef14a87953d1ad46739047977bdbcbaee4c8eeeea849cd2a47",
+   "s": 889911
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-ByXczO8G.js",
-   "h": "f8beff8b36a5dfe9d193bd9ba0d63b1c6df330bc19600a59dea67b84da905175",
-   "s": 842
-  },
-  {
-   "p": "assets/web-D7G5TDLA.js",
-   "h": "01c73d327d45798ee83dab5c8274960d99ccc68ea42a78a0b0a5d65311bbed86",
+   "p": "assets/web-BaqySbac.js",
+   "h": "f6ba4a44c6adb9a8ee52fe65f31d07df6d25b890028d4edc1f2376317e2c9279",
    "s": 8672
   },
   {
-   "p": "assets/web-DLXOqJc5.js",
-   "h": "b62edf8cb630b1fdd65f7794e8e2e40bf56047cd142325913e04b84774ec6f9f",
+   "p": "assets/web-BdKjTGYb.js",
+   "h": "c90d1e3320bb1186379db5d7eac0b3f5a31b0c25383490a4399245c892936ac4",
+   "s": 842
+  },
+  {
+   "p": "assets/web-w-CYwzJU.js",
+   "h": "324988118dcd4672f3ec76cc10304b2b8b2495f154fea5b4dd0f01c99af59071",
    "s": 1245
   },
   {
    "p": "index.html",
-   "h": "e2afe3cbfa3eb6c39280668f70d8e0a9012bb4e78a1a3e769a0b38158cccda8f",
+   "h": "fa0d1be0074c645b65b0e5c58031c5850d18d30f1c31be64751a3b8e76de0e88",
    "s": 493
   }
  ]
