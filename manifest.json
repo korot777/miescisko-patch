@@ -1,53 +1,13 @@
 {
- "version": "0.12.88",
+ "version": "0.12.89",
  "shell": 1,
- "notes": "Dojrzalszy głos Korota",
- "date": "2026-12-02T17:00:23.117Z",
+ "notes": "NPC bez głosów (tylko tekst)",
+ "date": "2026-12-02T17:15:03.868Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
    "h": "8b1ea412679c6f827eaad5f20fad7a52fb86ccd577e23e4b3a36754f1b9e4c27",
    "s": 2895665
-  },
-  {
-   "p": "assets/adam_fail-CjMkZViz.ogg",
-   "h": "7cc78398f93b5bbddfbdd0a34163124aa3d3228218ee2892a8387ee1c984eb6e",
-   "s": 6982
-  },
-  {
-   "p": "assets/adam_greet-BzL6dAPV.ogg",
-   "h": "243bd83c5edd42e4874d42ea869313fa83156aaea4dee4a7aa5850c1b3a0aa23",
-   "s": 15257
-  },
-  {
-   "p": "assets/adam_refuse-BoMxcHLg.ogg",
-   "h": "d3d706d8652c409915ab671bca8402694dd9ac8b170fa5437087d8e75dfeb5be",
-   "s": 9362
-  },
-  {
-   "p": "assets/adam_win-DJB4JSOc.ogg",
-   "h": "6c09a8d9562582c9be92e95cc036de67b1840481928e18fe902e23f7f7fc6154",
-   "s": 17665
-  },
-  {
-   "p": "assets/agnieszka_fail-Bg9-uzQW.ogg",
-   "h": "a79823cab358c47bc43a78603ad90bad69da3f38576ef8134b3aa08bf77a9bc7",
-   "s": 7322
-  },
-  {
-   "p": "assets/agnieszka_greet-CmQrpv79.ogg",
-   "h": "0462081e1028dd105cb40af0d81f871ed896016ae3dcd34492a461bfe6c91d59",
-   "s": 13704
-  },
-  {
-   "p": "assets/agnieszka_refuse-DrUAoADx.ogg",
-   "h": "dbb14c9c5ab1117e37198f5fb387aaa3a3cc15065da060b4ca4cb0f1d4c8ed29",
-   "s": 7781
-  },
-  {
-   "p": "assets/agnieszka_win-8XbdddFL.ogg",
-   "h": "7b0a52d823f4e37cbeee1f67a04b6dfbf89bc1739d8a1a87e1cc7b0ec4483558",
-   "s": 12884
   },
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -565,26 +525,6 @@
    "s": 19705
   },
   {
-   "p": "assets/eryk_fail-DyfeqtpZ.ogg",
-   "h": "64830f8a22baab1080853c519f71cf1934c59de38128d3880682d4b3a5df0fe1",
-   "s": 14573
-  },
-  {
-   "p": "assets/eryk_greet-CLbmfgdw.ogg",
-   "h": "9520e4a0bc269c5028bffe76560dc8c925677f4c74f2d62eb94272497ffd081c",
-   "s": 17960
-  },
-  {
-   "p": "assets/eryk_refuse-CqxD6zbK.ogg",
-   "h": "077168428844b9056299c5affaf78dc2b4a5bed2ce35bfacfa120b731ee780f4",
-   "s": 14921
-  },
-  {
-   "p": "assets/eryk_win-DmMVTsx8.ogg",
-   "h": "e67532b3f5a783e5b96050c290aad3b459183deaf75b6641bbe9b19e17ce847d",
-   "s": 15224
-  },
-  {
    "p": "assets/explore1-BVKc6FuI.mp3",
    "h": "f0b170caf5de585b5bd644234f6eb4b48010d3feac2baf11b996f57e3b85c5d4",
    "s": 2691283
@@ -640,94 +580,14 @@
    "s": 12684
   },
   {
-   "p": "assets/igor_fail-D9TjUF7r.ogg",
-   "h": "00578aa89f8ae3b5c1d9f96feee638d6e3c637965d11ef773bbee6ece077a056",
-   "s": 10783
-  },
-  {
-   "p": "assets/igor_greet-BGDSn3HV.ogg",
-   "h": "d2ad485f36ffb04836220bd02d99745006600707097cdca1787e24b266d49e9a",
-   "s": 14435
-  },
-  {
-   "p": "assets/igor_refuse-Be2vQ-UP.ogg",
-   "h": "2e60628b2c6fe85f908bb066990a3ca7941065c13c69bada3dcbf34f31838318",
-   "s": 8635
-  },
-  {
-   "p": "assets/igor_win-BMpggSOO.ogg",
-   "h": "9c0473cf4f0a3dc3748011e2ad964adb991b3f3dba8747f9ffbf84e99eb93120",
-   "s": 12118
-  },
-  {
-   "p": "assets/index-BQIH7v6e.js",
-   "h": "e25660900346be89c3f561b569dfcc8706efec9a348732e53a6c2461d49f4dd0",
-   "s": 1036189
-  },
-  {
    "p": "assets/index-D-Z5kSY3.css",
    "h": "7d7c1e78d806df15c1245462569204f68f83b95328cac271ab2a9fc1982ea053",
    "s": 100521
   },
   {
-   "p": "assets/juras_fail-xsj4Agrt.ogg",
-   "h": "8fd78b077cb30967f37d6f0233eb2b4677ddb09b13cd751c145716221806ec24",
-   "s": 10093
-  },
-  {
-   "p": "assets/juras_greet-DWjNDU-d.ogg",
-   "h": "02a07f7db0863d92dbdf09ec1f2483ea345e04e9adbe8b4203f503b4326c32a1",
-   "s": 15168
-  },
-  {
-   "p": "assets/juras_refuse-CmjqbGAd.ogg",
-   "h": "79b0a1db2b9e2da9c8435c675702e4e822ef1d26e59ddffd7ebbe627f3a9ad5c",
-   "s": 10974
-  },
-  {
-   "p": "assets/juras_win-BFD3Emm1.ogg",
-   "h": "45cf5ee0000bd86dffae16361d6c701e2ad7899846a42f51d541841106716920",
-   "s": 14852
-  },
-  {
-   "p": "assets/kanek_fail-BUw67c6Z.ogg",
-   "h": "e800f7d19224895fa426edc08813ddf71aa02c32aa8100f0a0d096fa03fd4856",
-   "s": 7085
-  },
-  {
-   "p": "assets/kanek_greet-LXNjj3PS.ogg",
-   "h": "0b9cede554f475a699fdfff70dcce8e8ae8ed5285c6aa7adf313be069e4b0e78",
-   "s": 16723
-  },
-  {
-   "p": "assets/kanek_refuse-DF8HnKeF.ogg",
-   "h": "33846ce57d597331a13362abb65bf1db640dfa9f8e3e0748a1e4ce03a6dbbf23",
-   "s": 6417
-  },
-  {
-   "p": "assets/kanek_win-CMiezK9x.ogg",
-   "h": "832d97652dafcdc18799b0421c7b740497398d0a088431eae07ed7daf0adcde5",
-   "s": 12351
-  },
-  {
-   "p": "assets/karol_fail-CXZ2pqz1.ogg",
-   "h": "f4ba2186c10ed120799cb6255582c1fd8232234d528e69ae8bc99e0277e776bc",
-   "s": 13915
-  },
-  {
-   "p": "assets/karol_greet-BO-IbiX6.ogg",
-   "h": "badb0e1749a6b9833fcb7b5038a728468f34a3fabf22a93d22599df8469dbcb4",
-   "s": 13776
-  },
-  {
-   "p": "assets/karol_refuse-sWqgUeF5.ogg",
-   "h": "c659b85449a6e356a418183423a89470d7774ef3465bd36e36ca155905a71f40",
-   "s": 6668
-  },
-  {
-   "p": "assets/karol_win-vmSPbPKr.ogg",
-   "h": "d13a47b967eb1bdbcaf6235925796e8465a8730d9f0313e5fb1fe0fcc9890414",
-   "s": 12597
+   "p": "assets/index-_i8sIPU6.js",
+   "h": "d252c515aafef777024a3f9e8e6df5f58a2422927920ee692d8e458d7c6ccb16",
+   "s": 1026928
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -735,254 +595,14 @@
    "s": 1772085
   },
   {
-   "p": "assets/klekotek_fail-BMZT4SYY.ogg",
-   "h": "af34dcb25cb5ca2e9e3df829acaffa98a9502b1f0e40d89468b1b344bce356c9",
-   "s": 9047
-  },
-  {
-   "p": "assets/klekotek_greet-jMAg48XQ.ogg",
-   "h": "55b12e0f77f81c1e3e48a7ad03b70c5f7d4604f87f710ad868dcc6812a2e220f",
-   "s": 16140
-  },
-  {
-   "p": "assets/klekotek_refuse-CJnIhJv-.ogg",
-   "h": "e9535b0079211b25f2e3022852dcd53ade522680c3c995b94407a11a2ead902c",
-   "s": 9482
-  },
-  {
-   "p": "assets/klekotek_win-BGDO3mv3.ogg",
-   "h": "a6b41747833a6295d41b71c943836fd61e8ba5dcca6291dd68e6ef94a7a03570",
-   "s": 12246
-  },
-  {
-   "p": "assets/korot_fail-DrBcI362.ogg",
-   "h": "5a915a03860fd9ff50af8c1ab8a6457cd722130f41a7f50b199de095dfddf0fd",
-   "s": 8764
-  },
-  {
-   "p": "assets/korot_greet-CWYUs5aJ.ogg",
-   "h": "1d8e35ff8ab57aae8dfdd732a9b3ea7d1d80bd479bcf8a023b190fee3d0c1ef4",
-   "s": 5004
-  },
-  {
-   "p": "assets/korot_refuse-B9OZbC5d.ogg",
-   "h": "a65781f8ef6f9f9774bb565ba79c9bbc9bd553a80d2e9b6b765ed566600c90fd",
-   "s": 7330
-  },
-  {
-   "p": "assets/korot_win-2zLWX2kh.ogg",
-   "h": "64bbefa25e82b4e36d0a0d87132ec82265c8880d052b4dff7136065f2eb5c52d",
-   "s": 12527
-  },
-  {
-   "p": "assets/kristov_fail-2h94WF2l.ogg",
-   "h": "20e8af49dcf3df3232ef058e372f0d11970d0df09f04ce97d25693fd3fbd964a",
-   "s": 11779
-  },
-  {
-   "p": "assets/kristov_greet-BPa_a-YT.ogg",
-   "h": "fe7e6e237d0e2539bbd11d83b6eb58d3e4770891197b5bdd35d8f57993e613e7",
-   "s": 12577
-  },
-  {
-   "p": "assets/kristov_refuse-hGBvzjlr.ogg",
-   "h": "474382532432b1c3ca35dd3dc3adf19d6b5126045b0308f7d2f0de639397bd5b",
-   "s": 9677
-  },
-  {
-   "p": "assets/kristov_win-DCzKTwmx.ogg",
-   "h": "46734d645a5f54544b1770f772bd405c0e918cf24140f3842f89d20dd2a235de",
-   "s": 12437
-  },
-  {
-   "p": "assets/madzia_fail-BSS58ekU.ogg",
-   "h": "808ffbb07a4fbfa13f1bd04bb4cc6cad51bdbbe46bfc8be413e45023cef0953c",
-   "s": 11927
-  },
-  {
-   "p": "assets/madzia_greet-DqzH4Geh.ogg",
-   "h": "fe332c37cd1787b512f8e84200765d49de70717a4c718f5cf6652e4f66395cf6",
-   "s": 12259
-  },
-  {
-   "p": "assets/madzia_refuse-CTnwNm1h.ogg",
-   "h": "5f3c1e200c1ebe1ae574145cd99d0e8fed106649aa8aa43bca49c1a7115ebcb5",
-   "s": 7933
-  },
-  {
-   "p": "assets/madzia_win-B2XDunoB.ogg",
-   "h": "c7b149095ec6a57060df39a8b87800f2564dc979c8f379785897511ddf865fae",
-   "s": 10964
-  },
-  {
-   "p": "assets/mati_fail-O8aUGNAI.ogg",
-   "h": "d4d1eebbc4dcfcabb065dab7e28204a80c5b4a57a538a2f9d29e4148e3a3750d",
-   "s": 11393
-  },
-  {
-   "p": "assets/mati_greet-BXWI0Jee.ogg",
-   "h": "f8c969900e62731793d19876ca6d351220cbb04e87b0d7e87e7e6177f6ee7dd8",
-   "s": 15111
-  },
-  {
-   "p": "assets/mati_refuse-BIUCKOb4.ogg",
-   "h": "a6eac89d986bee69a9d0720fd2911a5d8da8259c0786885f3ed6fbf5e63086ae",
-   "s": 8276
-  },
-  {
-   "p": "assets/mati_win-DNSuWCrn.ogg",
-   "h": "9d220ba7bde9e4bf037bf4bb852d00c0e0fb12b7d068eeac181f94cb175da65c",
-   "s": 15463
-  },
-  {
    "p": "assets/menu-WKQTyzIC.mp3",
    "h": "757731e038da5d9cf82f72467b805a5ffd598b8c490059e72b5b6f025a34b697",
    "s": 2882082
   },
   {
-   "p": "assets/mezi_fail-B8oXXFE8.ogg",
-   "h": "630d4bf00c79fcf60492d1971be490fd69a49c6ac965e86f8ecdf9d67855eff2",
-   "s": 12904
-  },
-  {
-   "p": "assets/mezi_greet-wL26fv6A.ogg",
-   "h": "f4e3b472478993a57ab0b6b6df3c65a11d34a25ab21df523c39899fef7b5f3a3",
-   "s": 16619
-  },
-  {
-   "p": "assets/mezi_refuse-BvVNIdL0.ogg",
-   "h": "69b48d75b32a0ab24e722a0eefd5d5f222978eca77fb2d71fa64dc54e1361d23",
-   "s": 8341
-  },
-  {
-   "p": "assets/mezi_win-BF5hmjwG.ogg",
-   "h": "145008474eac055542e4e5adfc7f95df98d18403edc1fc915f2eb19ffd435b28",
-   "s": 14782
-  },
-  {
-   "p": "assets/miazga_fail-DuGtPIR8.ogg",
-   "h": "70aa064c00b95125fd965c1af0296fec5ab9176a1889ebf2ca7c63219d63c401",
-   "s": 12611
-  },
-  {
-   "p": "assets/miazga_greet-DT-RWGsI.ogg",
-   "h": "d5e802c45b0aa953bccbe90dddcca00236b062a041b753670de962d4ea209bc3",
-   "s": 15503
-  },
-  {
-   "p": "assets/miazga_refuse-DQ9FNjkg.ogg",
-   "h": "29edd31ad07192bacc78bae169129d5ada39208eea85b0588381b35e18519b95",
-   "s": 9492
-  },
-  {
-   "p": "assets/miazga_win--Zv4N2Lv.ogg",
-   "h": "5f5e6c38386cef4004448c0aa4e512ae304b58cbaeee11b4e54c9789b7cc5f53",
-   "s": 16226
-  },
-  {
    "p": "assets/miescisko_bg-pkjy9pts.jpg",
    "h": "0cf73169a7402899966a863e2e2ea10588cbcd15e4f5c035256529d514392ae1",
    "s": 562965
-  },
-  {
-   "p": "assets/natalia_fail-CYj-SM3z.ogg",
-   "h": "c73fab68cb83d55fb0a9feb3940ef4fb1cb1f90398da7165b19bb8ad97558ef2",
-   "s": 9336
-  },
-  {
-   "p": "assets/natalia_greet-C-PQHlNg.ogg",
-   "h": "83711f42d177606425b89316a2e771123a918e8b8eac70f23d2ec56d3f34bcba",
-   "s": 16432
-  },
-  {
-   "p": "assets/natalia_refuse-CFKW_EsU.ogg",
-   "h": "0be052367cd7b2613866436610a445b2ce497e88f19492aafcb0e6e18aafee38",
-   "s": 5593
-  },
-  {
-   "p": "assets/natalia_win-3tN7NG-e.ogg",
-   "h": "5d02c4c6cc7c3e81fbaa8f03233d5abd5c9735be33063c2af02920c9a20cce32",
-   "s": 15856
-  },
-  {
-   "p": "assets/patrycja_fail-BvCvK6Sv.ogg",
-   "h": "aac7befce9d7e2b1d6633a79bf903bcd142095aa74dacfee8066c1a53a1d66b9",
-   "s": 8055
-  },
-  {
-   "p": "assets/patrycja_greet-CR4XxPjk.ogg",
-   "h": "d42f9599380bc6ae85118dc4a43916c133e452dd90c5428b0da0485682696cf1",
-   "s": 16134
-  },
-  {
-   "p": "assets/patrycja_refuse-CDb3g9e_.ogg",
-   "h": "d0de42e823016ee59d70eb4d72b59f856e9300ed0cb5b22cdaab68c774237c25",
-   "s": 8645
-  },
-  {
-   "p": "assets/patrycja_win-tYwFftoT.ogg",
-   "h": "cdc128842552c5357f60d1d44e05b84c2f0a2fe7119d818c75e06cff0fe22145",
-   "s": 13495
-  },
-  {
-   "p": "assets/pawel_fail-DHCLkPU5.ogg",
-   "h": "79a85ea8a3ffa59d8eb8db833dc4d7bdfc7fca4fecfe9f670bf8ebd060a0e63f",
-   "s": 12960
-  },
-  {
-   "p": "assets/pawel_greet-DkRWEdz8.ogg",
-   "h": "a63ed4d9771a869fff8f0a0dba806feebd9a1933bc392323dbd27f030758286e",
-   "s": 12721
-  },
-  {
-   "p": "assets/pawel_refuse-D6dg39pi.ogg",
-   "h": "885e0f8c1e2590d064529390880fd9976ea8b004d932960cbe351b0601e09ad2",
-   "s": 7181
-  },
-  {
-   "p": "assets/pawel_win-BoLe2ltJ.ogg",
-   "h": "39a9f22b13c02461901a431831c3c596d2859a03011452aabb3e35efcb43e455",
-   "s": 13293
-  },
-  {
-   "p": "assets/potas_fail-DmD0zOYU.ogg",
-   "h": "a1322657a4886c53b698fbb0a2ffd3c8b4e7f18b4cae3fcffa34450c83252157",
-   "s": 6603
-  },
-  {
-   "p": "assets/potas_greet-D33GK4-c.ogg",
-   "h": "f6a45486becdfd95be75895ded980b639a31a49ec3c189519db7d607f3d73519",
-   "s": 16268
-  },
-  {
-   "p": "assets/potas_refuse-IwUK12M1.ogg",
-   "h": "a9b0796dc471583cd54e4e8d201159a76dcb5bd4d097686226dc748ffc2c5fdf",
-   "s": 6696
-  },
-  {
-   "p": "assets/potas_win-QiuB4UOK.ogg",
-   "h": "91f1dfedf909bb390afee2085c6a2fd8ba5f186b5831c7ed67d389b763f05d92",
-   "s": 8191
-  },
-  {
-   "p": "assets/robert_fail-Bz38R8r6.ogg",
-   "h": "08ff9c1dc0791b86d367ee63ba290d233c47596bb3e13c9b068fb2b6b8864751",
-   "s": 9972
-  },
-  {
-   "p": "assets/robert_greet-DkT5cI2A.ogg",
-   "h": "c7d2dfa374a74dd44f5af14a3471d444f35598b02dc50511276bc2baeb51fa88",
-   "s": 18008
-  },
-  {
-   "p": "assets/robert_refuse-C8oHOtBM.ogg",
-   "h": "5f186f9c42b51335103b11acd5a79615eb3f656041e690fec4841ae1b1d12380",
-   "s": 9166
-  },
-  {
-   "p": "assets/robert_win-IwCdX_-l.ogg",
-   "h": "0c30fc619c2b598f4c89d85fa6b061362524905fe4884014abc114a2ebc82fbb",
-   "s": 17502
   },
   {
    "p": "assets/skin2_adam-Bdl5M1nV.png",
@@ -1385,23 +1005,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-CL9LAB3b.js",
-   "h": "358ef7763754db9569ef036f4faa840e940fd1b1631d1ff4e0cf6e8ec8eeaada",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-Dl7Au0bt.js",
-   "h": "14b34ec202443fbe24477d0d118098498b1e3fa0c36683c0f8fef6e66c7d9f61",
+   "p": "assets/web-B544_PvU.js",
+   "h": "f259fe31a46adfe0b1831d8a06d5d4e743ed125f501b678b5325d607dfb1e66d",
    "s": 8672
   },
   {
-   "p": "assets/web-Hu6ZOW3z.js",
-   "h": "9bccf6b19f0706b6103786a401845c8511f0a492b1feed83944504233bf8bb79",
+   "p": "assets/web-Cnpgst7z.js",
+   "h": "523d282b7dc5ae05100b81c4a103fb73b0478adb8741733351c1a766f7b77122",
    "s": 842
   },
   {
+   "p": "assets/web-Co-dBN1M.js",
+   "h": "11e7839ee5d1a4d3e0e0f8b1c47f5ca23084ac58db6d5569b205286d8ce1d283",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "a2c8ac17abf1871ce588de720aec4adf8ab3dccc5fb80d2579744be98994122e",
+   "h": "d30b3471244f08eb90c132bbbf6c54076fd9f2794e6f746674ab2142d9f7663d",
    "s": 493
   }
  ]
