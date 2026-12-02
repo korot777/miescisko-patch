@@ -1,8 +1,8 @@
 {
- "version": "0.12.82",
+ "version": "0.12.83",
  "shell": 1,
- "notes": "Pogoda na każdej mapie, żywe otoczenie (drzewa, ptaki, dym, latarnie) i ślady walki",
- "date": "2026-12-02T16:18:14.541Z",
+ "notes": "Zlecenia od znajomych (NPC z wymianami) i mocniejsze słabe klątwy",
+ "date": "2026-12-02T16:38:59.108Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -580,14 +580,14 @@
    "s": 12684
   },
   {
-   "p": "assets/index-C91mHWf2.js",
-   "h": "56998cfc8710dc0c4aa688c85b9c5cf578d8ebe2cf4d6c637ad971e646e3ecd0",
-   "s": 999272
+   "p": "assets/index-BwF-izRx.js",
+   "h": "10f1f48268488704607d5edaedf604af82f0f7424442149ea6a58416bf529f8e",
+   "s": 1026928
   },
   {
-   "p": "assets/index-D_PVkzN9.css",
-   "h": "7b7013f65e5bfc20a13b40c34b9e0d43dd1064c2f81b34ff900f81312e191cab",
-   "s": 97134
+   "p": "assets/index-D-Z5kSY3.css",
+   "h": "7d7c1e78d806df15c1245462569204f68f83b95328cac271ab2a9fc1982ea053",
+   "s": 100521
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -1005,23 +1005,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-7tFqTn8A.js",
-   "h": "59f4c70d7231bc4b7c25d81507340cff6ab79a75962c3ece350245dd8891e7b5",
+   "p": "assets/web-B24irsG_.js",
+   "h": "b889c73cbdd94aa24747f8d1ceaa39fded9bf6e85a21df14e99cb3b3304dad37",
    "s": 842
   },
   {
-   "p": "assets/web-CdpQ3LUE.js",
-   "h": "f1373826b6034ad3b71cc12f2f73f154a974ea467ecd3d53586d90e275f22c01",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-MXa4Kf89.js",
-   "h": "fb0bbcaa1645b3cf9f7f620d79b031cb6206549172f4f188b26c2631fc9e2fee",
+   "p": "assets/web-D1DhwyEG.js",
+   "h": "811a5f9f5575b43b73294c8f577cf1662c2180699ccd5bcddb5e890aea939053",
    "s": 1245
   },
   {
+   "p": "assets/web-DB30vaAQ.js",
+   "h": "bc253de45441a183e01f9c5a982b11238af793b48c2d0127d9adb27a22bf178b",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "93c4feab3324d586168b99b006e4335709975dd3424ce55d27adc62f277890a8",
+   "h": "33a244daa898d059fc3f4b3fd69e85c1efc19e2f83145b34de206f0fa911882a",
    "s": 493
   }
  ]
