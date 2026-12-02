@@ -1,8 +1,8 @@
 {
- "version": "0.12.89",
+ "version": "0.12.90",
  "shell": 1,
- "notes": "NPC bez głosów (tylko tekst)",
- "date": "2026-12-02T17:15:03.868Z",
+ "notes": "Numer poziomu broni i pasywek na HUD-zie",
+ "date": "2026-12-02T17:49:03.712Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -585,9 +585,9 @@
    "s": 100521
   },
   {
-   "p": "assets/index-_i8sIPU6.js",
-   "h": "d252c515aafef777024a3f9e8e6df5f58a2422927920ee692d8e458d7c6ccb16",
-   "s": 1026928
+   "p": "assets/index-DAA6JkMF.js",
+   "h": "e59705b3ebbfc597c21a16a678d9c875cc3aef51753407831a5f3a3bb289d643",
+   "s": 1027288
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -1005,23 +1005,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-B544_PvU.js",
-   "h": "f259fe31a46adfe0b1831d8a06d5d4e743ed125f501b678b5325d607dfb1e66d",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-Cnpgst7z.js",
-   "h": "523d282b7dc5ae05100b81c4a103fb73b0478adb8741733351c1a766f7b77122",
-   "s": 842
-  },
-  {
-   "p": "assets/web-Co-dBN1M.js",
-   "h": "11e7839ee5d1a4d3e0e0f8b1c47f5ca23084ac58db6d5569b205286d8ce1d283",
+   "p": "assets/web-B6KVeU6Y.js",
+   "h": "119288d6649a0beeb4b8712d8f76c7aba45df9ae3a4f68e98b020629d2960ca5",
    "s": 1245
   },
   {
+   "p": "assets/web-DTsiq7z2.js",
+   "h": "50674124356be1a9e8a06798f927b28529e4bce915390445483618e0768fb356",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-wBZnfUEe.js",
+   "h": "cc392c05f52ef5e363da938e3ff59f944604d74e35a343b90d97133681d37aef",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "d30b3471244f08eb90c132bbbf6c54076fd9f2794e6f746674ab2142d9f7663d",
+   "h": "3af3470a95371eb0168899fb6e8f7304c419fddf86e9ca3a0fb37ddfc34aabe5",
    "s": 493
   }
  ]
