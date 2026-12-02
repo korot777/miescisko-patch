@@ -1,8 +1,8 @@
 {
- "version": "0.12.69",
+ "version": "0.12.70",
  "shell": 1,
- "notes": "0.12.69 — landmarki 8 kolejnych map",
- "date": "2026-12-02T13:53:10.460Z",
+ "notes": "0.12.70 — landmarki ostatnich 6 map",
+ "date": "2026-12-02T13:56:35.508Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -520,9 +520,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-CW7MeOk1.js",
-   "h": "e908ebacda19a782cd8d5c42574fd1996650b2454e2d75421f74a693af5e269e",
-   "s": 953307
+   "p": "assets/index-C3_IazMx.js",
+   "h": "9f74dd79c60631a6a3b7b3c2d80faf24e37d6852301a4bc35c2a2ef44fc21f30",
+   "s": 964486
   },
   {
    "p": "assets/index-uDnE2EcG.css",
@@ -930,23 +930,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BXD_4Sa5.js",
-   "h": "0f973055473e8dd73d39edc22c5e3cb25e18df47c3671bbad794923b058a8770",
-   "s": 842
-  },
-  {
-   "p": "assets/web-C0NtwMmy.js",
-   "h": "7a2976fbc15a38917f6bb9cab0ea1ba9971b58c52895f5f0b34012deeb53c0ff",
+   "p": "assets/web-BXBfdPer.js",
+   "h": "ae4778b144ac2ff9cd79a8abb1a7e6ef036a4239ecd7f620dd941273f3ac3efd",
    "s": 1245
   },
   {
-   "p": "assets/web-DoWxeQwj.js",
-   "h": "f3630d941dd5279a5f86a9461b72059172d2ccd637f634db50062a53c8ad59f5",
+   "p": "assets/web-CtH8yrkB.js",
+   "h": "67b23bd697d4158710b00ff12520bff39cf79adac0941f29edd9578de0556ab3",
    "s": 8672
   },
   {
+   "p": "assets/web-DiwLas6q.js",
+   "h": "2a2ee2cc5d8e69643de1e92c9761a32a411b84054d51e7347a1eeda008f89317",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "9d790b3ec4f2adbbfacb44a880a2268d727c6fa9ea988bba2b598ca29b71767f",
+   "h": "5c0b708392c8feb9d3fca58e5273e3f8e350eca2d690adc62dd67afc9f29f69d",
    "s": 493
   }
  ]
