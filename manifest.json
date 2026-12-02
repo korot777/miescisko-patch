@@ -1,8 +1,8 @@
 {
- "version": "0.12.93",
+ "version": "0.12.94",
  "shell": 1,
- "notes": "Klucze na HUD przy 0, wybór strzałkami (Enter zatwierdza), chwila ochronna w oknach wyboru",
- "date": "2026-12-02T21:12:30.732Z",
+ "notes": "Czytelne podsumowanie runa: karty przedmiotów, questa i kombinacji",
+ "date": "2026-12-02T21:40:27.146Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -605,14 +605,14 @@
    "s": 12684
   },
   {
-   "p": "assets/index-BXsJewt0.js",
-   "h": "09f698a8c4196eec498a9af78ee1206d8ff481c8800d2fc79cf4a5ee7b2d5612",
-   "s": 1029308
+   "p": "assets/index-K9nKJGS5.js",
+   "h": "f54b52cf8272674e203d4fc8ebbef5bf391a597631cf1d046abbf27f8fc6742a",
+   "s": 1029608
   },
   {
-   "p": "assets/index-DrilYb21.css",
-   "h": "144c19562184cc77287158e0e5027af2875f43b5555b3b033dccbfab758ab3c6",
-   "s": 100962
+   "p": "assets/index-ZwCZ9S28.css",
+   "h": "d0c559e5ed0d2a6b17ae553aeae825a13563199e1b3675caf5e52e979c3e1224",
+   "s": 104749
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -1030,23 +1030,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-Bw9QBQsu.js",
-   "h": "e9adfe83c67083315094d2ec732c20a208ff9e77a7ab76bea1b3a9b71606805e",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DpbcHqiU.js",
-   "h": "ffaf2dbb28206926a419d0b31e5867d7afe7e2cf387e4bca3d97a5b03cfd22f4",
+   "p": "assets/web-B9OslnKg.js",
+   "h": "84dbcee6f2ecb1afdfa276ad500a771d1ce41e5b5142e23301de4dea0da5750e",
    "s": 842
   },
   {
-   "p": "assets/web-L0TiM78w.js",
-   "h": "d1d9ef41fa57f48677b8b59123516941fedb334febbe460b602aa726c4ce2a69",
+   "p": "assets/web-DGKwycFI.js",
+   "h": "6bfb9c1e5db6c589a33b8f43a00c6006d15c243e76dd00976149d9becc7e3982",
    "s": 8672
   },
   {
+   "p": "assets/web-p7OG0Qnz.js",
+   "h": "a8c2ec56c2d19034aa46f1b38f1def5dfd78b1e025fed252ff0202d29647282f",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "165d80208be6bde71f621078790b896d34d594c421ce1c7d9f3576f4d353dc00",
+   "h": "17620ab3c3a5b02607df1537e2eb05bc9038fc8a6c0a0bfc18fbbcc19850a9ed",
    "s": 493
   }
  ]
