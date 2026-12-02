@@ -1,8 +1,8 @@
 {
- "version": "0.12.85",
+ "version": "0.12.86",
  "shell": 1,
- "notes": "Płynniejsze i dojrzalsze głosy postaci",
- "date": "2026-12-02T16:51:28.285Z",
+ "notes": "Korot wita się prawdziwym nagraniem",
+ "date": "2026-12-02T16:55:32.851Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -660,14 +660,14 @@
    "s": 10006
   },
   {
+   "p": "assets/index-CVw-kTpF.js",
+   "h": "3bfe2570fcf922b82e568f4119e24d69ac96908adb7daec26c94803ff42f343c",
+   "s": 1036200
+  },
+  {
    "p": "assets/index-D-Z5kSY3.css",
    "h": "7d7c1e78d806df15c1245462569204f68f83b95328cac271ab2a9fc1982ea053",
    "s": 100521
-  },
-  {
-   "p": "assets/index-LkXNFSIs.js",
-   "h": "f96b73c4f0f15d8909bb1615bd7c4f5264ea58df58dded3a7681339202c3a9f5",
-   "s": 1036200
   },
   {
    "p": "assets/juras_fail-DtRKNtyg.ogg",
@@ -755,24 +755,24 @@
    "s": 12389
   },
   {
-   "p": "assets/korot_fail-DKHFSM1i.ogg",
-   "h": "afeb1d0b96b388c03502c96eaf6746862239a960b2e0e61164447200352ac1c9",
-   "s": 7873
+   "p": "assets/korot_fail-B1Iif-fn.ogg",
+   "h": "0d586846bc5bc7a1d3bd01f7197fe6eacfcab70488caa5edd7d358a8624ce474",
+   "s": 7320
   },
   {
-   "p": "assets/korot_greet-D4I2ccvW.ogg",
-   "h": "3ccea969ed679708b24582bb7cf8387d4fb5e000374f8a3f71c1c8e56a6bbf49",
-   "s": 12967
+   "p": "assets/korot_greet-CWYUs5aJ.ogg",
+   "h": "1d8e35ff8ab57aae8dfdd732a9b3ea7d1d80bd479bcf8a023b190fee3d0c1ef4",
+   "s": 5004
   },
   {
-   "p": "assets/korot_refuse-CkbYnuhb.ogg",
-   "h": "cbb601c89a552e5d0bdf76c5a6945dac675c1e589bb47691225d7a48abb314b6",
-   "s": 6963
+   "p": "assets/korot_refuse-C2laVex3.ogg",
+   "h": "81e3e859bcc31b690a2ce5c227c06d26771f9c9ae0295fd92b8f581247b2d2ec",
+   "s": 5819
   },
   {
-   "p": "assets/korot_win-B-ifUCPv.ogg",
-   "h": "ea721fed700fd6a5a8eb1490916886de2a57c2624d5bd5c33beee9cbf9cd990f",
-   "s": 10675
+   "p": "assets/korot_win-BQ54nFn9.ogg",
+   "h": "e6fff1909179cb429c79f5973c330adc8a6a956e7987a27ffc6c4368eca7925f",
+   "s": 9769
   },
   {
    "p": "assets/kristov_fail-Bg07aIJu.ogg",
@@ -1385,23 +1385,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-CICB0kdF.js",
-   "h": "c6af3a83faa845ffb7c44bc36221641dc51d576e3923d6ae11c64a71931dd1d5",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-CPijv-IY.js",
-   "h": "fda8f439ea8b885be83b8ebfd56061020a635e36df236a89f47b096d478cb876",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DjVYk6ku.js",
-   "h": "97e1d4f05f4595e4845a25f675ba5ac7ac53d69e430cac386a5a8267e86e71a4",
+   "p": "assets/web-B8VnYrts.js",
+   "h": "2ddc1c0a8029fe91c7de33c0beaec26f7c7ca0b2e3a87524f86cee91b8905b7e",
    "s": 842
   },
   {
+   "p": "assets/web-Cpb1gEzf.js",
+   "h": "00c88716e4de00b77803f2b9b9be603f3a252d8e4b4db3fc3563d69d3c1a97c1",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-DvN3yxbJ.js",
+   "h": "6a78d5812aca305d16d18851ac009e948405d19ae8a21b6d389cfc7cbf27e22f",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "95492ec064ef55f2a1ee9e23f735ff3cacaf75b7af9a3e738189add0504e2c56",
+   "h": "de3f1d58639166c0f96d264d364de5ec40590b55a17ed6fe2312415654e5ba65",
    "s": 493
   }
  ]
