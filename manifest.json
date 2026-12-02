@@ -1,8 +1,8 @@
 {
- "version": "0.12.95",
+ "version": "0.12.96",
  "shell": 1,
- "notes": "Głosy postaci i bossów (Chatterbox)",
- "date": "2026-12-02T21:51:23.733Z",
+ "notes": "0.12.96 — nowy chód i oddech postaci",
+ "date": "2026-12-02T21:58:43.990Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -920,14 +920,14 @@
    "s": 17494
   },
   {
-   "p": "assets/index-Bku6fjMB.js",
-   "h": "fb8a0b1b0f31c2187aa3c045306cd0be6b3e8df7738150358115323ad5ea4781",
-   "s": 1044376
-  },
-  {
    "p": "assets/index-ZwCZ9S28.css",
    "h": "d0c559e5ed0d2a6b17ae553aeae825a13563199e1b3675caf5e52e979c3e1224",
    "s": 104749
+  },
+  {
+   "p": "assets/index-mPK5qA-B.js",
+   "h": "1c8b275349e0c9db31b030f3142dcc2fc7a9113054f9d0cc98ffc42a6761de17",
+   "s": 1044935
   },
   {
    "p": "assets/juras_fail-5CdB4lm-.ogg",
@@ -1645,23 +1645,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-CvU80gGI.js",
-   "h": "8eedc35c0eb9aa67afac7007a43b897cf7c3873577f06c1859e6e6e97aa0df63",
-   "s": 842
-  },
-  {
-   "p": "assets/web-CxRugZQV.js",
-   "h": "8d0a657a3ee76a8de3146e04e192c2606a9871b0e485984bc9b185c883840caa",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DTVBfzRQ.js",
-   "h": "040b02f47c8ea6a4471a9001206105dd4224fd485111c51bb3359348ed57dad7",
+   "p": "assets/web-BzqRDnGd.js",
+   "h": "8efc339041e2662209b3afb28003965f28d8a462eb1860f3f4f1475ded1677b0",
    "s": 1245
   },
   {
+   "p": "assets/web-DjyCC2M2.js",
+   "h": "4c94f7f4ddce6121579d1bc1f3aa6213ede39a1b459617fb4ec45d2abd72b279",
+   "s": 842
+  },
+  {
+   "p": "assets/web-GW3gFYag.js",
+   "h": "ac54bd8142bf3bb8bb8ba575b80844668bc6b3aecabaf504da74824c7490c464",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "1abf68c146c4e83d0e36d3ccd70e0a0014a66786d13d08c1fccc8207a7e6b4cd",
+   "h": "8cc455d48643b98d5e396793e8bc7cad71ffe653dda2f1e0db686f063e116d18",
    "s": 493
   }
  ]
