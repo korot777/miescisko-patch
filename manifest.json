@@ -1,953 +1,963 @@
 {
- "version": "0.12.74",
- "shell": 1,
- "notes": "Płynne otwieranie kartoteki, poszarpana karta postaci i bursztynowa poświata gotowych połączeń.",
- "date": "2026-12-02T14:39:39.466Z",
- "files": [
-  {
-   "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
-   "h": "8c1f1559771de47e1f30a87c2bf501d46f42fabc4d93361f4401de05d8e6efa6",
-   "s": 32716
-  },
-  {
-   "p": "assets/bitter-latin-wght-normal-C8X_T8j_.woff2",
-   "h": "0efe0fbe6068354f3fad5a88bf31384051206652468eaa22232119354e7ea423",
-   "s": 34072
-  },
-  {
-   "p": "assets/char_adam-19CNBOwN.png",
-   "h": "3fa079ccf22013a9e42ceeb4de206908298552a48181cc66075f643dad29720e",
-   "s": 15776
-  },
-  {
-   "p": "assets/char_agnieszka-C6D4fN8A.png",
-   "h": "c8342aa11c74c406332b871bdfed9855b3aa3f02298db4c5159b0a74d8c8683d",
-   "s": 14961
-  },
-  {
-   "p": "assets/char_eryk-Btwi_seq.png",
-   "h": "f2659d586b2ba107461075ec11a905a69b27559fcfd757e98244dceded6dc720",
-   "s": 14290
-  },
-  {
-   "p": "assets/char_igor-B6FKYAgb.png",
-   "h": "81f969eedbc0a2d0ab01aeff0103f2685791a063d4dd951222560505d2c0c6e4",
-   "s": 13275
-  },
-  {
-   "p": "assets/char_igor_wilk-DMeIej-f.png",
-   "h": "8f639387ad680797e10f9e4c622f7fe5aa0bf010048d3df6fe6b13afc68b7e48",
-   "s": 14123
-  },
-  {
-   "p": "assets/char_juras-IzT570YE.png",
-   "h": "c3be003528006087c5320dc38394f30c395510d2d90e846c2ba8f88fcd6bb50a",
-   "s": 12964
-  },
-  {
-   "p": "assets/char_kanek-FF9FIk5c.png",
-   "h": "a219ff6f6b5a5a41d1afbd4bce7194e761d976953d4c96d2b81546bf0b56ff49",
-   "s": 15701
-  },
-  {
-   "p": "assets/char_karol-DJuljHxm.png",
-   "h": "ec808fcd3cf9e89dee61c9cad3b117e5bee550edfc1e7b2c2390244f38e1252a",
-   "s": 21922
-  },
-  {
-   "p": "assets/char_klekotek-DLrar0Hi.png",
-   "h": "5d6f66a00bd08fbcc0ab9c495ffc38d60c50f4e57891839c3f6e3f2b8f3516f4",
-   "s": 14144
-  },
-  {
-   "p": "assets/char_korot-CfysJGw9.png",
-   "h": "936230e50730586427ae088a5da93d9cb4efc37462018a26efe1f615d441335c",
-   "s": 12960
-  },
-  {
-   "p": "assets/char_kristov-CJVQKmF4.png",
-   "h": "5b6bd2a09177a730a4cb2462fe26b36372d897e80b09fb110d15f8afc96410d8",
-   "s": 12395
-  },
-  {
-   "p": "assets/char_madzia-BllkelKB.png",
-   "h": "8a4ca477355192824bcd04f87e031b5254894fae72ddd3b9b2e9996261221733",
-   "s": 12966
-  },
-  {
-   "p": "assets/char_mati-CNRXeiro.png",
-   "h": "d261709f0e384886bfe57b80b4ac24aeeed8a3cdb772ce79270996b473846985",
-   "s": 15011
-  },
-  {
-   "p": "assets/char_mezi-DLUsJlC7.png",
-   "h": "4c7390c2cfcbcc01c70910bef2ba7ac77fd68b9912dc77f55bef41996c0cf1bb",
-   "s": 11805
-  },
-  {
-   "p": "assets/char_miazga-wUtUH-83.png",
-   "h": "715f848476d068d309fc04724c1ca094cf2be050f9562be502321b19edb5d523",
-   "s": 10369
-  },
-  {
-   "p": "assets/char_natalia-On0AfZ_d.png",
-   "h": "fe04767ea2d36799adfebc3d784254ef6b9014980a930dca59b1868683a0d92f",
-   "s": 14262
-  },
-  {
-   "p": "assets/char_patrycja-D-4iOAMM.png",
-   "h": "02a011fd004ed045d3f039103a6692d71d38775a2ab18ad6fcab5646a5552336",
-   "s": 14282
-  },
-  {
-   "p": "assets/char_pawel-nityGdzt.png",
-   "h": "9f6dd02e52d958f0afaf86a3aa70455b1c8600a9462469543646f8b2df8d40e4",
-   "s": 12152
-  },
-  {
-   "p": "assets/char_potas-CPrj2qV6.png",
-   "h": "8ca33f8de90b0172af9a71f441f2d69ef109a8f4cd0cdb7da6deb65343f67237",
-   "s": 9909
-  },
-  {
-   "p": "assets/char_robert-YYMvaoZ1.png",
-   "h": "b2837de2fd925fe5d33afca23525d62310d3f70b00d9cfb96896bd785724ff84",
-   "s": 11406
-  },
-  {
-   "p": "assets/enemy_baba-Cz6jF_vC.png",
-   "h": "56f932d53e33c1d03f3508a521801bba49303423653e2396c4dc4899b17f796b",
-   "s": 20863
-  },
-  {
-   "p": "assets/enemy_bandyta-DVx55xQ3.png",
-   "h": "5966c2fe831335ed7c6461a7ee00e6860476b7da44c7c80d02e5e12d72b7ec33",
-   "s": 21773
-  },
-  {
-   "p": "assets/enemy_boss_arcymag-DWCdFQNf.png",
-   "h": "1f6e1b424055c2309eb3ed31c0982327b0247ae98deb82bc636f73de3e9597e0",
-   "s": 24296
-  },
-  {
-   "p": "assets/enemy_boss_baby-B7k567Qu.png",
-   "h": "1d2a3b894cec464931c7037517ae7856ed7a7c94d72e1768d08db73a568c653a",
-   "s": 20212
-  },
-  {
-   "p": "assets/enemy_boss_baca-DgiRxCtA.png",
-   "h": "1a23953f947dfd1529edc8818732858f86687861450e22e73c03febfb491e286",
-   "s": 22984
-  },
-  {
-   "p": "assets/enemy_boss_bieluch-B7bBWDB0.png",
-   "h": "34250a5b9fa597c3901d67c82b1a08f5c1728498334db4a39a08333e8feab49e",
-   "s": 19144
-  },
-  {
-   "p": "assets/enemy_boss_bizon-CPZFL4KW.png",
-   "h": "16a3bf866dbccead5572c3331dbd6c94bfb1a9b5e4db391fe05cd06d87dd7383",
-   "s": 22842
-  },
-  {
-   "p": "assets/enemy_boss_budowlaniec-CqkJu6Rc.png",
-   "h": "9b3be70c1dbd608a6ab91fdd328af60cf58f72c5ec7551f989df6706f2a0534a",
-   "s": 21519
-  },
-  {
-   "p": "assets/enemy_boss_budzik-CDhn_T0C.png",
-   "h": "82917ca69825c616b449c92180034f6a94c35367a18bf08df8aed2ef34843f53",
-   "s": 25751
-  },
-  {
-   "p": "assets/enemy_boss_bukmacher-2o1g_05D.png",
-   "h": "0a920fcbfb56015e71ef21c820a8d5d0f8db6131aec9c56c2e235dd6e479d370",
-   "s": 21026
-  },
-  {
-   "p": "assets/enemy_boss_burza-AF2t6j4Q.png",
-   "h": "20858e0fddad21052dc9175bb1014d0778bd1fd384717a4caae01aacc561d9c7",
-   "s": 21831
-  },
-  {
-   "p": "assets/enemy_boss_bus-BX8sS54C.png",
-   "h": "198659f53464b9fbb85f66db9e6294690addf3093a6eb5267b62b958975bfd8b",
-   "s": 27857
-  },
-  {
-   "p": "assets/enemy_boss_chrapiacy-DVg-ezFP.png",
-   "h": "bf30078762b009cdc9289aeea6782cf6ad0326fe2e4fb75fb230ac26bf82456d",
-   "s": 27548
-  },
-  {
-   "p": "assets/enemy_boss_dj-CoPpEn2j.png",
-   "h": "e3a7189c1935518782c9f6228b5c645164818aa7be188d1b6d99076cf507dd74",
-   "s": 19471
-  },
-  {
-   "p": "assets/enemy_boss_dyrektor-BHRiOUsv.png",
-   "h": "6d3af3e277cceed0cfa12b76b27dc25c2fdfd88846a63043845c109d12012aa5",
-   "s": 19369
-  },
-  {
-   "p": "assets/enemy_boss_dziekan-Boht8fGQ.png",
-   "h": "bb91838dd9bc562876ef7decbb1c5b75c7d72d5cf991cb80fb5341183a04d3cc",
-   "s": 16781
-  },
-  {
-   "p": "assets/enemy_boss_golab-DSEoGrXz.png",
-   "h": "692a8fa3dce74a4d760f205d5b81837ad31b8489a3fcfe16f256d73175049a13",
-   "s": 19160
-  },
-  {
-   "p": "assets/enemy_boss_golem-CXDLzoZ6.png",
-   "h": "0af6e1aade846935952761151d2add2b4b215e167c921a17fd118f71a4547c37",
-   "s": 25040
-  },
-  {
-   "p": "assets/enemy_boss_herszt-DnPaPVKn.png",
-   "h": "b38e29c2d32e10629e7b73a946e00ab5abd9491f1c38cfd1e7951330af379302",
-   "s": 27445
-  },
-  {
-   "p": "assets/enemy_boss_kanar-CYrP1Nyw.png",
-   "h": "4f13e40dcae7cc97fc3dfe43b11ea25e0534eee736fa1f55cf0b764a24080c08",
-   "s": 20851
-  },
-  {
-   "p": "assets/enemy_boss_kapitan_strazy-DoHCVKqM.png",
-   "h": "b2aa21357e3d5d1b8f65a091e5848bab50ee62e393433a52f01f213a24d18b67",
-   "s": 23207
-  },
-  {
-   "p": "assets/enemy_boss_kaplan-CCJr1Kk8.png",
-   "h": "b4c1f25a9dc12b914e8a420c87346554a3bae9c36fc3a521fa345bd7ab451d48",
-   "s": 23148
-  },
-  {
-   "p": "assets/enemy_boss_kasjerka-Z4FJ4y87.png",
-   "h": "f8fb370e1f3a54769ffc60b2751477825c0d97b10a7038ef27cc4124b1beddf8",
-   "s": 26896
-  },
-  {
-   "p": "assets/enemy_boss_kasper-7CExhvja.png",
-   "h": "476252ae1ae3a518a9e427315e09271882431b8ae0b33dfe60c3b438a636d4f3",
-   "s": 17305
-  },
-  {
-   "p": "assets/enemy_boss_komisja-DMnSJQ88.png",
-   "h": "07e722523fc08ec6391aa71477e660f684088521b4f748880526abf50021f885",
-   "s": 26001
-  },
-  {
-   "p": "assets/enemy_boss_kostucha-D1qH685n.png",
-   "h": "edc58662bc66c046019544a1ae8794297f90ee9d335ced1031b9b6ad8638a185",
-   "s": 24145
-  },
-  {
-   "p": "assets/enemy_boss_kot-BA1-DTV7.png",
-   "h": "1ba3bcf5ae8aee15968d54fb0a52a8b5f2f5dd6dfd75c66c931f0babd479ceb9",
-   "s": 24438
-  },
-  {
-   "p": "assets/enemy_boss_krasnal-Zebv_YVB.png",
-   "h": "7b03c324cb77169367d3c6b1a155e9e6d654a9bf3af0ce603ebe8a36cab2a212",
-   "s": 22095
-  },
-  {
-   "p": "assets/enemy_boss_lewangolski-yXAgGmQn.png",
-   "h": "87fa2fff435d4c8b10e0608526fe807ab0a6e4b4e86bbdc3abde166072737468",
-   "s": 18331
-  },
-  {
-   "p": "assets/enemy_boss_mewa-DD0QMIm5.png",
-   "h": "bc10854cf1e93bad89401795c943159280f171deddb08593057bb56281ecc47a",
-   "s": 21382
-  },
-  {
-   "p": "assets/enemy_boss_mielik-D8ylj00y.png",
-   "h": "93e200b7fe384ae3431174b325495e57c621b03fcab2178b989f754a1d13353d",
-   "s": 15089
-  },
-  {
-   "p": "assets/enemy_boss_niedzwiedz-BNm-vw0t.png",
-   "h": "3877687d2a5a867f7baf9865d292c59f109975ee6e0bb345e73232868eec39cc",
-   "s": 21703
-  },
-  {
-   "p": "assets/enemy_boss_paser-BOpkuUoK.png",
-   "h": "925f2a4523818c142c5608c7694b2b5d6865388810e2952675a2b5f07a6fef67",
-   "s": 22953
-  },
-  {
-   "p": "assets/enemy_boss_pilot-xTYENUqJ.png",
-   "h": "c7e7ac8bbeb3893f94752f599164a1765b3812ce0bb4564e5b201fd458ed8f95",
-   "s": 18631
-  },
-  {
-   "p": "assets/enemy_boss_pirat-BJ55PsWR.png",
-   "h": "9296aa9eca8eda0f659a675d3be9c02713d864675578c9a1955bf87329385f4d",
-   "s": 23827
-  },
-  {
-   "p": "assets/enemy_boss_pociag-ohhDlgiq.png",
-   "h": "0e46ce19b6e9d437d254ed50a8e42031c4ee1ab625327e74f8fe5e348644fb5a",
-   "s": 25238
-  },
-  {
-   "p": "assets/enemy_boss_prezes-Cs3a3CBJ.png",
-   "h": "99be5c4961552e84b91b50d7a14e2f756f605dfdfcc58175c216db39ca39992c",
-   "s": 17659
-  },
-  {
-   "p": "assets/enemy_boss_proboszcz-wwqoybsM.png",
-   "h": "2e1aa19f1b6113cc07bce79e4e56cce5c1a830fbfdec1061ddf0795e57d05ca6",
-   "s": 21313
-  },
-  {
-   "p": "assets/enemy_boss_profesor-DGIievl9.png",
-   "h": "df7711316cf8ed680608114058011f8f0462fe953899b9364db7c3e3a81d0f74",
-   "s": 18076
-  },
-  {
-   "p": "assets/enemy_boss_rektor-ByRoX9lD.png",
-   "h": "0f125c34c0a09f5d5e17c41ce3f6fe472fac16d536170119144b64c8daa31acc",
-   "s": 22764
-  },
-  {
-   "p": "assets/enemy_boss_scierwojad_krol-DJ3kNyrL.png",
-   "h": "b4cb84355c212cf8b1587af6cb4c85a6493bc6ac70fdfa7ce79c31cabcc4f174",
-   "s": 18133
-  },
-  {
-   "p": "assets/enemy_boss_smok-QbHkViPr.png",
-   "h": "1a7441e35297e8233d584687b0af4dba5ab9a7a0b001d87b2a804b975e71c04d",
-   "s": 23976
-  },
-  {
-   "p": "assets/enemy_boss_smok_ozywieniec-D6REtn8Q.png",
-   "h": "487a008fd72074f0c3e81e88920d8c0adccdfd79af803520d33af3ab7e794475",
-   "s": 26887
-  },
-  {
-   "p": "assets/enemy_boss_soltys-DN1FdWE8.png",
-   "h": "fe7d789a620bed18ac65783866b8756f426448ae61f6a02208ee013402795907",
-   "s": 20055
-  },
-  {
-   "p": "assets/enemy_boss_starka-D_faswYg.png",
-   "h": "145b742db5ec7f618c5706bfa3887c4b552ad7decc7bbd9747b072b784e0081d",
-   "s": 12102
-  },
-  {
-   "p": "assets/enemy_boss_tesciowa-BsaDndYl.png",
-   "h": "ca8763c521452741caf80032437d454d4d58ab4a8f932ebcea19b017547eff4e",
-   "s": 19490
-  },
-  {
-   "p": "assets/enemy_boss_wodociagi-D7i1ROe9.png",
-   "h": "eaf651392d1666fb0e24498fac497a1f647e2f4136ec08106337149058426d2b",
-   "s": 18794
-  },
-  {
-   "p": "assets/enemy_boss_zandarm-ynisRBp5.png",
-   "h": "60648f4b49788eec9af25412ddd52116f9327ff7f24d1aa8684a619c7605dfbd",
-   "s": 18286
-  },
-  {
-   "p": "assets/enemy_boss_zawiadowca-CIiFXcr0.png",
-   "h": "61e3e48daca39bbd7c4a1e1ebf209622055b70a760d4307c2abfae215b1e7d6b",
-   "s": 17297
-  },
-  {
-   "p": "assets/enemy_doktorant-IHHANbOT.png",
-   "h": "1049bc0563981a8a8e5977fa939dfe404750e47643bc92c21897c8442851f939",
-   "s": 17078
-  },
-  {
-   "p": "assets/enemy_dresiarz-Dn8rBEn7.png",
-   "h": "3c2311537b2a8c31d53cd21ede9fd7cce72301c8d0e9eba49468b77239fced05",
-   "s": 18974
-  },
-  {
-   "p": "assets/enemy_golab-D_eadXY0.png",
-   "h": "fb7b7e2bf0da7e2308d224465001b19f0d27a457a22d230f45ec90d14a049a2e",
-   "s": 25223
-  },
-  {
-   "p": "assets/enemy_golab_zloty-xCSU6Fey.png",
-   "h": "afd99520cd6714cf72f6fa6f8f6fff2c6cc9b5ac3ccf83eb010352e2da8d3134",
-   "s": 24345
-  },
-  {
-   "p": "assets/enemy_hipster-BoMjCP0L.png",
-   "h": "8d9257218b81ed4879a908e397c8481503db840d27f60bf6d93d59e0e471df54",
-   "s": 19583
-  },
-  {
-   "p": "assets/enemy_informatyk-NuALlnsv.png",
-   "h": "b5889b8b0ab14ff372a339d5b2e1a9213d9ae1fbb4f7d88bd2ca91c8a421e9cc",
-   "s": 18238
-  },
-  {
-   "p": "assets/enemy_kaczka-D2VMkC-R.png",
-   "h": "dc5902636d9a014ad61fabd55e6959bc6291ccdd4d714757eb4cbd18fe33f40a",
-   "s": 20561
-  },
-  {
-   "p": "assets/enemy_kanar-COjRrm9L.png",
-   "h": "8fa818ce9469838b95c88c033f8d2d09b320a826bdcb1b1fe87fcd5f6794c109",
-   "s": 21414
-  },
-  {
-   "p": "assets/enemy_karton-Z_Vk5Vox.png",
-   "h": "97009d5bf6d8ed44bba44eabde1382ca3f38d0686f8639f88fecddb44db4b05b",
-   "s": 23205
-  },
-  {
-   "p": "assets/enemy_kibic-QLi0KplH.png",
-   "h": "560c26e13175f857eb59092fbc981580a6dbf690e8183ff4b94bd7d430eb75a6",
-   "s": 19955
-  },
-  {
-   "p": "assets/enemy_kolejarz-8BbCO3Gj.png",
-   "h": "be77b774523e6441c87217c133a3e6e0887fcba50e4498bfb90050a8d16a03ab",
-   "s": 21573
-  },
-  {
-   "p": "assets/enemy_komar-8qP02_E3.png",
-   "h": "d48977f3328057ed42c76bf850fc9f771fe70fa2ac1e37ea5613fa5edfdfdbc6",
-   "s": 22101
-  },
-  {
-   "p": "assets/enemy_kosz-N_nvYQU9.png",
-   "h": "46fb8a863775b4df655209698fd0941f85e88e834fb968e118247014e4e33d44",
-   "s": 20765
-  },
-  {
-   "p": "assets/enemy_krasnal-p8pTZXAa.png",
-   "h": "439cddab92c70feb756411afdc70ee24ccbc2e5b2dc9c0f690a8c4b4f50df375",
-   "s": 17313
-  },
-  {
-   "p": "assets/enemy_kredziak-CrOeQ4gf.png",
-   "h": "a9eba3393605e7655b6de0419972fea683a0b589919ff878cfc35138352f587b",
-   "s": 25896
-  },
-  {
-   "p": "assets/enemy_kretoszczur-9NuZg4Nj.png",
-   "h": "21e05e38678b8d027c314a2eff6c9313e998d10b6fe8adee2ba4daf6121e686d",
-   "s": 16083
-  },
-  {
-   "p": "assets/enemy_kuracjusz-CgNL7NYU.png",
-   "h": "a86f0b0865c9779bdb1fd919bb6773c6cfa74569aa6bcf1445a2b6182dbc86d0",
-   "s": 19428
-  },
-  {
-   "p": "assets/enemy_mewa-BCbqiA5x.png",
-   "h": "5f94262ade897159f9e5081444f9f63b54206472f19a07617fab51bef9e19814",
-   "s": 18606
-  },
-  {
-   "p": "assets/enemy_nordic-uGY1PyR-.png",
-   "h": "b9abe7c95933be2aa84c7223a3e3c1c5ff19e9cf73eaa2df18f18320f3fe676c",
-   "s": 21919
-  },
-  {
-   "p": "assets/enemy_ork-D_KvMdpd.png",
-   "h": "5204e27c0f02267d8cc2f0a276e7fe115881597a395efffe8de2d6263d608708",
-   "s": 25888
-  },
-  {
-   "p": "assets/enemy_pelzacz-Bbq-sI78.png",
-   "h": "12c6886aa961eb8829b76ccc9897e53f3830a5e614db39ac9e9cd42e168d08cf",
-   "s": 20059
-  },
-  {
-   "p": "assets/enemy_sasiad-26P0K6VC.png",
-   "h": "8f72ea240412c5e462b464cf0b45d8f1ebe0ec768719d4e570f9e74354016905",
-   "s": 19207
-  },
-  {
-   "p": "assets/enemy_scierwojad-BqwAu8gW.png",
-   "h": "46962c15e2bd50999a16debeedd4161a99e0b98866aa73b2d314600f11d29ad0",
-   "s": 20138
-  },
-  {
-   "p": "assets/enemy_sloik-D9G3V2Qw.png",
-   "h": "e0581ba88f3442715c215536f890e431b24707a63fb637467066bb0c9dc1e3c2",
-   "s": 20675
-  },
-  {
-   "p": "assets/enemy_straznik-Cn8r1mSr.png",
-   "h": "d102593a4cc21230b7fd664700ef3296f37d1cb94de4eb80958c5eb02ad8588d",
-   "s": 20987
-  },
-  {
-   "p": "assets/enemy_student-DlHXX8J_.png",
-   "h": "4ed4b83ea0d79d4e79c3e1fc4f0db29b18136ed8a93b6e0912a5a28e33e3623a",
-   "s": 18214
-  },
-  {
-   "p": "assets/enemy_szkielet-HYSnAUL-.png",
-   "h": "3604d5f94297a5f1f1322f14458802cd5e6142fade513e07b2b39a61e2df0e1a",
-   "s": 24440
-  },
-  {
-   "p": "assets/enemy_turysta-g-CUrFf5.png",
-   "h": "36aa4d97cdcfb7206b6ae42d8dc08cff1f665a0513ac3400c491ae4a37b302b4",
-   "s": 23532
-  },
-  {
-   "p": "assets/enemy_wedkarz-CoOMw_Oc.png",
-   "h": "5778e6f99f9a40556b0247fba300c03788a62c2ee70648f4f324291aa87cb2a0",
-   "s": 22691
-  },
-  {
-   "p": "assets/enemy_zandarm-BCKU6KxN.png",
-   "h": "d3262454bc0dbb50a87e36f23be67278e5fbc61be122ea557dabb055e0b98826",
-   "s": 19705
-  },
-  {
-   "p": "assets/face_eryk_menu-FOP-39_6.jpg",
-   "h": "36628c5c1e39a17d5d4d61ea69a1d17f28ea293f28701c9d333d0b1a9b86606d",
-   "s": 14407
-  },
-  {
-   "p": "assets/face_korot_menu-B1eGeQw5.jpg",
-   "h": "e35cd970012b850bb16018c563c70c74c2db83683d39725260c5249e327c359e",
-   "s": 20074
-  },
-  {
-   "p": "assets/index-ULZuTv80.js",
-   "h": "05fe7e184ae8668d02f8f16ab2db65336de2c9404aeabeb895367993a0adc418",
-   "s": 971301
-  },
-  {
-   "p": "assets/index-kartoteka-01274.css",
-   "h": "c2a6f5a5b18dc3617aaa6790a19ad740a803815dcc1c92a8bc849b0bb9d0de74",
-   "s": 80044
-  },
-  {
-   "p": "assets/kasper-DPKXIUOV.mp3",
-   "h": "698add66ec021826af796b3ee63ed503b48eb4c23651226772e5605eab64d58f",
-   "s": 1772085
-  },
-  {
-   "p": "assets/menu-WKQTyzIC.mp3",
-   "h": "757731e038da5d9cf82f72467b805a5ffd598b8c490059e72b5b6f025a34b697",
-   "s": 2882082
-  },
-  {
-   "p": "assets/miescisko_bg-pkjy9pts.jpg",
-   "h": "0cf73169a7402899966a863e2e2ea10588cbcd15e4f5c035256529d514392ae1",
-   "s": 562965
-  },
-  {
-   "p": "assets/skin2_adam-Bdl5M1nV.png",
-   "h": "d3735fb9b51281516f120e0d29242f923f8b3f157d39c8a3f85a88bb321b5202",
-   "s": 13792
-  },
-  {
-   "p": "assets/skin2_agnieszka-D0mQ4Mzh.png",
-   "h": "34eea2e732312aa44242af15c675d1326b34b9901fa3c246129c445cbaf2d429",
-   "s": 14183
-  },
-  {
-   "p": "assets/skin2_eryk-jFwIHhEW.png",
-   "h": "87c631022c109d9848a2cacd2712a9a8ebc2f6f072fd9bdbe515135ec28e7359",
-   "s": 14226
-  },
-  {
-   "p": "assets/skin2_igor-CzZ95YLY.png",
-   "h": "4afc4ceb7875ce3625d1ad9d1d3c1c00e8c89c90533dd3c6039a78eece275fe8",
-   "s": 12206
-  },
-  {
-   "p": "assets/skin2_juras-BsG-mZTb.png",
-   "h": "67e2547dd5ef8a015b70f37e4a22312f20ff9bd95746e910005f9223cbfcae4e",
-   "s": 12162
-  },
-  {
-   "p": "assets/skin2_kanek-BJLqyJP_.png",
-   "h": "5a4b7dc2fc81ac87749fe693a900462df06ad583f719f1c93795d67395d32da4",
-   "s": 12872
-  },
-  {
-   "p": "assets/skin2_karol-BDOwzgYr.png",
-   "h": "3ee7d2352e1a7d3f0f8b7fd34e3517998a02e47b79ba5013bf0e732c75d10956",
-   "s": 12913
-  },
-  {
-   "p": "assets/skin2_klekotek-D901Xsbl.png",
-   "h": "ed48e1d21400a6c31944f3d52da57af09dd96503e129b7e7c6c897e7d884a843",
-   "s": 12718
-  },
-  {
-   "p": "assets/skin2_korot-CnDfTgzx.png",
-   "h": "b03ffae2ceed7cb4bd9bee18ec07ed343c4ed07a229386197657db56776579ff",
-   "s": 11492
-  },
-  {
-   "p": "assets/skin2_kristov-BALI9vXl.png",
-   "h": "a9f74c62b3f4e452228ad53818990e5918f4da317f93e12f83b3ac80d9f4c9ea",
-   "s": 11163
-  },
-  {
-   "p": "assets/skin2_madzia-vl8wXg2r.png",
-   "h": "9c141fb994fbba7f499904c04d2247266943811f761e914416e33d3fa5c5e29b",
-   "s": 13093
-  },
-  {
-   "p": "assets/skin2_mati-BKSPBEHW.png",
-   "h": "1843ce72766267ae5f7a0eb09958cadcf9c5a18708d9a6ecdc91862916228c4b",
-   "s": 13416
-  },
-  {
-   "p": "assets/skin2_mezi-3hNQikmJ.png",
-   "h": "168cf494eefe9ca1993f0b25709a83be7c3021005295c39ca0d77434a618cb1c",
-   "s": 10309
-  },
-  {
-   "p": "assets/skin2_miazga-DHjneaeY.png",
-   "h": "61c6d712cfab893f83c0742725d8819a6b318c7e56bb0d39fe26e6e33eee409c",
-   "s": 11926
-  },
-  {
-   "p": "assets/skin2_natalia-DbAVUj22.png",
-   "h": "6cbce29e96f976cc06c5bff2be403ce686d403491947252f28f563fc6ffbe537",
-   "s": 14452
-  },
-  {
-   "p": "assets/skin2_patrycja-BJbZn577.png",
-   "h": "9d7735544989c032c9100e6461410d5f4099c16ddd1e9d4e78313ba001d02b2c",
-   "s": 12157
-  },
-  {
-   "p": "assets/skin2_pawel-BWFwCQux.png",
-   "h": "6fcf96d8e6569d96a3ee9c4212e27966ff0a14e2797fe5f0e68c3181e201bc14",
-   "s": 11541
-  },
-  {
-   "p": "assets/skin2_potas-gUQ63QyJ.png",
-   "h": "c0d7981d8d4b2b444b4fd87b4c7b8ccbd3033b86fb66dc8525048678777b23df",
-   "s": 9609
-  },
-  {
-   "p": "assets/skin2_robert-Bskf3272.png",
-   "h": "bba9101dbef8471b124745eaa6a6b68cbb6ba1bf23cfe09ea8080055491034b0",
-   "s": 11830
-  },
-  {
-   "p": "assets/skin3_adam-DGSenSyl.png",
-   "h": "1d1c830768bdb67e5f725ceb29ece53dae3d32845cc7e93aeb72ec42b08ec61e",
-   "s": 13392
-  },
-  {
-   "p": "assets/skin3_agnieszka-BTqSVJRu.png",
-   "h": "68df2e1187b69297f85addd04b5ed9fec2986b7bd437e1b73b2e36ddc9a748d8",
-   "s": 13199
-  },
-  {
-   "p": "assets/skin3_eryk-BzLTuaQT.png",
-   "h": "13c22377750466aa0def80eb5e25ba6f1aedef3dd0def3311cfe5ecd9f468eff",
-   "s": 13096
-  },
-  {
-   "p": "assets/skin3_igor-m8q6S_v8.png",
-   "h": "2f2fee33be2a52f9284f979ed58d781b63b709a30d319416f192e05f6075ad50",
-   "s": 11569
-  },
-  {
-   "p": "assets/skin3_juras-DZspUTlk.png",
-   "h": "e87a91e29bd822612d85134f667fad4cf4883f7d984efcdc55068b102f687dc4",
-   "s": 10810
-  },
-  {
-   "p": "assets/skin3_kanek-Dsb_PAHf.png",
-   "h": "88347d499a074324a2119771cb9c424b604895d1dca246cb4eaea85d1b93af8e",
-   "s": 13532
-  },
-  {
-   "p": "assets/skin3_karol-C8UFhZcT.png",
-   "h": "26f765be68995acb796c022f6dfdd8558a628e138757c26863fcc2186d195504",
-   "s": 13643
-  },
-  {
-   "p": "assets/skin3_klekotek-DythUGAv.png",
-   "h": "3aab77cc210ab523a126aa2393f4c50da57fbb5eb50dbd04f3dedc692de85123",
-   "s": 12566
-  },
-  {
-   "p": "assets/skin3_korot-B5w_dfCa.png",
-   "h": "81fe9b6d43775a3708c1d911446eb276dcd1ee320ce37f65c002d2518dc25e92",
-   "s": 13309
-  },
-  {
-   "p": "assets/skin3_kristov-DtBXi-wz.png",
-   "h": "72f13b566327bd3a01717f944d69f5d52de0b5406e01c9e2cafb58df71140629",
-   "s": 12286
-  },
-  {
-   "p": "assets/skin3_madzia-DECAs-Cz.png",
-   "h": "3dab73ac046e3be3aeabf1b42d9d89a304dd8043475a9bc2301b834cec89e90f",
-   "s": 13524
-  },
-  {
-   "p": "assets/skin3_mati-IyQbt3Fl.png",
-   "h": "a29232c94204c21598b838678e8976fc7a834bbc106e5eea91e9b5523e679eec",
-   "s": 16148
-  },
-  {
-   "p": "assets/skin3_mezi-FameCdap.png",
-   "h": "75f48c0e3e20af161bcec9072c32b10fb517d8a3af430ef910c9ef42e2d0c58c",
-   "s": 10300
-  },
-  {
-   "p": "assets/skin3_miazga-CJDF3rKC.png",
-   "h": "244cc02e6367830663b5c07692967c001b7675dd6b4f835fdd085b5809a67996",
-   "s": 12108
-  },
-  {
-   "p": "assets/skin3_natalia-Bj_v7p4j.png",
-   "h": "d56da364089835bdb70f9f2614f15086c043ff7c1951f0ff2f97293ce2078446",
-   "s": 15436
-  },
-  {
-   "p": "assets/skin3_patrycja-BxkjdEP8.png",
-   "h": "bdf6b24f39dff05f908a6520be67df4ec5d8dfd7c2a279d82a03ce8ca8fef009",
-   "s": 13419
-  },
-  {
-   "p": "assets/skin3_pawel-CQPODjzM.png",
-   "h": "f3c27026ad7b6d3245abecbd251c60ec822bbb4e57f0c91e8419547757ff8c94",
-   "s": 11165
-  },
-  {
-   "p": "assets/skin3_potas-DNukemLB.png",
-   "h": "26f7efe41cbc8129dda14bf8cdcd2f2fae82e2d0dbb4441051bf54f3ebacc84c",
-   "s": 9834
-  },
-  {
-   "p": "assets/skin3_robert-DeWWByxo.png",
-   "h": "2f35f9f326bf80de334ff56e4b9517fcc2a81145ebc82526f465ea20f1b1831a",
-   "s": 12913
-  },
-  {
-   "p": "assets/skin_adam-Cb4ockbP.png",
-   "h": "0989c7b033193f60d1ef27ca351afaf9165386d7ec955d6a7700e00c7c8dd813",
-   "s": 14623
-  },
-  {
-   "p": "assets/skin_agnieszka-Db6RQ06k.png",
-   "h": "49e03747c979b8bd42defb00cea3d4a172cf21a86f27223209bd1f4ea666db9a",
-   "s": 12982
-  },
-  {
-   "p": "assets/skin_eryk-COXF0EQx.png",
-   "h": "b1328eef220b17212a4590da310bb61cf19cf4494d84c360fa0e0e94eb35f8b2",
-   "s": 14154
-  },
-  {
-   "p": "assets/skin_gold_adam-cxr0zbjW.png",
-   "h": "8e08eab1d118a6e68395f7fd6a35bfe460a1e5cb1e94f995093475b0e5fa4465",
-   "s": 9578
-  },
-  {
-   "p": "assets/skin_gold_agnieszka-D_GbVBVa.png",
-   "h": "3ba62b1131e65fd6367aaf9dee362d683bc0c50101b185686d841c11108a34ac",
-   "s": 10139
-  },
-  {
-   "p": "assets/skin_gold_eryk-C3ES9c_i.png",
-   "h": "d1b47beef2b494485b441ab071177ba73db74ea6a55b0f82b35d9463533ba6d5",
-   "s": 9067
-  },
-  {
-   "p": "assets/skin_gold_igor-Clmlk6y3.png",
-   "h": "2b7b48857c5f0615357efcce7ebbd9c0c2cfe565a2ac0e389675f1ffacdee0ca",
-   "s": 8100
-  },
-  {
-   "p": "assets/skin_gold_igor_wilk-B91vY70Y.png",
-   "h": "6ed3f6096ae10019ca30ac5df9088faf82eaf67bea972435472806b946933f88",
-   "s": 9672
-  },
-  {
-   "p": "assets/skin_gold_juras-D6x5yT_5.png",
-   "h": "578a64930e6264bbaae30f5043ca6f749677df1dfda7351a05750f1892a74c50",
-   "s": 8727
-  },
-  {
-   "p": "assets/skin_gold_kanek-Bm0Ct6a7.png",
-   "h": "33e92547e336d5c463da2d1aaacb7b1b376f83b2806288b194e6806f95d96045",
-   "s": 8468
-  },
-  {
-   "p": "assets/skin_gold_karol-19_QEaSk.png",
-   "h": "8486b16c04f096f18456fcbc34afd82253483d023e1596ca6ab2eba4baf30bec",
-   "s": 9086
-  },
-  {
-   "p": "assets/skin_gold_klekotek-DwnnC8n5.png",
-   "h": "1db0b63e7eb08a8326d8953932566555fe2bb054247c3e8c0e1b9fee585003fe",
-   "s": 8121
-  },
-  {
-   "p": "assets/skin_gold_korot-BqMCWqOv.png",
-   "h": "911eb4e0710b4c298fb8d9254b0c9b876440d3f41ce2fe674a17494c5bdf0b73",
-   "s": 9017
-  },
-  {
-   "p": "assets/skin_gold_kristov-0XEh1nur.png",
-   "h": "82e251865a6049f2c6e5cbb49f2ee18befe7079df8d877ace3195a71be75a990",
-   "s": 8357
-  },
-  {
-   "p": "assets/skin_gold_madzia-CQZ9tacX.png",
-   "h": "3f56509db567f1bfb6f381e092b2f6c1cb72172162b27bee99f1c8ab20ff87e9",
-   "s": 8724
-  },
-  {
-   "p": "assets/skin_gold_mati-D_z_A7vO.png",
-   "h": "bf4d27397ced013bbbe825da5848f2df0fdf3184a35d41f4e225d2e359f8f5e1",
-   "s": 9005
-  },
-  {
-   "p": "assets/skin_gold_mezi-YoP6xRE3.png",
-   "h": "b390c05e504161d3de58b3b66d62b94f473cb0ddb51c5ccd3726c0a5d7882add",
-   "s": 7666
-  },
-  {
-   "p": "assets/skin_gold_miazga-ebSRJYGF.png",
-   "h": "f0d99925abcb1e95d58e26612ea4eb145bf371177106bb706aeb6693112a1c5d",
-   "s": 7436
-  },
-  {
-   "p": "assets/skin_gold_natalia-D1KtvXwB.png",
-   "h": "c16071d11a269eb1671310ca234f38165cf44a2c6fce20a417e843ca5c901d76",
-   "s": 10965
-  },
-  {
-   "p": "assets/skin_gold_patrycja-CPukW8Tf.png",
-   "h": "28ea0f1064653992abc111936c2f458606d2f7833e3bf28430e2db245fa5c8af",
-   "s": 9992
-  },
-  {
-   "p": "assets/skin_gold_pawel-BEa5QtJj.png",
-   "h": "8eba80567708488e6a9e8c4bda9a99a4db320fc33d534eee7e67a3656e01bf5c",
-   "s": 7824
-  },
-  {
-   "p": "assets/skin_gold_potas-DILmOwb5.png",
-   "h": "292aa1ee21afeec2d30a818431c87f8ca5682b36e4063b9876593264667e287c",
-   "s": 6572
-  },
-  {
-   "p": "assets/skin_gold_robert-xwjqE9xY.png",
-   "h": "e76b0b99b2fb865a9fcd1289f23c404a6efc93bf9495319e5a191fcd93f14100",
-   "s": 9584
-  },
-  {
-   "p": "assets/skin_igor-BBCMhuIN.png",
-   "h": "471b8f56f3ca44166cd93a42f24cb768df0b9edf36814e227ae683400f931653",
-   "s": 11812
-  },
-  {
-   "p": "assets/skin_juras-CCWtGo5K.png",
-   "h": "5040792e0571a4fb8861f404544d6b9b3bb6bba98d04b89cf4f2b72c539c7dc5",
-   "s": 11584
-  },
-  {
-   "p": "assets/skin_kanek-Bl3-AUkE.png",
-   "h": "274e90463cb860246fbb4a1d2b1ea3ce8692cd1f4f1a6806f50657c76fe045c7",
-   "s": 13390
-  },
-  {
-   "p": "assets/skin_karol-DwuTopPG.png",
-   "h": "16c749f569866d82e30013f07965161fd056dbda209bdf02e80f52e4ee825e82",
-   "s": 14171
-  },
-  {
-   "p": "assets/skin_klekotek-Dcyv-ZJC.png",
-   "h": "dd7831a9152bba1362e59fdb7a9a976175249e0f85111a23615f33d26f1e54ee",
-   "s": 12470
-  },
-  {
-   "p": "assets/skin_korot-Bi2ZaBqA.png",
-   "h": "54e70eda7300db663038220937bd4291570e7839a925b4943a6aea5a9a927771",
-   "s": 11402
-  },
-  {
-   "p": "assets/skin_kristov-DlMRJ5Ag.png",
-   "h": "8d0d72d6a2c6787d490a817ea3d63bd8fd469491a8ccb86acb4e59f14ab6af97",
-   "s": 13491
-  },
-  {
-   "p": "assets/skin_madzia-DYTsfidT.png",
-   "h": "6754734ae77c200b169b27e224fb17d91181de6b8b2c85f87f055f02ac6a3d5d",
-   "s": 15570
-  },
-  {
-   "p": "assets/skin_mati-C60hepgs.png",
-   "h": "02694d0080a28a350a0a8c73ceedb77e3641e9a258f2e697d21ed5b37eb098eb",
-   "s": 12772
-  },
-  {
-   "p": "assets/skin_mezi-DF2ptpxc.png",
-   "h": "a68f21cca45fae039cd839e8440eac4a73476cc34c6ae5d0d33c6bd6579cfdf0",
-   "s": 10227
-  },
-  {
-   "p": "assets/skin_miazga-Cs5bs6Kv.png",
-   "h": "ab2da3f3d7322e9599c990d25770a810f72c960f490e26b0065b9944b871300d",
-   "s": 9111
-  },
-  {
-   "p": "assets/skin_natalia-CAJr5koB.png",
-   "h": "e64cab95ca3461e07d591e5773e3f5c2c33aabc137f970df7a887efae1e39872",
-   "s": 12880
-  },
-  {
-   "p": "assets/skin_patrycja-DfbDL6rm.png",
-   "h": "ffada2fee2beea5b262c58ff33939e9b12eb08faf294a8317897e1680dd1fae8",
-   "s": 13514
-  },
-  {
-   "p": "assets/skin_pawel-DS09AwmK.png",
-   "h": "84f776adc789014f1c17307090839e03cb0aa465bc5ac930146418e1ba128bdb",
-   "s": 12439
-  },
-  {
-   "p": "assets/skin_potas-X-zNgTp0.png",
-   "h": "1a65da998b15f87e34db21d5ddab0e2d3009619bdbf597441d3e496348ceaa53",
-   "s": 10453
-  },
-  {
-   "p": "assets/skin_robert-BnqAoigd.png",
-   "h": "e4802859506e91d7a54062157d17464d04ac6c9bc3c7f05da240275493d2e1be",
-   "s": 13029
-  },
-  {
-   "p": "assets/web-D32QQd_T.js",
-   "h": "87a5488a19621341888d6e83cc6a23bc1c58085d163ad30546168a75004b2d2a",
-   "s": 842
-  },
-  {
-   "p": "assets/web-jysUnH3M.js",
-   "h": "11bd89a8dc17abd141daa4a342d83c142a611d997ea6f919c1cc114f639d5ca9",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-ndS8IaA6.js",
-   "h": "94bf126c38a21b6c56bc10a4a29c4f909f61eda4c2c66becdc03fbf770bafa4d",
-   "s": 8672
-  },
-  {
-   "p": "index.html",
-   "h": "95a2139769958876a4a5e7f49264905ea38d2493627b5980e6e2b343700212d3",
-   "s": 500
-  }
- ]
+  "version": "0.12.75",
+  "shell": 1,
+  "notes": "Wytarta oprawa kartoteki i wolniejsza animacja otwierania z odsłanianiem wyboru postaci.",
+  "date": "2026-12-02T14:54:49.158Z",
+  "files": [
+    {
+      "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
+      "h": "8c1f1559771de47e1f30a87c2bf501d46f42fabc4d93361f4401de05d8e6efa6",
+      "s": 32716
+    },
+    {
+      "p": "assets/bitter-latin-wght-normal-C8X_T8j_.woff2",
+      "h": "0efe0fbe6068354f3fad5a88bf31384051206652468eaa22232119354e7ea423",
+      "s": 34072
+    },
+    {
+      "p": "assets/char_adam-19CNBOwN.png",
+      "h": "3fa079ccf22013a9e42ceeb4de206908298552a48181cc66075f643dad29720e",
+      "s": 15776
+    },
+    {
+      "p": "assets/char_agnieszka-C6D4fN8A.png",
+      "h": "c8342aa11c74c406332b871bdfed9855b3aa3f02298db4c5159b0a74d8c8683d",
+      "s": 14961
+    },
+    {
+      "p": "assets/char_eryk-Btwi_seq.png",
+      "h": "f2659d586b2ba107461075ec11a905a69b27559fcfd757e98244dceded6dc720",
+      "s": 14290
+    },
+    {
+      "p": "assets/char_igor-B6FKYAgb.png",
+      "h": "81f969eedbc0a2d0ab01aeff0103f2685791a063d4dd951222560505d2c0c6e4",
+      "s": 13275
+    },
+    {
+      "p": "assets/char_igor_wilk-DMeIej-f.png",
+      "h": "8f639387ad680797e10f9e4c622f7fe5aa0bf010048d3df6fe6b13afc68b7e48",
+      "s": 14123
+    },
+    {
+      "p": "assets/char_juras-IzT570YE.png",
+      "h": "c3be003528006087c5320dc38394f30c395510d2d90e846c2ba8f88fcd6bb50a",
+      "s": 12964
+    },
+    {
+      "p": "assets/char_kanek-FF9FIk5c.png",
+      "h": "a219ff6f6b5a5a41d1afbd4bce7194e761d976953d4c96d2b81546bf0b56ff49",
+      "s": 15701
+    },
+    {
+      "p": "assets/char_karol-DJuljHxm.png",
+      "h": "ec808fcd3cf9e89dee61c9cad3b117e5bee550edfc1e7b2c2390244f38e1252a",
+      "s": 21922
+    },
+    {
+      "p": "assets/char_klekotek-DLrar0Hi.png",
+      "h": "5d6f66a00bd08fbcc0ab9c495ffc38d60c50f4e57891839c3f6e3f2b8f3516f4",
+      "s": 14144
+    },
+    {
+      "p": "assets/char_korot-CfysJGw9.png",
+      "h": "936230e50730586427ae088a5da93d9cb4efc37462018a26efe1f615d441335c",
+      "s": 12960
+    },
+    {
+      "p": "assets/char_kristov-CJVQKmF4.png",
+      "h": "5b6bd2a09177a730a4cb2462fe26b36372d897e80b09fb110d15f8afc96410d8",
+      "s": 12395
+    },
+    {
+      "p": "assets/char_madzia-BllkelKB.png",
+      "h": "8a4ca477355192824bcd04f87e031b5254894fae72ddd3b9b2e9996261221733",
+      "s": 12966
+    },
+    {
+      "p": "assets/char_mati-CNRXeiro.png",
+      "h": "d261709f0e384886bfe57b80b4ac24aeeed8a3cdb772ce79270996b473846985",
+      "s": 15011
+    },
+    {
+      "p": "assets/char_mezi-DLUsJlC7.png",
+      "h": "4c7390c2cfcbcc01c70910bef2ba7ac77fd68b9912dc77f55bef41996c0cf1bb",
+      "s": 11805
+    },
+    {
+      "p": "assets/char_miazga-wUtUH-83.png",
+      "h": "715f848476d068d309fc04724c1ca094cf2be050f9562be502321b19edb5d523",
+      "s": 10369
+    },
+    {
+      "p": "assets/char_natalia-On0AfZ_d.png",
+      "h": "fe04767ea2d36799adfebc3d784254ef6b9014980a930dca59b1868683a0d92f",
+      "s": 14262
+    },
+    {
+      "p": "assets/char_patrycja-D-4iOAMM.png",
+      "h": "02a011fd004ed045d3f039103a6692d71d38775a2ab18ad6fcab5646a5552336",
+      "s": 14282
+    },
+    {
+      "p": "assets/char_pawel-nityGdzt.png",
+      "h": "9f6dd02e52d958f0afaf86a3aa70455b1c8600a9462469543646f8b2df8d40e4",
+      "s": 12152
+    },
+    {
+      "p": "assets/char_potas-CPrj2qV6.png",
+      "h": "8ca33f8de90b0172af9a71f441f2d69ef109a8f4cd0cdb7da6deb65343f67237",
+      "s": 9909
+    },
+    {
+      "p": "assets/char_robert-YYMvaoZ1.png",
+      "h": "b2837de2fd925fe5d33afca23525d62310d3f70b00d9cfb96896bd785724ff84",
+      "s": 11406
+    },
+    {
+      "p": "assets/enemy_baba-Cz6jF_vC.png",
+      "h": "56f932d53e33c1d03f3508a521801bba49303423653e2396c4dc4899b17f796b",
+      "s": 20863
+    },
+    {
+      "p": "assets/enemy_bandyta-DVx55xQ3.png",
+      "h": "5966c2fe831335ed7c6461a7ee00e6860476b7da44c7c80d02e5e12d72b7ec33",
+      "s": 21773
+    },
+    {
+      "p": "assets/enemy_boss_arcymag-DWCdFQNf.png",
+      "h": "1f6e1b424055c2309eb3ed31c0982327b0247ae98deb82bc636f73de3e9597e0",
+      "s": 24296
+    },
+    {
+      "p": "assets/enemy_boss_baby-B7k567Qu.png",
+      "h": "1d2a3b894cec464931c7037517ae7856ed7a7c94d72e1768d08db73a568c653a",
+      "s": 20212
+    },
+    {
+      "p": "assets/enemy_boss_baca-DgiRxCtA.png",
+      "h": "1a23953f947dfd1529edc8818732858f86687861450e22e73c03febfb491e286",
+      "s": 22984
+    },
+    {
+      "p": "assets/enemy_boss_bieluch-B7bBWDB0.png",
+      "h": "34250a5b9fa597c3901d67c82b1a08f5c1728498334db4a39a08333e8feab49e",
+      "s": 19144
+    },
+    {
+      "p": "assets/enemy_boss_bizon-CPZFL4KW.png",
+      "h": "16a3bf866dbccead5572c3331dbd6c94bfb1a9b5e4db391fe05cd06d87dd7383",
+      "s": 22842
+    },
+    {
+      "p": "assets/enemy_boss_budowlaniec-CqkJu6Rc.png",
+      "h": "9b3be70c1dbd608a6ab91fdd328af60cf58f72c5ec7551f989df6706f2a0534a",
+      "s": 21519
+    },
+    {
+      "p": "assets/enemy_boss_budzik-CDhn_T0C.png",
+      "h": "82917ca69825c616b449c92180034f6a94c35367a18bf08df8aed2ef34843f53",
+      "s": 25751
+    },
+    {
+      "p": "assets/enemy_boss_bukmacher-2o1g_05D.png",
+      "h": "0a920fcbfb56015e71ef21c820a8d5d0f8db6131aec9c56c2e235dd6e479d370",
+      "s": 21026
+    },
+    {
+      "p": "assets/enemy_boss_burza-AF2t6j4Q.png",
+      "h": "20858e0fddad21052dc9175bb1014d0778bd1fd384717a4caae01aacc561d9c7",
+      "s": 21831
+    },
+    {
+      "p": "assets/enemy_boss_bus-BX8sS54C.png",
+      "h": "198659f53464b9fbb85f66db9e6294690addf3093a6eb5267b62b958975bfd8b",
+      "s": 27857
+    },
+    {
+      "p": "assets/enemy_boss_chrapiacy-DVg-ezFP.png",
+      "h": "bf30078762b009cdc9289aeea6782cf6ad0326fe2e4fb75fb230ac26bf82456d",
+      "s": 27548
+    },
+    {
+      "p": "assets/enemy_boss_dj-CoPpEn2j.png",
+      "h": "e3a7189c1935518782c9f6228b5c645164818aa7be188d1b6d99076cf507dd74",
+      "s": 19471
+    },
+    {
+      "p": "assets/enemy_boss_dyrektor-BHRiOUsv.png",
+      "h": "6d3af3e277cceed0cfa12b76b27dc25c2fdfd88846a63043845c109d12012aa5",
+      "s": 19369
+    },
+    {
+      "p": "assets/enemy_boss_dziekan-Boht8fGQ.png",
+      "h": "bb91838dd9bc562876ef7decbb1c5b75c7d72d5cf991cb80fb5341183a04d3cc",
+      "s": 16781
+    },
+    {
+      "p": "assets/enemy_boss_golab-DSEoGrXz.png",
+      "h": "692a8fa3dce74a4d760f205d5b81837ad31b8489a3fcfe16f256d73175049a13",
+      "s": 19160
+    },
+    {
+      "p": "assets/enemy_boss_golem-CXDLzoZ6.png",
+      "h": "0af6e1aade846935952761151d2add2b4b215e167c921a17fd118f71a4547c37",
+      "s": 25040
+    },
+    {
+      "p": "assets/enemy_boss_herszt-DnPaPVKn.png",
+      "h": "b38e29c2d32e10629e7b73a946e00ab5abd9491f1c38cfd1e7951330af379302",
+      "s": 27445
+    },
+    {
+      "p": "assets/enemy_boss_kanar-CYrP1Nyw.png",
+      "h": "4f13e40dcae7cc97fc3dfe43b11ea25e0534eee736fa1f55cf0b764a24080c08",
+      "s": 20851
+    },
+    {
+      "p": "assets/enemy_boss_kapitan_strazy-DoHCVKqM.png",
+      "h": "b2aa21357e3d5d1b8f65a091e5848bab50ee62e393433a52f01f213a24d18b67",
+      "s": 23207
+    },
+    {
+      "p": "assets/enemy_boss_kaplan-CCJr1Kk8.png",
+      "h": "b4c1f25a9dc12b914e8a420c87346554a3bae9c36fc3a521fa345bd7ab451d48",
+      "s": 23148
+    },
+    {
+      "p": "assets/enemy_boss_kasjerka-Z4FJ4y87.png",
+      "h": "f8fb370e1f3a54769ffc60b2751477825c0d97b10a7038ef27cc4124b1beddf8",
+      "s": 26896
+    },
+    {
+      "p": "assets/enemy_boss_kasper-7CExhvja.png",
+      "h": "476252ae1ae3a518a9e427315e09271882431b8ae0b33dfe60c3b438a636d4f3",
+      "s": 17305
+    },
+    {
+      "p": "assets/enemy_boss_komisja-DMnSJQ88.png",
+      "h": "07e722523fc08ec6391aa71477e660f684088521b4f748880526abf50021f885",
+      "s": 26001
+    },
+    {
+      "p": "assets/enemy_boss_kostucha-D1qH685n.png",
+      "h": "edc58662bc66c046019544a1ae8794297f90ee9d335ced1031b9b6ad8638a185",
+      "s": 24145
+    },
+    {
+      "p": "assets/enemy_boss_kot-BA1-DTV7.png",
+      "h": "1ba3bcf5ae8aee15968d54fb0a52a8b5f2f5dd6dfd75c66c931f0babd479ceb9",
+      "s": 24438
+    },
+    {
+      "p": "assets/enemy_boss_krasnal-Zebv_YVB.png",
+      "h": "7b03c324cb77169367d3c6b1a155e9e6d654a9bf3af0ce603ebe8a36cab2a212",
+      "s": 22095
+    },
+    {
+      "p": "assets/enemy_boss_lewangolski-yXAgGmQn.png",
+      "h": "87fa2fff435d4c8b10e0608526fe807ab0a6e4b4e86bbdc3abde166072737468",
+      "s": 18331
+    },
+    {
+      "p": "assets/enemy_boss_mewa-DD0QMIm5.png",
+      "h": "bc10854cf1e93bad89401795c943159280f171deddb08593057bb56281ecc47a",
+      "s": 21382
+    },
+    {
+      "p": "assets/enemy_boss_mielik-D8ylj00y.png",
+      "h": "93e200b7fe384ae3431174b325495e57c621b03fcab2178b989f754a1d13353d",
+      "s": 15089
+    },
+    {
+      "p": "assets/enemy_boss_niedzwiedz-BNm-vw0t.png",
+      "h": "3877687d2a5a867f7baf9865d292c59f109975ee6e0bb345e73232868eec39cc",
+      "s": 21703
+    },
+    {
+      "p": "assets/enemy_boss_paser-BOpkuUoK.png",
+      "h": "925f2a4523818c142c5608c7694b2b5d6865388810e2952675a2b5f07a6fef67",
+      "s": 22953
+    },
+    {
+      "p": "assets/enemy_boss_pilot-xTYENUqJ.png",
+      "h": "c7e7ac8bbeb3893f94752f599164a1765b3812ce0bb4564e5b201fd458ed8f95",
+      "s": 18631
+    },
+    {
+      "p": "assets/enemy_boss_pirat-BJ55PsWR.png",
+      "h": "9296aa9eca8eda0f659a675d3be9c02713d864675578c9a1955bf87329385f4d",
+      "s": 23827
+    },
+    {
+      "p": "assets/enemy_boss_pociag-ohhDlgiq.png",
+      "h": "0e46ce19b6e9d437d254ed50a8e42031c4ee1ab625327e74f8fe5e348644fb5a",
+      "s": 25238
+    },
+    {
+      "p": "assets/enemy_boss_prezes-Cs3a3CBJ.png",
+      "h": "99be5c4961552e84b91b50d7a14e2f756f605dfdfcc58175c216db39ca39992c",
+      "s": 17659
+    },
+    {
+      "p": "assets/enemy_boss_proboszcz-wwqoybsM.png",
+      "h": "2e1aa19f1b6113cc07bce79e4e56cce5c1a830fbfdec1061ddf0795e57d05ca6",
+      "s": 21313
+    },
+    {
+      "p": "assets/enemy_boss_profesor-DGIievl9.png",
+      "h": "df7711316cf8ed680608114058011f8f0462fe953899b9364db7c3e3a81d0f74",
+      "s": 18076
+    },
+    {
+      "p": "assets/enemy_boss_rektor-ByRoX9lD.png",
+      "h": "0f125c34c0a09f5d5e17c41ce3f6fe472fac16d536170119144b64c8daa31acc",
+      "s": 22764
+    },
+    {
+      "p": "assets/enemy_boss_scierwojad_krol-DJ3kNyrL.png",
+      "h": "b4cb84355c212cf8b1587af6cb4c85a6493bc6ac70fdfa7ce79c31cabcc4f174",
+      "s": 18133
+    },
+    {
+      "p": "assets/enemy_boss_smok-QbHkViPr.png",
+      "h": "1a7441e35297e8233d584687b0af4dba5ab9a7a0b001d87b2a804b975e71c04d",
+      "s": 23976
+    },
+    {
+      "p": "assets/enemy_boss_smok_ozywieniec-D6REtn8Q.png",
+      "h": "487a008fd72074f0c3e81e88920d8c0adccdfd79af803520d33af3ab7e794475",
+      "s": 26887
+    },
+    {
+      "p": "assets/enemy_boss_soltys-DN1FdWE8.png",
+      "h": "fe7d789a620bed18ac65783866b8756f426448ae61f6a02208ee013402795907",
+      "s": 20055
+    },
+    {
+      "p": "assets/enemy_boss_starka-D_faswYg.png",
+      "h": "145b742db5ec7f618c5706bfa3887c4b552ad7decc7bbd9747b072b784e0081d",
+      "s": 12102
+    },
+    {
+      "p": "assets/enemy_boss_tesciowa-BsaDndYl.png",
+      "h": "ca8763c521452741caf80032437d454d4d58ab4a8f932ebcea19b017547eff4e",
+      "s": 19490
+    },
+    {
+      "p": "assets/enemy_boss_wodociagi-D7i1ROe9.png",
+      "h": "eaf651392d1666fb0e24498fac497a1f647e2f4136ec08106337149058426d2b",
+      "s": 18794
+    },
+    {
+      "p": "assets/enemy_boss_zandarm-ynisRBp5.png",
+      "h": "60648f4b49788eec9af25412ddd52116f9327ff7f24d1aa8684a619c7605dfbd",
+      "s": 18286
+    },
+    {
+      "p": "assets/enemy_boss_zawiadowca-CIiFXcr0.png",
+      "h": "61e3e48daca39bbd7c4a1e1ebf209622055b70a760d4307c2abfae215b1e7d6b",
+      "s": 17297
+    },
+    {
+      "p": "assets/enemy_doktorant-IHHANbOT.png",
+      "h": "1049bc0563981a8a8e5977fa939dfe404750e47643bc92c21897c8442851f939",
+      "s": 17078
+    },
+    {
+      "p": "assets/enemy_dresiarz-Dn8rBEn7.png",
+      "h": "3c2311537b2a8c31d53cd21ede9fd7cce72301c8d0e9eba49468b77239fced05",
+      "s": 18974
+    },
+    {
+      "p": "assets/enemy_golab-D_eadXY0.png",
+      "h": "fb7b7e2bf0da7e2308d224465001b19f0d27a457a22d230f45ec90d14a049a2e",
+      "s": 25223
+    },
+    {
+      "p": "assets/enemy_golab_zloty-xCSU6Fey.png",
+      "h": "afd99520cd6714cf72f6fa6f8f6fff2c6cc9b5ac3ccf83eb010352e2da8d3134",
+      "s": 24345
+    },
+    {
+      "p": "assets/enemy_hipster-BoMjCP0L.png",
+      "h": "8d9257218b81ed4879a908e397c8481503db840d27f60bf6d93d59e0e471df54",
+      "s": 19583
+    },
+    {
+      "p": "assets/enemy_informatyk-NuALlnsv.png",
+      "h": "b5889b8b0ab14ff372a339d5b2e1a9213d9ae1fbb4f7d88bd2ca91c8a421e9cc",
+      "s": 18238
+    },
+    {
+      "p": "assets/enemy_kaczka-D2VMkC-R.png",
+      "h": "dc5902636d9a014ad61fabd55e6959bc6291ccdd4d714757eb4cbd18fe33f40a",
+      "s": 20561
+    },
+    {
+      "p": "assets/enemy_kanar-COjRrm9L.png",
+      "h": "8fa818ce9469838b95c88c033f8d2d09b320a826bdcb1b1fe87fcd5f6794c109",
+      "s": 21414
+    },
+    {
+      "p": "assets/enemy_karton-Z_Vk5Vox.png",
+      "h": "97009d5bf6d8ed44bba44eabde1382ca3f38d0686f8639f88fecddb44db4b05b",
+      "s": 23205
+    },
+    {
+      "p": "assets/enemy_kibic-QLi0KplH.png",
+      "h": "560c26e13175f857eb59092fbc981580a6dbf690e8183ff4b94bd7d430eb75a6",
+      "s": 19955
+    },
+    {
+      "p": "assets/enemy_kolejarz-8BbCO3Gj.png",
+      "h": "be77b774523e6441c87217c133a3e6e0887fcba50e4498bfb90050a8d16a03ab",
+      "s": 21573
+    },
+    {
+      "p": "assets/enemy_komar-8qP02_E3.png",
+      "h": "d48977f3328057ed42c76bf850fc9f771fe70fa2ac1e37ea5613fa5edfdfdbc6",
+      "s": 22101
+    },
+    {
+      "p": "assets/enemy_kosz-N_nvYQU9.png",
+      "h": "46fb8a863775b4df655209698fd0941f85e88e834fb968e118247014e4e33d44",
+      "s": 20765
+    },
+    {
+      "p": "assets/enemy_krasnal-p8pTZXAa.png",
+      "h": "439cddab92c70feb756411afdc70ee24ccbc2e5b2dc9c0f690a8c4b4f50df375",
+      "s": 17313
+    },
+    {
+      "p": "assets/enemy_kredziak-CrOeQ4gf.png",
+      "h": "a9eba3393605e7655b6de0419972fea683a0b589919ff878cfc35138352f587b",
+      "s": 25896
+    },
+    {
+      "p": "assets/enemy_kretoszczur-9NuZg4Nj.png",
+      "h": "21e05e38678b8d027c314a2eff6c9313e998d10b6fe8adee2ba4daf6121e686d",
+      "s": 16083
+    },
+    {
+      "p": "assets/enemy_kuracjusz-CgNL7NYU.png",
+      "h": "a86f0b0865c9779bdb1fd919bb6773c6cfa74569aa6bcf1445a2b6182dbc86d0",
+      "s": 19428
+    },
+    {
+      "p": "assets/enemy_mewa-BCbqiA5x.png",
+      "h": "5f94262ade897159f9e5081444f9f63b54206472f19a07617fab51bef9e19814",
+      "s": 18606
+    },
+    {
+      "p": "assets/enemy_nordic-uGY1PyR-.png",
+      "h": "b9abe7c95933be2aa84c7223a3e3c1c5ff19e9cf73eaa2df18f18320f3fe676c",
+      "s": 21919
+    },
+    {
+      "p": "assets/enemy_ork-D_KvMdpd.png",
+      "h": "5204e27c0f02267d8cc2f0a276e7fe115881597a395efffe8de2d6263d608708",
+      "s": 25888
+    },
+    {
+      "p": "assets/enemy_pelzacz-Bbq-sI78.png",
+      "h": "12c6886aa961eb8829b76ccc9897e53f3830a5e614db39ac9e9cd42e168d08cf",
+      "s": 20059
+    },
+    {
+      "p": "assets/enemy_sasiad-26P0K6VC.png",
+      "h": "8f72ea240412c5e462b464cf0b45d8f1ebe0ec768719d4e570f9e74354016905",
+      "s": 19207
+    },
+    {
+      "p": "assets/enemy_scierwojad-BqwAu8gW.png",
+      "h": "46962c15e2bd50999a16debeedd4161a99e0b98866aa73b2d314600f11d29ad0",
+      "s": 20138
+    },
+    {
+      "p": "assets/enemy_sloik-D9G3V2Qw.png",
+      "h": "e0581ba88f3442715c215536f890e431b24707a63fb637467066bb0c9dc1e3c2",
+      "s": 20675
+    },
+    {
+      "p": "assets/enemy_straznik-Cn8r1mSr.png",
+      "h": "d102593a4cc21230b7fd664700ef3296f37d1cb94de4eb80958c5eb02ad8588d",
+      "s": 20987
+    },
+    {
+      "p": "assets/enemy_student-DlHXX8J_.png",
+      "h": "4ed4b83ea0d79d4e79c3e1fc4f0db29b18136ed8a93b6e0912a5a28e33e3623a",
+      "s": 18214
+    },
+    {
+      "p": "assets/enemy_szkielet-HYSnAUL-.png",
+      "h": "3604d5f94297a5f1f1322f14458802cd5e6142fade513e07b2b39a61e2df0e1a",
+      "s": 24440
+    },
+    {
+      "p": "assets/enemy_turysta-g-CUrFf5.png",
+      "h": "36aa4d97cdcfb7206b6ae42d8dc08cff1f665a0513ac3400c491ae4a37b302b4",
+      "s": 23532
+    },
+    {
+      "p": "assets/enemy_wedkarz-CoOMw_Oc.png",
+      "h": "5778e6f99f9a40556b0247fba300c03788a62c2ee70648f4f324291aa87cb2a0",
+      "s": 22691
+    },
+    {
+      "p": "assets/enemy_zandarm-BCKU6KxN.png",
+      "h": "d3262454bc0dbb50a87e36f23be67278e5fbc61be122ea557dabb055e0b98826",
+      "s": 19705
+    },
+    {
+      "p": "assets/face_eryk_menu-FOP-39_6.jpg",
+      "h": "36628c5c1e39a17d5d4d61ea69a1d17f28ea293f28701c9d333d0b1a9b86606d",
+      "s": 14407
+    },
+    {
+      "p": "assets/face_korot_menu-B1eGeQw5.jpg",
+      "h": "e35cd970012b850bb16018c563c70c74c2db83683d39725260c5249e327c359e",
+      "s": 20074
+    },
+    {
+      "p": "assets/index-ULZuTv80.js",
+      "h": "81ade5891a3743aa7b998afdcf7ffd199237e8a31f93258d236c0f5ddcefa512",
+      "s": 971294
+    },
+    {
+      "p": "assets/index-kartoteka-01275.css",
+      "h": "b55f8ba7b0f266ff735fc1b38164fc978e85c1da9d5a264c8ee2580bc2b433e3",
+      "s": 83186
+    },
+    {
+      "p": "assets/kasper-DPKXIUOV.mp3",
+      "h": "698add66ec021826af796b3ee63ed503b48eb4c23651226772e5605eab64d58f",
+      "s": 1772085
+    },
+    {
+      "p": "assets/menu-WKQTyzIC.mp3",
+      "h": "757731e038da5d9cf82f72467b805a5ffd598b8c490059e72b5b6f025a34b697",
+      "s": 2882082
+    },
+    {
+      "p": "assets/miescisko_bg-pkjy9pts.jpg",
+      "h": "0cf73169a7402899966a863e2e2ea10588cbcd15e4f5c035256529d514392ae1",
+      "s": 562965
+    },
+    {
+      "p": "assets/skin2_adam-Bdl5M1nV.png",
+      "h": "d3735fb9b51281516f120e0d29242f923f8b3f157d39c8a3f85a88bb321b5202",
+      "s": 13792
+    },
+    {
+      "p": "assets/skin2_agnieszka-D0mQ4Mzh.png",
+      "h": "34eea2e732312aa44242af15c675d1326b34b9901fa3c246129c445cbaf2d429",
+      "s": 14183
+    },
+    {
+      "p": "assets/skin2_eryk-jFwIHhEW.png",
+      "h": "87c631022c109d9848a2cacd2712a9a8ebc2f6f072fd9bdbe515135ec28e7359",
+      "s": 14226
+    },
+    {
+      "p": "assets/skin2_igor-CzZ95YLY.png",
+      "h": "4afc4ceb7875ce3625d1ad9d1d3c1c00e8c89c90533dd3c6039a78eece275fe8",
+      "s": 12206
+    },
+    {
+      "p": "assets/skin2_juras-BsG-mZTb.png",
+      "h": "67e2547dd5ef8a015b70f37e4a22312f20ff9bd95746e910005f9223cbfcae4e",
+      "s": 12162
+    },
+    {
+      "p": "assets/skin2_kanek-BJLqyJP_.png",
+      "h": "5a4b7dc2fc81ac87749fe693a900462df06ad583f719f1c93795d67395d32da4",
+      "s": 12872
+    },
+    {
+      "p": "assets/skin2_karol-BDOwzgYr.png",
+      "h": "3ee7d2352e1a7d3f0f8b7fd34e3517998a02e47b79ba5013bf0e732c75d10956",
+      "s": 12913
+    },
+    {
+      "p": "assets/skin2_klekotek-D901Xsbl.png",
+      "h": "ed48e1d21400a6c31944f3d52da57af09dd96503e129b7e7c6c897e7d884a843",
+      "s": 12718
+    },
+    {
+      "p": "assets/skin2_korot-CnDfTgzx.png",
+      "h": "b03ffae2ceed7cb4bd9bee18ec07ed343c4ed07a229386197657db56776579ff",
+      "s": 11492
+    },
+    {
+      "p": "assets/skin2_kristov-BALI9vXl.png",
+      "h": "a9f74c62b3f4e452228ad53818990e5918f4da317f93e12f83b3ac80d9f4c9ea",
+      "s": 11163
+    },
+    {
+      "p": "assets/skin2_madzia-vl8wXg2r.png",
+      "h": "9c141fb994fbba7f499904c04d2247266943811f761e914416e33d3fa5c5e29b",
+      "s": 13093
+    },
+    {
+      "p": "assets/skin2_mati-BKSPBEHW.png",
+      "h": "1843ce72766267ae5f7a0eb09958cadcf9c5a18708d9a6ecdc91862916228c4b",
+      "s": 13416
+    },
+    {
+      "p": "assets/skin2_mezi-3hNQikmJ.png",
+      "h": "168cf494eefe9ca1993f0b25709a83be7c3021005295c39ca0d77434a618cb1c",
+      "s": 10309
+    },
+    {
+      "p": "assets/skin2_miazga-DHjneaeY.png",
+      "h": "61c6d712cfab893f83c0742725d8819a6b318c7e56bb0d39fe26e6e33eee409c",
+      "s": 11926
+    },
+    {
+      "p": "assets/skin2_natalia-DbAVUj22.png",
+      "h": "6cbce29e96f976cc06c5bff2be403ce686d403491947252f28f563fc6ffbe537",
+      "s": 14452
+    },
+    {
+      "p": "assets/skin2_patrycja-BJbZn577.png",
+      "h": "9d7735544989c032c9100e6461410d5f4099c16ddd1e9d4e78313ba001d02b2c",
+      "s": 12157
+    },
+    {
+      "p": "assets/skin2_pawel-BWFwCQux.png",
+      "h": "6fcf96d8e6569d96a3ee9c4212e27966ff0a14e2797fe5f0e68c3181e201bc14",
+      "s": 11541
+    },
+    {
+      "p": "assets/skin2_potas-gUQ63QyJ.png",
+      "h": "c0d7981d8d4b2b444b4fd87b4c7b8ccbd3033b86fb66dc8525048678777b23df",
+      "s": 9609
+    },
+    {
+      "p": "assets/skin2_robert-Bskf3272.png",
+      "h": "bba9101dbef8471b124745eaa6a6b68cbb6ba1bf23cfe09ea8080055491034b0",
+      "s": 11830
+    },
+    {
+      "p": "assets/skin3_adam-DGSenSyl.png",
+      "h": "1d1c830768bdb67e5f725ceb29ece53dae3d32845cc7e93aeb72ec42b08ec61e",
+      "s": 13392
+    },
+    {
+      "p": "assets/skin3_agnieszka-BTqSVJRu.png",
+      "h": "68df2e1187b69297f85addd04b5ed9fec2986b7bd437e1b73b2e36ddc9a748d8",
+      "s": 13199
+    },
+    {
+      "p": "assets/skin3_eryk-BzLTuaQT.png",
+      "h": "13c22377750466aa0def80eb5e25ba6f1aedef3dd0def3311cfe5ecd9f468eff",
+      "s": 13096
+    },
+    {
+      "p": "assets/skin3_igor-m8q6S_v8.png",
+      "h": "2f2fee33be2a52f9284f979ed58d781b63b709a30d319416f192e05f6075ad50",
+      "s": 11569
+    },
+    {
+      "p": "assets/skin3_juras-DZspUTlk.png",
+      "h": "e87a91e29bd822612d85134f667fad4cf4883f7d984efcdc55068b102f687dc4",
+      "s": 10810
+    },
+    {
+      "p": "assets/skin3_kanek-Dsb_PAHf.png",
+      "h": "88347d499a074324a2119771cb9c424b604895d1dca246cb4eaea85d1b93af8e",
+      "s": 13532
+    },
+    {
+      "p": "assets/skin3_karol-C8UFhZcT.png",
+      "h": "26f765be68995acb796c022f6dfdd8558a628e138757c26863fcc2186d195504",
+      "s": 13643
+    },
+    {
+      "p": "assets/skin3_klekotek-DythUGAv.png",
+      "h": "3aab77cc210ab523a126aa2393f4c50da57fbb5eb50dbd04f3dedc692de85123",
+      "s": 12566
+    },
+    {
+      "p": "assets/skin3_korot-B5w_dfCa.png",
+      "h": "81fe9b6d43775a3708c1d911446eb276dcd1ee320ce37f65c002d2518dc25e92",
+      "s": 13309
+    },
+    {
+      "p": "assets/skin3_kristov-DtBXi-wz.png",
+      "h": "72f13b566327bd3a01717f944d69f5d52de0b5406e01c9e2cafb58df71140629",
+      "s": 12286
+    },
+    {
+      "p": "assets/skin3_madzia-DECAs-Cz.png",
+      "h": "3dab73ac046e3be3aeabf1b42d9d89a304dd8043475a9bc2301b834cec89e90f",
+      "s": 13524
+    },
+    {
+      "p": "assets/skin3_mati-IyQbt3Fl.png",
+      "h": "a29232c94204c21598b838678e8976fc7a834bbc106e5eea91e9b5523e679eec",
+      "s": 16148
+    },
+    {
+      "p": "assets/skin3_mezi-FameCdap.png",
+      "h": "75f48c0e3e20af161bcec9072c32b10fb517d8a3af430ef910c9ef42e2d0c58c",
+      "s": 10300
+    },
+    {
+      "p": "assets/skin3_miazga-CJDF3rKC.png",
+      "h": "244cc02e6367830663b5c07692967c001b7675dd6b4f835fdd085b5809a67996",
+      "s": 12108
+    },
+    {
+      "p": "assets/skin3_natalia-Bj_v7p4j.png",
+      "h": "d56da364089835bdb70f9f2614f15086c043ff7c1951f0ff2f97293ce2078446",
+      "s": 15436
+    },
+    {
+      "p": "assets/skin3_patrycja-BxkjdEP8.png",
+      "h": "bdf6b24f39dff05f908a6520be67df4ec5d8dfd7c2a279d82a03ce8ca8fef009",
+      "s": 13419
+    },
+    {
+      "p": "assets/skin3_pawel-CQPODjzM.png",
+      "h": "f3c27026ad7b6d3245abecbd251c60ec822bbb4e57f0c91e8419547757ff8c94",
+      "s": 11165
+    },
+    {
+      "p": "assets/skin3_potas-DNukemLB.png",
+      "h": "26f7efe41cbc8129dda14bf8cdcd2f2fae82e2d0dbb4441051bf54f3ebacc84c",
+      "s": 9834
+    },
+    {
+      "p": "assets/skin3_robert-DeWWByxo.png",
+      "h": "2f35f9f326bf80de334ff56e4b9517fcc2a81145ebc82526f465ea20f1b1831a",
+      "s": 12913
+    },
+    {
+      "p": "assets/skin_adam-Cb4ockbP.png",
+      "h": "0989c7b033193f60d1ef27ca351afaf9165386d7ec955d6a7700e00c7c8dd813",
+      "s": 14623
+    },
+    {
+      "p": "assets/skin_agnieszka-Db6RQ06k.png",
+      "h": "49e03747c979b8bd42defb00cea3d4a172cf21a86f27223209bd1f4ea666db9a",
+      "s": 12982
+    },
+    {
+      "p": "assets/skin_eryk-COXF0EQx.png",
+      "h": "b1328eef220b17212a4590da310bb61cf19cf4494d84c360fa0e0e94eb35f8b2",
+      "s": 14154
+    },
+    {
+      "p": "assets/skin_gold_adam-cxr0zbjW.png",
+      "h": "8e08eab1d118a6e68395f7fd6a35bfe460a1e5cb1e94f995093475b0e5fa4465",
+      "s": 9578
+    },
+    {
+      "p": "assets/skin_gold_agnieszka-D_GbVBVa.png",
+      "h": "3ba62b1131e65fd6367aaf9dee362d683bc0c50101b185686d841c11108a34ac",
+      "s": 10139
+    },
+    {
+      "p": "assets/skin_gold_eryk-C3ES9c_i.png",
+      "h": "d1b47beef2b494485b441ab071177ba73db74ea6a55b0f82b35d9463533ba6d5",
+      "s": 9067
+    },
+    {
+      "p": "assets/skin_gold_igor-Clmlk6y3.png",
+      "h": "2b7b48857c5f0615357efcce7ebbd9c0c2cfe565a2ac0e389675f1ffacdee0ca",
+      "s": 8100
+    },
+    {
+      "p": "assets/skin_gold_igor_wilk-B91vY70Y.png",
+      "h": "6ed3f6096ae10019ca30ac5df9088faf82eaf67bea972435472806b946933f88",
+      "s": 9672
+    },
+    {
+      "p": "assets/skin_gold_juras-D6x5yT_5.png",
+      "h": "578a64930e6264bbaae30f5043ca6f749677df1dfda7351a05750f1892a74c50",
+      "s": 8727
+    },
+    {
+      "p": "assets/skin_gold_kanek-Bm0Ct6a7.png",
+      "h": "33e92547e336d5c463da2d1aaacb7b1b376f83b2806288b194e6806f95d96045",
+      "s": 8468
+    },
+    {
+      "p": "assets/skin_gold_karol-19_QEaSk.png",
+      "h": "8486b16c04f096f18456fcbc34afd82253483d023e1596ca6ab2eba4baf30bec",
+      "s": 9086
+    },
+    {
+      "p": "assets/skin_gold_klekotek-DwnnC8n5.png",
+      "h": "1db0b63e7eb08a8326d8953932566555fe2bb054247c3e8c0e1b9fee585003fe",
+      "s": 8121
+    },
+    {
+      "p": "assets/skin_gold_korot-BqMCWqOv.png",
+      "h": "911eb4e0710b4c298fb8d9254b0c9b876440d3f41ce2fe674a17494c5bdf0b73",
+      "s": 9017
+    },
+    {
+      "p": "assets/skin_gold_kristov-0XEh1nur.png",
+      "h": "82e251865a6049f2c6e5cbb49f2ee18befe7079df8d877ace3195a71be75a990",
+      "s": 8357
+    },
+    {
+      "p": "assets/skin_gold_madzia-CQZ9tacX.png",
+      "h": "3f56509db567f1bfb6f381e092b2f6c1cb72172162b27bee99f1c8ab20ff87e9",
+      "s": 8724
+    },
+    {
+      "p": "assets/skin_gold_mati-D_z_A7vO.png",
+      "h": "bf4d27397ced013bbbe825da5848f2df0fdf3184a35d41f4e225d2e359f8f5e1",
+      "s": 9005
+    },
+    {
+      "p": "assets/skin_gold_mezi-YoP6xRE3.png",
+      "h": "b390c05e504161d3de58b3b66d62b94f473cb0ddb51c5ccd3726c0a5d7882add",
+      "s": 7666
+    },
+    {
+      "p": "assets/skin_gold_miazga-ebSRJYGF.png",
+      "h": "f0d99925abcb1e95d58e26612ea4eb145bf371177106bb706aeb6693112a1c5d",
+      "s": 7436
+    },
+    {
+      "p": "assets/skin_gold_natalia-D1KtvXwB.png",
+      "h": "c16071d11a269eb1671310ca234f38165cf44a2c6fce20a417e843ca5c901d76",
+      "s": 10965
+    },
+    {
+      "p": "assets/skin_gold_patrycja-CPukW8Tf.png",
+      "h": "28ea0f1064653992abc111936c2f458606d2f7833e3bf28430e2db245fa5c8af",
+      "s": 9992
+    },
+    {
+      "p": "assets/skin_gold_pawel-BEa5QtJj.png",
+      "h": "8eba80567708488e6a9e8c4bda9a99a4db320fc33d534eee7e67a3656e01bf5c",
+      "s": 7824
+    },
+    {
+      "p": "assets/skin_gold_potas-DILmOwb5.png",
+      "h": "292aa1ee21afeec2d30a818431c87f8ca5682b36e4063b9876593264667e287c",
+      "s": 6572
+    },
+    {
+      "p": "assets/skin_gold_robert-xwjqE9xY.png",
+      "h": "e76b0b99b2fb865a9fcd1289f23c404a6efc93bf9495319e5a191fcd93f14100",
+      "s": 9584
+    },
+    {
+      "p": "assets/skin_igor-BBCMhuIN.png",
+      "h": "471b8f56f3ca44166cd93a42f24cb768df0b9edf36814e227ae683400f931653",
+      "s": 11812
+    },
+    {
+      "p": "assets/skin_juras-CCWtGo5K.png",
+      "h": "5040792e0571a4fb8861f404544d6b9b3bb6bba98d04b89cf4f2b72c539c7dc5",
+      "s": 11584
+    },
+    {
+      "p": "assets/skin_kanek-Bl3-AUkE.png",
+      "h": "274e90463cb860246fbb4a1d2b1ea3ce8692cd1f4f1a6806f50657c76fe045c7",
+      "s": 13390
+    },
+    {
+      "p": "assets/skin_karol-DwuTopPG.png",
+      "h": "16c749f569866d82e30013f07965161fd056dbda209bdf02e80f52e4ee825e82",
+      "s": 14171
+    },
+    {
+      "p": "assets/skin_klekotek-Dcyv-ZJC.png",
+      "h": "dd7831a9152bba1362e59fdb7a9a976175249e0f85111a23615f33d26f1e54ee",
+      "s": 12470
+    },
+    {
+      "p": "assets/skin_korot-Bi2ZaBqA.png",
+      "h": "54e70eda7300db663038220937bd4291570e7839a925b4943a6aea5a9a927771",
+      "s": 11402
+    },
+    {
+      "p": "assets/skin_kristov-DlMRJ5Ag.png",
+      "h": "8d0d72d6a2c6787d490a817ea3d63bd8fd469491a8ccb86acb4e59f14ab6af97",
+      "s": 13491
+    },
+    {
+      "p": "assets/skin_madzia-DYTsfidT.png",
+      "h": "6754734ae77c200b169b27e224fb17d91181de6b8b2c85f87f055f02ac6a3d5d",
+      "s": 15570
+    },
+    {
+      "p": "assets/skin_mati-C60hepgs.png",
+      "h": "02694d0080a28a350a0a8c73ceedb77e3641e9a258f2e697d21ed5b37eb098eb",
+      "s": 12772
+    },
+    {
+      "p": "assets/skin_mezi-DF2ptpxc.png",
+      "h": "a68f21cca45fae039cd839e8440eac4a73476cc34c6ae5d0d33c6bd6579cfdf0",
+      "s": 10227
+    },
+    {
+      "p": "assets/skin_miazga-Cs5bs6Kv.png",
+      "h": "ab2da3f3d7322e9599c990d25770a810f72c960f490e26b0065b9944b871300d",
+      "s": 9111
+    },
+    {
+      "p": "assets/skin_natalia-CAJr5koB.png",
+      "h": "e64cab95ca3461e07d591e5773e3f5c2c33aabc137f970df7a887efae1e39872",
+      "s": 12880
+    },
+    {
+      "p": "assets/skin_patrycja-DfbDL6rm.png",
+      "h": "ffada2fee2beea5b262c58ff33939e9b12eb08faf294a8317897e1680dd1fae8",
+      "s": 13514
+    },
+    {
+      "p": "assets/skin_pawel-DS09AwmK.png",
+      "h": "84f776adc789014f1c17307090839e03cb0aa465bc5ac930146418e1ba128bdb",
+      "s": 12439
+    },
+    {
+      "p": "assets/skin_potas-X-zNgTp0.png",
+      "h": "1a65da998b15f87e34db21d5ddab0e2d3009619bdbf597441d3e496348ceaa53",
+      "s": 10453
+    },
+    {
+      "p": "assets/skin_robert-BnqAoigd.png",
+      "h": "e4802859506e91d7a54062157d17464d04ac6c9bc3c7f05da240275493d2e1be",
+      "s": 13029
+    },
+    {
+      "p": "assets/web-D32QQd_T.js",
+      "h": "87a5488a19621341888d6e83cc6a23bc1c58085d163ad30546168a75004b2d2a",
+      "s": 842
+    },
+    {
+      "p": "assets/web-jysUnH3M.js",
+      "h": "11bd89a8dc17abd141daa4a342d83c142a611d997ea6f919c1cc114f639d5ca9",
+      "s": 1245
+    },
+    {
+      "p": "assets/web-ndS8IaA6.js",
+      "h": "94bf126c38a21b6c56bc10a4a29c4f909f61eda4c2c66becdc03fbf770bafa4d",
+      "s": 8672
+    },
+    {
+      "p": "index.html",
+      "h": "8897b8ce0c908f9d3f005cc4736a693c10b6900f6e34549edd164d8a98ad2a20",
+      "s": 500
+    },
+    {
+      "p": "assets/dossier-turn-01275.js",
+      "h": "50f6876502a2d09ff8a268ad6baf9be480ab0c1ae5bf41da5e78b12e10b91015",
+      "s": 3443
+    },
+    {
+      "p": "assets/dossier-leather-01275.jpg",
+      "h": "f36ec84d97670186d4d2d16155ca3cfe1751a49101605648f1f0eeefbd0e7190",
+      "s": 185029
+    }
+  ]
 }
