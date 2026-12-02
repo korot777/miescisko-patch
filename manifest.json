@@ -1,9 +1,14 @@
 {
- "version": "0.12.80",
+ "version": "0.12.81",
  "shell": 1,
- "notes": "Podpis autorów muzyki w Opcjach",
- "date": "2026-12-02T15:41:18.654Z",
+ "notes": "5 nowych rockowych utworów, każda mapa ma własną parę",
+ "date": "2026-12-02T15:50:19.032Z",
  "files": [
+  {
+   "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
+   "h": "8b1ea412679c6f827eaad5f20fad7a52fb86ccd577e23e4b3a36754f1b9e4c27",
+   "s": 2895665
+  },
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
    "h": "8c1f1559771de47e1f30a87c2bf501d46f42fabc4d93361f4401de05d8e6efa6",
@@ -540,6 +545,11 @@
    "s": 20074
   },
   {
+   "p": "assets/facing_the_nightmare-SvNj4oYr.mp3",
+   "h": "5f9d8f868eec543aa4e04a9c107ecb8f3768bc61d8d5f08bfb679a3f1362168e",
+   "s": 2089004
+  },
+  {
    "p": "assets/grenze-gotisch-latin-ext-wght-normal-HmOq8Fgg.woff2",
    "h": "0fe9ba2a10e0c5d35480102eb6e5a3f78b3beff8bb7fa044331ae61abeabffd9",
    "s": 31384
@@ -570,9 +580,9 @@
    "s": 12684
   },
   {
-   "p": "assets/index-CneQTqjb.js",
-   "h": "2ebe807a9546e6a5c40256d64ac083cac6d5751c2f814d9e5e0bfb2a2fb8f5cf",
-   "s": 976683
+   "p": "assets/index-CFg6LqtS.js",
+   "h": "6fc389290122c2544d767e5352fa722c879b30eea9de7de847be4e670bf4bad1",
+   "s": 978545
   },
   {
    "p": "assets/index-D_PVkzN9.css",
@@ -980,23 +990,38 @@
    "s": 13029
   },
   {
-   "p": "assets/web-B6g21NUa.js",
-   "h": "72b7f6dc77a88de7e824750248586db07d2081199f22f7e4f5d304f5b19be262",
-   "s": 842
+   "p": "assets/the_next_level-COKyulvi.mp3",
+   "h": "38966fa814ca719ec0a9fd32600ce00f6e5e8828f662bf1eeb9b96a7609dd368",
+   "s": 2947910
   },
   {
-   "p": "assets/web-BCGyw7oe.js",
-   "h": "1914caba547eb4458702f95f2855218abc47d6bb2ac5ddfa2c6d5dae766c7c24",
+   "p": "assets/this_grand_adventure-wb6ob_LU.mp3",
+   "h": "d4c818c5ed2f7449b5db5336f29dec68eef610cced0d2b50fe6162a26817dd02",
+   "s": 2049297
+  },
+  {
+   "p": "assets/true_adversity-C_CBTgfY.mp3",
+   "h": "bef58923d30b870fa0167832645ea874dc21134ec2c7d81328e46446b780ca1f",
+   "s": 3102555
+  },
+  {
+   "p": "assets/web-B7MetjvV.js",
+   "h": "2c85fc6788bf1ca3a244e22fd2e3361d14638ee4dcc404222f256d3fef7d2d5b",
    "s": 1245
   },
   {
-   "p": "assets/web-D-fC-3gc.js",
-   "h": "a6c682f75c38929c9aa4ff0af10e159bc8cd2fb7c47e2675bfe1b9dde11bb1d3",
+   "p": "assets/web-BkqtlpvJ.js",
+   "h": "92b2fd75359c15625d189723f494d6f57334e91f4494da28116897dac1728e37",
+   "s": 842
+  },
+  {
+   "p": "assets/web-WGBwAwRB.js",
+   "h": "7fe7737d84ab78aac872e8ffabc747c6404c4443590c737fde19add8bb5c7fd0",
    "s": 8672
   },
   {
    "p": "index.html",
-   "h": "c1fa89da4d8eee13b83180d6eedf1b3a4116d7caeae2851a2c7b2fbfc1078b39",
+   "h": "b1d1afa07a2d9a259f1808761eeafadba97bd98e0028262db21f3875296b3894",
    "s": 493
   }
  ]
