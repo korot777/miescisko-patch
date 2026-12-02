@@ -1,8 +1,8 @@
 {
- "version": "0.12.60",
+ "version": "0.12.61",
  "shell": 1,
- "notes": "Nowe przedmioty z własnymi ikonami: Karta Stałego Klienta i Naklejka „Tu Boli”.",
- "date": "2026-12-02T00:21:10.717Z",
+ "notes": "Odświeżono otoczenie 64 landmarków na 17 mapach, w tym Jezioro Durowskie i Osiedle Michałowskie.",
+ "date": "2026-12-02T00:42:50.997Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,9 +125,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-4Pr28wF7.js",
-   "h": "a3421da2eb9474d423d927a444bc1322517545b95ec153bc7157cb6da500c384",
-   "s": 877088
+   "p": "assets/index-CO7iQ7mc.js",
+   "h": "ca45da4dcf253efacef915f4c71611e75a23c2abddbfbebfd57ea62729cdaf52",
+   "s": 885989
   },
   {
    "p": "assets/index-CV4ud5XX.css",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BSzk40lO.js",
-   "h": "853c623bd6b8c1bfba0efc5c74c027e3723382f327f9ed9d7552dcfaf14f94a8",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DmW7qvDg.js",
-   "h": "4d638c6124ae21fae59de2412d80328ac8e32e243d58accc74edd91dddd7f875",
+   "p": "assets/web-ByXczO8G.js",
+   "h": "f8beff8b36a5dfe9d193bd9ba0d63b1c6df330bc19600a59dea67b84da905175",
    "s": 842
   },
   {
-   "p": "assets/web-zhpYTmSL.js",
-   "h": "2f57f414e36f5ff7eaf6ed16ae459625a93c5ff8b9fa70571804f3372209f0f7",
+   "p": "assets/web-D7G5TDLA.js",
+   "h": "01c73d327d45798ee83dab5c8274960d99ccc68ea42a78a0b0a5d65311bbed86",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-DLXOqJc5.js",
+   "h": "b62edf8cb630b1fdd65f7794e8e2e40bf56047cd142325913e04b84774ec6f9f",
    "s": 1245
   },
   {
    "p": "index.html",
-   "h": "952186998bd5d152a5be698cd58b388022030c346792c7f928e6ab011a917cfe",
+   "h": "e2afe3cbfa3eb6c39280668f70d8e0a9012bb4e78a1a3e769a0b38158cccda8f",
    "s": 493
   }
  ]
