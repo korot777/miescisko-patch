@@ -1,8 +1,8 @@
 {
- "version": "0.12.71",
+ "version": "0.12.72",
  "shell": 1,
- "notes": "0.12.71 — nowe tła map",
- "date": "2026-12-02T14:01:13.787Z",
+ "notes": "0.12.72 — HUD na telefonie",
+ "date": "2026-12-02T14:15:56.106Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -520,14 +520,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BkbkTDzw.js",
-   "h": "fa738f55274466899a1157388e7c003aff469c94a310bb8990a515dd5eb5f347",
-   "s": 967667
+   "p": "assets/index-BUdqy1ve.js",
+   "h": "d0ce8c9f898dd0dd31a40ef15a183a0acd69b3f096d3243c82ad994dcf11af93",
+   "s": 969851
   },
   {
-   "p": "assets/index-uDnE2EcG.css",
-   "h": "611cb71bd75a27653081ac0c53c166c0f36cf85f5079793c9b9e77f9e677492c",
-   "s": 66204
+   "p": "assets/index-Bq-AGcyw.css",
+   "h": "300d909209911b3105f427b0ed6d43614f7aee1a9403ee5ad9ff858da0406017",
+   "s": 66224
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -930,23 +930,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-DxRfvHPW.js",
-   "h": "40a18e67dda427262dabcac44114e7b8b0c1e4f7e3f89faee2afa178105d0048",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DzwCmGEq.js",
-   "h": "c43578ee8c2c59c0a502ac5a5c8bc160bfd97292c74ff4bf4999fc906783ace8",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-pSL9Smfv.js",
-   "h": "50fddaf60d4afca9ea8b409737393980434dd5e077d20ca638d020ff25d2ca89",
+   "p": "assets/web-Bx9uPh8s.js",
+   "h": "dbc1c5e9a7bf906558cd0ee7dd07445cf9bde9513c8c197b3142fe795ec97182",
    "s": 842
   },
   {
+   "p": "assets/web-CJSCij91.js",
+   "h": "454a4aa5bd77dd013ea698f26c3adae8a1f165665477dd08eb419f211f3bd47f",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-CgPpyZUx.js",
+   "h": "53c4963ebfb1c6f6c932e43224a4082a0cd404e77ccf2a8a75b2d710c85531f5",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "5bf5fd8eb53918af1e33d4ab1339a8d8d5b2cfad3771c3824b2318d7791f8164",
+   "h": "3dfcd58ff3f6d57eda08bfb78c25fff82fcd58c7bb154ab93f16585d77ebeef2",
    "s": 493
   }
  ]
