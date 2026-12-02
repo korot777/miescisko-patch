@@ -1,8 +1,8 @@
 {
- "version": "0.12.76",
+ "version": "0.12.77",
  "shell": 1,
- "notes": "0.12.76 — skala wrogów i bossów do postaci, hitboxy",
- "date": "2026-12-02T15:23:52.491Z",
+ "notes": "Gotycka czcionka w menu, mroczna zakrwawiona karta postaci i czytelne osiągnięcia w podsumowaniu.",
+ "date": "2026-12-02T15:29:19.855Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -525,14 +525,44 @@
    "s": 20074
   },
   {
-   "p": "assets/index-DTJLm9Ld.css",
-   "h": "1cafe3734db1896098df2f69370898ad040f95a31cd12f6a5721969a124cc4f8",
-   "s": 82476
+   "p": "assets/grenze-gotisch-latin-ext-wght-normal-HmOq8Fgg.woff2",
+   "h": "0fe9ba2a10e0c5d35480102eb6e5a3f78b3beff8bb7fa044331ae61abeabffd9",
+   "s": 31384
   },
   {
-   "p": "assets/index-Gz0aE-F_.js",
-   "h": "30eba5a78567f39de1ffc7c9f5e7495bc645e184867b40043e263f9a6dca26c8",
-   "s": 975284
+   "p": "assets/grenze-gotisch-latin-wght-normal-BhUVw2FV.woff2",
+   "h": "6820b1812cd41eab5eef70f7433f95127d99c72afe76d097f00486f840a9930a",
+   "s": 42328
+  },
+  {
+   "p": "assets/grenze-latin-500-normal-DL-xG-Kk.woff2",
+   "h": "575593087bbe52611a924df54f7f297744ac6d2b2fa20ebf8cde90f531dadf45",
+   "s": 15368
+  },
+  {
+   "p": "assets/grenze-latin-700-normal-BhnHXdwr.woff2",
+   "h": "389cf92f25e05980e29b5d4c2496299ad8a5b843dd28294219a15bb1dbd06339",
+   "s": 15420
+  },
+  {
+   "p": "assets/grenze-latin-ext-500-normal-DDgbkAY-.woff2",
+   "h": "866a1eed5718f64aa28b70df00f0018e1d8b4ee4971ffb2c92b91951b8b2b19f",
+   "s": 12500
+  },
+  {
+   "p": "assets/grenze-latin-ext-700-normal-BRtgImw1.woff2",
+   "h": "988af48a87aeec01bb55790c851906d6664cb0b75175b385fbae6fae719b3bdb",
+   "s": 12684
+  },
+  {
+   "p": "assets/index-5N_jbPCA.js",
+   "h": "285482614f583fa314d39089a04af66a55e092da3067720d19db2bbc22509523",
+   "s": 975433
+  },
+  {
+   "p": "assets/index-CaRu66bK.css",
+   "h": "598018c5f32d31ba73a2073ad25d75fca71323df8797f178107e6a7988d4655d",
+   "s": 95413
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -935,23 +965,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-D0PtDDIA.js",
-   "h": "c585a69b1de43df10db90f0e6d688d043d9a326cb22c92f71e273da124edb7f3",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-D6846ZCT.js",
-   "h": "c5022f99262c7d048cce8122e13333cc56253d6aff5d2d678cd1069d558cf9d1",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-z0kP1RCm.js",
-   "h": "6821b6c89998cbe9596fc4dae7db437c7c29187177c4546434d33527322ae303",
+   "p": "assets/web-B0WyeIZh.js",
+   "h": "a26a6c083763ac24c3d440772ac999c4dbb85472224b1f6774f04c58c45950d7",
    "s": 842
   },
   {
+   "p": "assets/web-BFYg8uU9.js",
+   "h": "bb6142a57b2a05c37b74f4cbd7482118116c42f56d67495d8d346d6953117979",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-BGpOQu7H.js",
+   "h": "9d0bde0475025a94ea9b567e393db0ce75e0876f79205d2af2b275a35dce1e3f",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "f7ad15cee5e54f6c252e72858ebb2819f69799c80cb3ce7a0faff18efc09781f",
+   "h": "cfc76744a8ec85e836f76e39259191baf7713e9eb15f0384e6d9fa70af117b70",
    "s": 493
   }
  ]
