@@ -1,8 +1,8 @@
 {
- "version": "0.12.79",
+ "version": "0.12.80",
  "shell": 1,
- "notes": "Prawdziwe gitary: 2 rockowe utwory na mapach na zmianę, epicki rock przy bossie",
- "date": "2026-12-02T15:39:47.633Z",
+ "notes": "Podpis autorów muzyki w Opcjach",
+ "date": "2026-12-02T15:41:18.654Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -570,9 +570,9 @@
    "s": 12684
   },
   {
-   "p": "assets/index-C-vKJ307.js",
-   "h": "686e016564e41449e5a62c2590c4e1464b762f9ff1033028f6e1f48286dcc11f",
-   "s": 976453
+   "p": "assets/index-CneQTqjb.js",
+   "h": "2ebe807a9546e6a5c40256d64ac083cac6d5751c2f814d9e5e0bfb2a2fb8f5cf",
+   "s": 976683
   },
   {
    "p": "assets/index-D_PVkzN9.css",
@@ -980,23 +980,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-D1q_qmOR.js",
-   "h": "87795f4310315eb282c473a01e05d2123776b376b47e2200b7344414bcffed57",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-D9hbbOH0.js",
-   "h": "1bb93c28249d20f1922be5cc991518d4c9875587d01367cd5951df750bc9d241",
+   "p": "assets/web-B6g21NUa.js",
+   "h": "72b7f6dc77a88de7e824750248586db07d2081199f22f7e4f5d304f5b19be262",
    "s": 842
   },
   {
-   "p": "assets/web-nTfIu0HB.js",
-   "h": "1af45d240dd74923d92f96b05a27729814711794fa47b133575729cbd9c9ae8a",
+   "p": "assets/web-BCGyw7oe.js",
+   "h": "1914caba547eb4458702f95f2855218abc47d6bb2ac5ddfa2c6d5dae766c7c24",
    "s": 1245
   },
   {
+   "p": "assets/web-D-fC-3gc.js",
+   "h": "a6c682f75c38929c9aa4ff0af10e159bc8cd2fb7c47e2675bfe1b9dde11bb1d3",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "619e596c9ff88b11726fc8b4b4ebb212da1a6810834bb5fdb2991341678e67d3",
+   "h": "c1fa89da4d8eee13b83180d6eedf1b3a4116d7caeae2851a2c7b2fbfc1078b39",
    "s": 493
   }
  ]
