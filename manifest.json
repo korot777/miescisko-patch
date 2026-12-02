@@ -1,8 +1,8 @@
 {
- "version": "0.12.59",
+ "version": "0.12.60",
  "shell": 1,
- "notes": "Poprawiono opisy sześciu przedmiotów i modów.",
- "date": "2026-12-02T00:13:49.861Z",
+ "notes": "Nowe przedmioty z własnymi ikonami: Karta Stałego Klienta i Naklejka „Tu Boli”.",
+ "date": "2026-12-02T00:21:10.717Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-Ctu7Bisn.js",
-   "h": "92cb1e4e8d5f5d6d1f653d7328db5397447f9c6221e53fd610aab053ffa7f6da",
-   "s": 872738
+   "p": "assets/index-4Pr28wF7.js",
+   "h": "a3421da2eb9474d423d927a444bc1322517545b95ec153bc7157cb6da500c384",
+   "s": 877088
   },
   {
-   "p": "assets/index-D9u3I4xt.css",
-   "h": "4345e9d61c7c5e755fd196a4393481cd1e2a15fd286380abb3d724b01709ebb9",
-   "s": 48048
+   "p": "assets/index-CV4ud5XX.css",
+   "h": "a6cb6cbb2e7c3ba51ead4965bacbd76a9c353be9602c8ff4e9620d897af31699",
+   "s": 48264
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-bdz_cNw5.js",
-   "h": "05547a04c0d32b1e96766a24dffaccd1a781477e0da99094c01c7b6888fc4abd",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-iROF_qHq.js",
-   "h": "f2bc61d2490e1073c27d709ea0b50e0a139e6525496576bbc9b31416350070f3",
+   "p": "assets/web-BSzk40lO.js",
+   "h": "853c623bd6b8c1bfba0efc5c74c027e3723382f327f9ed9d7552dcfaf14f94a8",
    "s": 8672
   },
   {
-   "p": "assets/web-xgQ-otLH.js",
-   "h": "827ef1bc8b0049193fab3866208d2fadaed5b4b8f89b5fb3349a335e9ef8719e",
+   "p": "assets/web-DmW7qvDg.js",
+   "h": "4d638c6124ae21fae59de2412d80328ac8e32e243d58accc74edd91dddd7f875",
    "s": 842
   },
   {
+   "p": "assets/web-zhpYTmSL.js",
+   "h": "2f57f414e36f5ff7eaf6ed16ae459625a93c5ff8b9fa70571804f3372209f0f7",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "7492745df455f6ab0919ab435b418f24124c8f4979625bc18ffedcaf3c09716e",
+   "h": "952186998bd5d152a5be698cd58b388022030c346792c7f928e6ab011a917cfe",
    "s": 493
   }
  ]
