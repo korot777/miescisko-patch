@@ -1,8 +1,8 @@
 {
- "version": "0.12.66",
+ "version": "0.12.67",
  "shell": 1,
- "notes": "0.12.66 — menu i wybór postaci w stylu kartki, trudność pod Graj, wyraźniejszy HUD",
- "date": "2026-12-02T13:18:53.798Z",
+ "notes": "0.12.67 — nowe grafiki wrogów i bossów",
+ "date": "2026-12-02T13:38:11.382Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -115,14 +115,399 @@
    "s": 11406
   },
   {
-   "p": "assets/enemy_boss_golab-G9DNNQsB.png",
-   "h": "b3b053e7f703aca315227df33a282faa8906a3918b3964701f5d0183cf9b5334",
-   "s": 18894
+   "p": "assets/enemy_baba-Cz6jF_vC.png",
+   "h": "56f932d53e33c1d03f3508a521801bba49303423653e2396c4dc4899b17f796b",
+   "s": 20863
   },
   {
-   "p": "assets/enemy_boss_kanar-BnirpEOQ.png",
-   "h": "a61f92e5c233732679b9cc5df6bb3eaf2c3cb57eb76ea62cd7a3b8950482db01",
-   "s": 18335
+   "p": "assets/enemy_bandyta-DVx55xQ3.png",
+   "h": "5966c2fe831335ed7c6461a7ee00e6860476b7da44c7c80d02e5e12d72b7ec33",
+   "s": 21773
+  },
+  {
+   "p": "assets/enemy_boss_arcymag-DWCdFQNf.png",
+   "h": "1f6e1b424055c2309eb3ed31c0982327b0247ae98deb82bc636f73de3e9597e0",
+   "s": 24296
+  },
+  {
+   "p": "assets/enemy_boss_baby-B7k567Qu.png",
+   "h": "1d2a3b894cec464931c7037517ae7856ed7a7c94d72e1768d08db73a568c653a",
+   "s": 20212
+  },
+  {
+   "p": "assets/enemy_boss_baca-DgiRxCtA.png",
+   "h": "1a23953f947dfd1529edc8818732858f86687861450e22e73c03febfb491e286",
+   "s": 22984
+  },
+  {
+   "p": "assets/enemy_boss_bieluch-B7bBWDB0.png",
+   "h": "34250a5b9fa597c3901d67c82b1a08f5c1728498334db4a39a08333e8feab49e",
+   "s": 19144
+  },
+  {
+   "p": "assets/enemy_boss_bizon-CPZFL4KW.png",
+   "h": "16a3bf866dbccead5572c3331dbd6c94bfb1a9b5e4db391fe05cd06d87dd7383",
+   "s": 22842
+  },
+  {
+   "p": "assets/enemy_boss_budowlaniec-CqkJu6Rc.png",
+   "h": "9b3be70c1dbd608a6ab91fdd328af60cf58f72c5ec7551f989df6706f2a0534a",
+   "s": 21519
+  },
+  {
+   "p": "assets/enemy_boss_budzik-CDhn_T0C.png",
+   "h": "82917ca69825c616b449c92180034f6a94c35367a18bf08df8aed2ef34843f53",
+   "s": 25751
+  },
+  {
+   "p": "assets/enemy_boss_bukmacher-2o1g_05D.png",
+   "h": "0a920fcbfb56015e71ef21c820a8d5d0f8db6131aec9c56c2e235dd6e479d370",
+   "s": 21026
+  },
+  {
+   "p": "assets/enemy_boss_burza-AF2t6j4Q.png",
+   "h": "20858e0fddad21052dc9175bb1014d0778bd1fd384717a4caae01aacc561d9c7",
+   "s": 21831
+  },
+  {
+   "p": "assets/enemy_boss_bus-BX8sS54C.png",
+   "h": "198659f53464b9fbb85f66db9e6294690addf3093a6eb5267b62b958975bfd8b",
+   "s": 27857
+  },
+  {
+   "p": "assets/enemy_boss_chrapiacy-DVg-ezFP.png",
+   "h": "bf30078762b009cdc9289aeea6782cf6ad0326fe2e4fb75fb230ac26bf82456d",
+   "s": 27548
+  },
+  {
+   "p": "assets/enemy_boss_dj-CoPpEn2j.png",
+   "h": "e3a7189c1935518782c9f6228b5c645164818aa7be188d1b6d99076cf507dd74",
+   "s": 19471
+  },
+  {
+   "p": "assets/enemy_boss_dyrektor-BHRiOUsv.png",
+   "h": "6d3af3e277cceed0cfa12b76b27dc25c2fdfd88846a63043845c109d12012aa5",
+   "s": 19369
+  },
+  {
+   "p": "assets/enemy_boss_dziekan-Boht8fGQ.png",
+   "h": "bb91838dd9bc562876ef7decbb1c5b75c7d72d5cf991cb80fb5341183a04d3cc",
+   "s": 16781
+  },
+  {
+   "p": "assets/enemy_boss_golab-DSEoGrXz.png",
+   "h": "692a8fa3dce74a4d760f205d5b81837ad31b8489a3fcfe16f256d73175049a13",
+   "s": 19160
+  },
+  {
+   "p": "assets/enemy_boss_golem-CXDLzoZ6.png",
+   "h": "0af6e1aade846935952761151d2add2b4b215e167c921a17fd118f71a4547c37",
+   "s": 25040
+  },
+  {
+   "p": "assets/enemy_boss_herszt-DnPaPVKn.png",
+   "h": "b38e29c2d32e10629e7b73a946e00ab5abd9491f1c38cfd1e7951330af379302",
+   "s": 27445
+  },
+  {
+   "p": "assets/enemy_boss_kanar-CYrP1Nyw.png",
+   "h": "4f13e40dcae7cc97fc3dfe43b11ea25e0534eee736fa1f55cf0b764a24080c08",
+   "s": 20851
+  },
+  {
+   "p": "assets/enemy_boss_kapitan_strazy-DoHCVKqM.png",
+   "h": "b2aa21357e3d5d1b8f65a091e5848bab50ee62e393433a52f01f213a24d18b67",
+   "s": 23207
+  },
+  {
+   "p": "assets/enemy_boss_kaplan-CCJr1Kk8.png",
+   "h": "b4c1f25a9dc12b914e8a420c87346554a3bae9c36fc3a521fa345bd7ab451d48",
+   "s": 23148
+  },
+  {
+   "p": "assets/enemy_boss_kasjerka-Z4FJ4y87.png",
+   "h": "f8fb370e1f3a54769ffc60b2751477825c0d97b10a7038ef27cc4124b1beddf8",
+   "s": 26896
+  },
+  {
+   "p": "assets/enemy_boss_kasper-7CExhvja.png",
+   "h": "476252ae1ae3a518a9e427315e09271882431b8ae0b33dfe60c3b438a636d4f3",
+   "s": 17305
+  },
+  {
+   "p": "assets/enemy_boss_komisja-DMnSJQ88.png",
+   "h": "07e722523fc08ec6391aa71477e660f684088521b4f748880526abf50021f885",
+   "s": 26001
+  },
+  {
+   "p": "assets/enemy_boss_kostucha-D1qH685n.png",
+   "h": "edc58662bc66c046019544a1ae8794297f90ee9d335ced1031b9b6ad8638a185",
+   "s": 24145
+  },
+  {
+   "p": "assets/enemy_boss_kot-BA1-DTV7.png",
+   "h": "1ba3bcf5ae8aee15968d54fb0a52a8b5f2f5dd6dfd75c66c931f0babd479ceb9",
+   "s": 24438
+  },
+  {
+   "p": "assets/enemy_boss_krasnal-Zebv_YVB.png",
+   "h": "7b03c324cb77169367d3c6b1a155e9e6d654a9bf3af0ce603ebe8a36cab2a212",
+   "s": 22095
+  },
+  {
+   "p": "assets/enemy_boss_lewangolski-yXAgGmQn.png",
+   "h": "87fa2fff435d4c8b10e0608526fe807ab0a6e4b4e86bbdc3abde166072737468",
+   "s": 18331
+  },
+  {
+   "p": "assets/enemy_boss_mewa-DD0QMIm5.png",
+   "h": "bc10854cf1e93bad89401795c943159280f171deddb08593057bb56281ecc47a",
+   "s": 21382
+  },
+  {
+   "p": "assets/enemy_boss_mielik-D8ylj00y.png",
+   "h": "93e200b7fe384ae3431174b325495e57c621b03fcab2178b989f754a1d13353d",
+   "s": 15089
+  },
+  {
+   "p": "assets/enemy_boss_niedzwiedz-BNm-vw0t.png",
+   "h": "3877687d2a5a867f7baf9865d292c59f109975ee6e0bb345e73232868eec39cc",
+   "s": 21703
+  },
+  {
+   "p": "assets/enemy_boss_paser-BOpkuUoK.png",
+   "h": "925f2a4523818c142c5608c7694b2b5d6865388810e2952675a2b5f07a6fef67",
+   "s": 22953
+  },
+  {
+   "p": "assets/enemy_boss_pilot-xTYENUqJ.png",
+   "h": "c7e7ac8bbeb3893f94752f599164a1765b3812ce0bb4564e5b201fd458ed8f95",
+   "s": 18631
+  },
+  {
+   "p": "assets/enemy_boss_pirat-BJ55PsWR.png",
+   "h": "9296aa9eca8eda0f659a675d3be9c02713d864675578c9a1955bf87329385f4d",
+   "s": 23827
+  },
+  {
+   "p": "assets/enemy_boss_pociag-ohhDlgiq.png",
+   "h": "0e46ce19b6e9d437d254ed50a8e42031c4ee1ab625327e74f8fe5e348644fb5a",
+   "s": 25238
+  },
+  {
+   "p": "assets/enemy_boss_prezes-Cs3a3CBJ.png",
+   "h": "99be5c4961552e84b91b50d7a14e2f756f605dfdfcc58175c216db39ca39992c",
+   "s": 17659
+  },
+  {
+   "p": "assets/enemy_boss_proboszcz-wwqoybsM.png",
+   "h": "2e1aa19f1b6113cc07bce79e4e56cce5c1a830fbfdec1061ddf0795e57d05ca6",
+   "s": 21313
+  },
+  {
+   "p": "assets/enemy_boss_profesor-DGIievl9.png",
+   "h": "df7711316cf8ed680608114058011f8f0462fe953899b9364db7c3e3a81d0f74",
+   "s": 18076
+  },
+  {
+   "p": "assets/enemy_boss_rektor-ByRoX9lD.png",
+   "h": "0f125c34c0a09f5d5e17c41ce3f6fe472fac16d536170119144b64c8daa31acc",
+   "s": 22764
+  },
+  {
+   "p": "assets/enemy_boss_scierwojad_krol-DJ3kNyrL.png",
+   "h": "b4cb84355c212cf8b1587af6cb4c85a6493bc6ac70fdfa7ce79c31cabcc4f174",
+   "s": 18133
+  },
+  {
+   "p": "assets/enemy_boss_smok-QbHkViPr.png",
+   "h": "1a7441e35297e8233d584687b0af4dba5ab9a7a0b001d87b2a804b975e71c04d",
+   "s": 23976
+  },
+  {
+   "p": "assets/enemy_boss_smok_ozywieniec-D6REtn8Q.png",
+   "h": "487a008fd72074f0c3e81e88920d8c0adccdfd79af803520d33af3ab7e794475",
+   "s": 26887
+  },
+  {
+   "p": "assets/enemy_boss_soltys-DN1FdWE8.png",
+   "h": "fe7d789a620bed18ac65783866b8756f426448ae61f6a02208ee013402795907",
+   "s": 20055
+  },
+  {
+   "p": "assets/enemy_boss_starka-D_faswYg.png",
+   "h": "145b742db5ec7f618c5706bfa3887c4b552ad7decc7bbd9747b072b784e0081d",
+   "s": 12102
+  },
+  {
+   "p": "assets/enemy_boss_tesciowa-BsaDndYl.png",
+   "h": "ca8763c521452741caf80032437d454d4d58ab4a8f932ebcea19b017547eff4e",
+   "s": 19490
+  },
+  {
+   "p": "assets/enemy_boss_wodociagi-D7i1ROe9.png",
+   "h": "eaf651392d1666fb0e24498fac497a1f647e2f4136ec08106337149058426d2b",
+   "s": 18794
+  },
+  {
+   "p": "assets/enemy_boss_zandarm-ynisRBp5.png",
+   "h": "60648f4b49788eec9af25412ddd52116f9327ff7f24d1aa8684a619c7605dfbd",
+   "s": 18286
+  },
+  {
+   "p": "assets/enemy_boss_zawiadowca-CIiFXcr0.png",
+   "h": "61e3e48daca39bbd7c4a1e1ebf209622055b70a760d4307c2abfae215b1e7d6b",
+   "s": 17297
+  },
+  {
+   "p": "assets/enemy_doktorant-IHHANbOT.png",
+   "h": "1049bc0563981a8a8e5977fa939dfe404750e47643bc92c21897c8442851f939",
+   "s": 17078
+  },
+  {
+   "p": "assets/enemy_dresiarz-Dn8rBEn7.png",
+   "h": "3c2311537b2a8c31d53cd21ede9fd7cce72301c8d0e9eba49468b77239fced05",
+   "s": 18974
+  },
+  {
+   "p": "assets/enemy_golab-D_eadXY0.png",
+   "h": "fb7b7e2bf0da7e2308d224465001b19f0d27a457a22d230f45ec90d14a049a2e",
+   "s": 25223
+  },
+  {
+   "p": "assets/enemy_golab_zloty-xCSU6Fey.png",
+   "h": "afd99520cd6714cf72f6fa6f8f6fff2c6cc9b5ac3ccf83eb010352e2da8d3134",
+   "s": 24345
+  },
+  {
+   "p": "assets/enemy_hipster-BoMjCP0L.png",
+   "h": "8d9257218b81ed4879a908e397c8481503db840d27f60bf6d93d59e0e471df54",
+   "s": 19583
+  },
+  {
+   "p": "assets/enemy_informatyk-NuALlnsv.png",
+   "h": "b5889b8b0ab14ff372a339d5b2e1a9213d9ae1fbb4f7d88bd2ca91c8a421e9cc",
+   "s": 18238
+  },
+  {
+   "p": "assets/enemy_kaczka-D2VMkC-R.png",
+   "h": "dc5902636d9a014ad61fabd55e6959bc6291ccdd4d714757eb4cbd18fe33f40a",
+   "s": 20561
+  },
+  {
+   "p": "assets/enemy_kanar-COjRrm9L.png",
+   "h": "8fa818ce9469838b95c88c033f8d2d09b320a826bdcb1b1fe87fcd5f6794c109",
+   "s": 21414
+  },
+  {
+   "p": "assets/enemy_karton-Z_Vk5Vox.png",
+   "h": "97009d5bf6d8ed44bba44eabde1382ca3f38d0686f8639f88fecddb44db4b05b",
+   "s": 23205
+  },
+  {
+   "p": "assets/enemy_kibic-QLi0KplH.png",
+   "h": "560c26e13175f857eb59092fbc981580a6dbf690e8183ff4b94bd7d430eb75a6",
+   "s": 19955
+  },
+  {
+   "p": "assets/enemy_kolejarz-8BbCO3Gj.png",
+   "h": "be77b774523e6441c87217c133a3e6e0887fcba50e4498bfb90050a8d16a03ab",
+   "s": 21573
+  },
+  {
+   "p": "assets/enemy_komar-8qP02_E3.png",
+   "h": "d48977f3328057ed42c76bf850fc9f771fe70fa2ac1e37ea5613fa5edfdfdbc6",
+   "s": 22101
+  },
+  {
+   "p": "assets/enemy_kosz-N_nvYQU9.png",
+   "h": "46fb8a863775b4df655209698fd0941f85e88e834fb968e118247014e4e33d44",
+   "s": 20765
+  },
+  {
+   "p": "assets/enemy_krasnal-p8pTZXAa.png",
+   "h": "439cddab92c70feb756411afdc70ee24ccbc2e5b2dc9c0f690a8c4b4f50df375",
+   "s": 17313
+  },
+  {
+   "p": "assets/enemy_kredziak-CrOeQ4gf.png",
+   "h": "a9eba3393605e7655b6de0419972fea683a0b589919ff878cfc35138352f587b",
+   "s": 25896
+  },
+  {
+   "p": "assets/enemy_kretoszczur-9NuZg4Nj.png",
+   "h": "21e05e38678b8d027c314a2eff6c9313e998d10b6fe8adee2ba4daf6121e686d",
+   "s": 16083
+  },
+  {
+   "p": "assets/enemy_kuracjusz-CgNL7NYU.png",
+   "h": "a86f0b0865c9779bdb1fd919bb6773c6cfa74569aa6bcf1445a2b6182dbc86d0",
+   "s": 19428
+  },
+  {
+   "p": "assets/enemy_mewa-BCbqiA5x.png",
+   "h": "5f94262ade897159f9e5081444f9f63b54206472f19a07617fab51bef9e19814",
+   "s": 18606
+  },
+  {
+   "p": "assets/enemy_nordic-uGY1PyR-.png",
+   "h": "b9abe7c95933be2aa84c7223a3e3c1c5ff19e9cf73eaa2df18f18320f3fe676c",
+   "s": 21919
+  },
+  {
+   "p": "assets/enemy_ork-D_KvMdpd.png",
+   "h": "5204e27c0f02267d8cc2f0a276e7fe115881597a395efffe8de2d6263d608708",
+   "s": 25888
+  },
+  {
+   "p": "assets/enemy_pelzacz-Bbq-sI78.png",
+   "h": "12c6886aa961eb8829b76ccc9897e53f3830a5e614db39ac9e9cd42e168d08cf",
+   "s": 20059
+  },
+  {
+   "p": "assets/enemy_sasiad-26P0K6VC.png",
+   "h": "8f72ea240412c5e462b464cf0b45d8f1ebe0ec768719d4e570f9e74354016905",
+   "s": 19207
+  },
+  {
+   "p": "assets/enemy_scierwojad-BqwAu8gW.png",
+   "h": "46962c15e2bd50999a16debeedd4161a99e0b98866aa73b2d314600f11d29ad0",
+   "s": 20138
+  },
+  {
+   "p": "assets/enemy_sloik-D9G3V2Qw.png",
+   "h": "e0581ba88f3442715c215536f890e431b24707a63fb637467066bb0c9dc1e3c2",
+   "s": 20675
+  },
+  {
+   "p": "assets/enemy_straznik-Cn8r1mSr.png",
+   "h": "d102593a4cc21230b7fd664700ef3296f37d1cb94de4eb80958c5eb02ad8588d",
+   "s": 20987
+  },
+  {
+   "p": "assets/enemy_student-DlHXX8J_.png",
+   "h": "4ed4b83ea0d79d4e79c3e1fc4f0db29b18136ed8a93b6e0912a5a28e33e3623a",
+   "s": 18214
+  },
+  {
+   "p": "assets/enemy_szkielet-HYSnAUL-.png",
+   "h": "3604d5f94297a5f1f1322f14458802cd5e6142fade513e07b2b39a61e2df0e1a",
+   "s": 24440
+  },
+  {
+   "p": "assets/enemy_turysta-g-CUrFf5.png",
+   "h": "36aa4d97cdcfb7206b6ae42d8dc08cff1f665a0513ac3400c491ae4a37b302b4",
+   "s": 23532
+  },
+  {
+   "p": "assets/enemy_wedkarz-CoOMw_Oc.png",
+   "h": "5778e6f99f9a40556b0247fba300c03788a62c2ee70648f4f324291aa87cb2a0",
+   "s": 22691
+  },
+  {
+   "p": "assets/enemy_zandarm-BCKU6KxN.png",
+   "h": "d3262454bc0dbb50a87e36f23be67278e5fbc61be122ea557dabb055e0b98826",
+   "s": 19705
   },
   {
    "p": "assets/face_eryk_menu-FOP-39_6.jpg",
@@ -135,9 +520,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-Dlw0S2XF.js",
-   "h": "ef5e6a56d91cf9734e396a28bfd94f829663f70558f6b1d91fa3e42748fc05bc",
-   "s": 912705
+   "p": "assets/index-bWMNhseu.js",
+   "h": "18e797a040fddd400a5224a58de1aecbaa07ffd3bd4299be30f6407e151b2d60",
+   "s": 920699
   },
   {
    "p": "assets/index-uDnE2EcG.css",
@@ -545,23 +930,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-C9_Hhf4t.js",
-   "h": "0a5ba91b5141913f3441ba5632312dc9e98d1865d729267a0c4781e3c526f185",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-Cp9lCQ1O.js",
-   "h": "db50cd1ca7562fd8e3852f3e09e0a60448b9e32f859c52b2ee5243d578dd11e3",
-   "s": 842
-  },
-  {
-   "p": "assets/web-eapL1Iju.js",
-   "h": "925de328922d940f2f8f4da6159f820e77477d1b5b5217658701e08c2c4005d6",
+   "p": "assets/web-BSHnYqpZ.js",
+   "h": "5c1804cb27fe536f91d0308e31d91ae99f98d37ca7f6d25974d7e4e22450037b",
    "s": 8672
   },
   {
+   "p": "assets/web-CJRQtn1V.js",
+   "h": "8a81909eb7b58529d7494b98d2ecb228b322471f39e66798bdf7ae92d26d26c6",
+   "s": 842
+  },
+  {
+   "p": "assets/web-D4-aYtgg.js",
+   "h": "915a3065adf12631c75e9953365c9907b8abddb22994c35c154ac94271dc1d6f",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "3c5ac09f568f14fd558db0b608bc1dc24d6c5ee13e5e0373837e58ce7a3019f8",
+   "h": "2f9db2a78bb404929afad5c17cabc749a7ba18ae710f1de1cb37538bf4118764",
    "s": 493
   }
  ]
