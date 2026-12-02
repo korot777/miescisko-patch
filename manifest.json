@@ -1,8 +1,8 @@
 {
- "version": "0.12.77",
+ "version": "0.12.78",
  "shell": 1,
- "notes": "Gotycka czcionka w menu, mroczna zakrwawiona karta postaci i czytelne osiągnięcia w podsumowaniu.",
- "date": "2026-12-02T15:29:19.855Z",
+ "notes": "Naprawione karty wyboru mapy, czytelniejsze małe przyciski i odblokowania.",
+ "date": "2026-12-02T15:38:03.088Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -555,14 +555,14 @@
    "s": 12684
   },
   {
-   "p": "assets/index-5N_jbPCA.js",
-   "h": "285482614f583fa314d39089a04af66a55e092da3067720d19db2bbc22509523",
+   "p": "assets/index-B5iEfM6f.js",
+   "h": "0ee751232631ca074cf759bcc05341d7d4e466fd7be74cc7c95dab855582ef64",
    "s": 975433
   },
   {
-   "p": "assets/index-CaRu66bK.css",
-   "h": "598018c5f32d31ba73a2073ad25d75fca71323df8797f178107e6a7988d4655d",
-   "s": 95413
+   "p": "assets/index-D_PVkzN9.css",
+   "h": "7b7013f65e5bfc20a13b40c34b9e0d43dd1064c2f81b34ff900f81312e191cab",
+   "s": 97134
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -965,23 +965,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-B0WyeIZh.js",
-   "h": "a26a6c083763ac24c3d440772ac999c4dbb85472224b1f6774f04c58c45950d7",
+   "p": "assets/web-C7VMqfP6.js",
+   "h": "4a56c6e29228c4c5bfee4b1639bc56b94b7244157faf49b782306822eef52d95",
    "s": 842
   },
   {
-   "p": "assets/web-BFYg8uU9.js",
-   "h": "bb6142a57b2a05c37b74f4cbd7482118116c42f56d67495d8d346d6953117979",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-BGpOQu7H.js",
-   "h": "9d0bde0475025a94ea9b567e393db0ce75e0876f79205d2af2b275a35dce1e3f",
+   "p": "assets/web-DrzwrQcx.js",
+   "h": "69d2fbaa1b6e51ee48afd56e543a6fe8797289593f36593675cf687b0742b1a1",
    "s": 8672
   },
   {
+   "p": "assets/web-U8DUALZx.js",
+   "h": "9cb9b383d649b386250cc62bf35dbb34bfb0252f6beb2d642be239df88fc5aef",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "cfc76744a8ec85e836f76e39259191baf7713e9eb15f0384e6d9fa70af117b70",
+   "h": "86f25d1888bd937ddbd965cc31ce47fa4e0b666c52cfff154f6123644de74d15",
    "s": 493
   }
  ]
