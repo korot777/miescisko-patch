@@ -1,8 +1,8 @@
 {
- "version": "0.12.91",
+ "version": "0.12.93",
  "shell": 1,
- "notes": "6 utworów na bossów (rotacja)",
- "date": "2026-12-02T20:59:43.785Z",
+ "notes": "Klucze na HUD przy 0, wybór strzałkami (Enter zatwierdza), chwila ochronna w oknach wyboru",
+ "date": "2026-12-02T21:12:30.732Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -605,14 +605,14 @@
    "s": 12684
   },
   {
-   "p": "assets/index-D-Z5kSY3.css",
-   "h": "7d7c1e78d806df15c1245462569204f68f83b95328cac271ab2a9fc1982ea053",
-   "s": 100521
+   "p": "assets/index-BXsJewt0.js",
+   "h": "09f698a8c4196eec498a9af78ee1206d8ff481c8800d2fc79cf4a5ee7b2d5612",
+   "s": 1029308
   },
   {
-   "p": "assets/index-D7NBdio0.js",
-   "h": "a27f1f0caebfca3f14715cc4499ae951d6a34be6f734dee04002ab608161ab69",
-   "s": 1027765
+   "p": "assets/index-DrilYb21.css",
+   "h": "144c19562184cc77287158e0e5027af2875f43b5555b3b033dccbfab758ab3c6",
+   "s": 100962
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -1030,23 +1030,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-BumlgJQj.js",
-   "h": "73481b4d3bddcae23f550ded927c6e25b86363b0d149a38cabe9fb19be9d673d",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-CeCp-lrp.js",
-   "h": "a10d214316c1b781ddd48e615cd542129ce36fb40b1f9bbf711ff06d8e6c20f1",
+   "p": "assets/web-Bw9QBQsu.js",
+   "h": "e9adfe83c67083315094d2ec732c20a208ff9e77a7ab76bea1b3a9b71606805e",
    "s": 1245
   },
   {
-   "p": "assets/web-D_e0CrDC.js",
-   "h": "7f5892cb8070eda136a65208f3a4d01e8658476a496b4117d1cb19717182bdd2",
+   "p": "assets/web-DpbcHqiU.js",
+   "h": "ffaf2dbb28206926a419d0b31e5867d7afe7e2cf387e4bca3d97a5b03cfd22f4",
    "s": 842
   },
   {
+   "p": "assets/web-L0TiM78w.js",
+   "h": "d1d9ef41fa57f48677b8b59123516941fedb334febbe460b602aa726c4ce2a69",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "acd4d123db5258f63c1abcacb01838e36cd498a35cfd9877d9e1a92a32aa2848",
+   "h": "165d80208be6bde71f621078790b896d34d594c421ce1c7d9f3576f4d353dc00",
    "s": 493
   }
  ]
