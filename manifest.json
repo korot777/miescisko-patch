@@ -1,8 +1,8 @@
 {
- "version": "0.12.68",
+ "version": "0.12.69",
  "shell": 1,
- "notes": "0.12.68 — nowe dekoracje map, landmarki Wągrowca i Poznania",
- "date": "2026-12-02T13:48:59.229Z",
+ "notes": "0.12.69 — landmarki 8 kolejnych map",
+ "date": "2026-12-02T13:53:10.460Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -520,9 +520,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-q6UPx0K5.js",
-   "h": "616bc2c942f8f728f158e8ea1d174a919778618be4f8eadb279d49b5a671a373",
-   "s": 937060
+   "p": "assets/index-CW7MeOk1.js",
+   "h": "e908ebacda19a782cd8d5c42574fd1996650b2454e2d75421f74a693af5e269e",
+   "s": 953307
   },
   {
    "p": "assets/index-uDnE2EcG.css",
@@ -930,23 +930,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-CP2kSwYP.js",
-   "h": "bbd25b4b67861517bf4f349dd902a0bf9421408dfd59112822ef050085108f82",
+   "p": "assets/web-BXD_4Sa5.js",
+   "h": "0f973055473e8dd73d39edc22c5e3cb25e18df47c3671bbad794923b058a8770",
    "s": 842
   },
   {
-   "p": "assets/web-DYYL83gV.js",
-   "h": "6ffa95a6b1dc9fe67448909aba85462aaafbb7234efe68d2ebc6436ae905f47a",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-vqucAFg7.js",
-   "h": "68cc048a6c760332d7d7ab79bbb5c8316543574261c88a2fa09eb08d2a95d94a",
+   "p": "assets/web-C0NtwMmy.js",
+   "h": "7a2976fbc15a38917f6bb9cab0ea1ba9971b58c52895f5f0b34012deeb53c0ff",
    "s": 1245
   },
   {
+   "p": "assets/web-DoWxeQwj.js",
+   "h": "f3630d941dd5279a5f86a9461b72059172d2ccd637f634db50062a53c8ad59f5",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "e6b8657c2a98a1bf73e8aef00fa7034c90a4b8faaddf275390cc1788a03e5227",
+   "h": "9d790b3ec4f2adbbfacb44a880a2268d727c6fa9ea988bba2b598ca29b71767f",
    "s": 493
   }
  ]
