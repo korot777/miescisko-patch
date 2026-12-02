@@ -1,13 +1,53 @@
 {
- "version": "0.12.97",
+ "version": "0.12.98",
  "shell": 1,
- "notes": "0.12.97 — czerwony tryb Wyklucz na level-upie",
- "date": "2026-12-02T22:08:20.714Z",
+ "notes": "Okrzyki postaci i lektor Radia Mieścisko",
+ "date": "2026-12-02T22:24:33.098Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
    "h": "8b1ea412679c6f827eaad5f20fad7a52fb86ccd577e23e4b3a36754f1b9e4c27",
    "s": 2895665
+  },
+  {
+   "p": "assets/adam_bark_boss1-XJz_1_Fo.ogg",
+   "h": "aaa44e97f1ed853a08d1c94c3f8fff3f441784fb8905b6fba35cd3d4c3344a20",
+   "s": 5059
+  },
+  {
+   "p": "assets/adam_bark_boss2-Bk1xN7qw.ogg",
+   "h": "5e92d6c33c2e5a28a418dea5b37c3dfaa982813092a085ecf7f71292e4223a62",
+   "s": 16287
+  },
+  {
+   "p": "assets/adam_bark_levelup1-BNWPf1bg.ogg",
+   "h": "dad5f7b23ab66c61337102d1aa9e373c3e85d329286735ced253208502374562",
+   "s": 5774
+  },
+  {
+   "p": "assets/adam_bark_levelup2-BfyZDMqW.ogg",
+   "h": "0a44c2cc1e597f4b936a58c4263bebb8643d5869a2b9d1cbcbd3833cd9b9c4a2",
+   "s": 8582
+  },
+  {
+   "p": "assets/adam_bark_lowhp1-rCBtU6tn.ogg",
+   "h": "1d58ec6f10752ef7ad53ac3aa383f3d81270b0c694940de46e93e346f2abb8d5",
+   "s": 7480
+  },
+  {
+   "p": "assets/adam_bark_lowhp2-BEPr2c7o.ogg",
+   "h": "85d967d8555a8a00034bc1ca4b9997aa85d3fb2bd0abad76ee80da0597792598",
+   "s": 6921
+  },
+  {
+   "p": "assets/adam_bark_streak1-3PH93cfc.ogg",
+   "h": "52345fdb3f5b6c1c27a5a55512e4a33fe0218d30078e31bf884bdced9323cc27",
+   "s": 8844
+  },
+  {
+   "p": "assets/adam_bark_streak2-yhLa2fKj.ogg",
+   "h": "efe5983316a3ddd28b84f4214074ded155450a5a5b70c9fce99593aa6c98679e",
+   "s": 8172
   },
   {
    "p": "assets/adam_fail-BcwtogOn.ogg",
@@ -28,6 +68,46 @@
    "p": "assets/adam_win-eMEoovrm.ogg",
    "h": "9eeb5857b362599026f056c373c014c8223fded8eb907cbd3af2fbf5c141faea",
    "s": 23500
+  },
+  {
+   "p": "assets/agnieszka_bark_boss1-COgZqDGf.ogg",
+   "h": "578f5604f0ba40505778c31ad49aa220f1ef52258e72cc05c1b465bc1f8f6921",
+   "s": 10442
+  },
+  {
+   "p": "assets/agnieszka_bark_boss2-KG7vvnld.ogg",
+   "h": "9d1a39cee8ef07a0405145c723c667f6efd436074da82d74398fff4ae4886d7b",
+   "s": 6469
+  },
+  {
+   "p": "assets/agnieszka_bark_levelup1-CFzcejhV.ogg",
+   "h": "62672198f32e348f2d8b598ce90e609f81ec68ca75825d87077876fab8213974",
+   "s": 6968
+  },
+  {
+   "p": "assets/agnieszka_bark_levelup2-CAE8I0kn.ogg",
+   "h": "ee34891dc5261d03ce8a22b1b492f61737f27c782d8f0f4bbd76722d1dcfc74c",
+   "s": 9206
+  },
+  {
+   "p": "assets/agnieszka_bark_lowhp1-xH1HaeVq.ogg",
+   "h": "6fffbc416d37120cf61316f1674155d3a0ac5751f76dad7d35e3bd8ebbdf7b48",
+   "s": 10556
+  },
+  {
+   "p": "assets/agnieszka_bark_lowhp2-Hz1C61bl.ogg",
+   "h": "41795a7316009eedd9fd98ff19f3ca3196c106427f0fa4b09266093d285de6f1",
+   "s": 8141
+  },
+  {
+   "p": "assets/agnieszka_bark_streak1-DMTSJSTd.ogg",
+   "h": "7158fba0e174456ce732d8291575214d266b4976a39998c648dbd751fa1752d0",
+   "s": 5975
+  },
+  {
+   "p": "assets/agnieszka_bark_streak2-CdT7cwEO.ogg",
+   "h": "58881c74ed671e05696ed442f030826ed71b7a94e9432464a41cb7b46d5c88d9",
+   "s": 6103
   },
   {
    "p": "assets/agnieszka_fail-CwTVymfg.ogg",
@@ -825,6 +905,46 @@
    "s": 19705
   },
   {
+   "p": "assets/eryk_bark_boss1-DDOKpIIa.ogg",
+   "h": "94ccfcde5af0de68b03abe8e1336c5ce9d9f0768859b5f7cc6c266b6ce3bf29c",
+   "s": 12680
+  },
+  {
+   "p": "assets/eryk_bark_boss2-C9ZB0C4a.ogg",
+   "h": "f627dbf9577bb840ce813d199335c7ea3c1554cce226760b3c32cec4bcfd9d6e",
+   "s": 14079
+  },
+  {
+   "p": "assets/eryk_bark_levelup1-BlaRzfj5.ogg",
+   "h": "b8ce5ec97700a2b160bfcd9bd303ccb406dc47bfd7d9f34223d57be51c2242da",
+   "s": 11702
+  },
+  {
+   "p": "assets/eryk_bark_levelup2-DUlOCBZI.ogg",
+   "h": "f3af88b5a1c52db77741a16ddf155f81bd8633b0e4119f6aa5c6ff6dcd3e7499",
+   "s": 15921
+  },
+  {
+   "p": "assets/eryk_bark_lowhp1-DGUbwq36.ogg",
+   "h": "5bd456df4a2ebc2d67c63d0fd09a818819fad7340b1b71fba2e8c40e26a0177c",
+   "s": 10635
+  },
+  {
+   "p": "assets/eryk_bark_lowhp2-CiP6-GVo.ogg",
+   "h": "d906330198b15b1f431ed84a88ff925ee9913360c6fa6f768b457ffdc73191c7",
+   "s": 9263
+  },
+  {
+   "p": "assets/eryk_bark_streak1-DkhHAHri.ogg",
+   "h": "6b7a45ca10aeb7eb9600d8e2130ec631d58ca7b2b832815dab156576c4e0308a",
+   "s": 8124
+  },
+  {
+   "p": "assets/eryk_bark_streak2-DWAU6nIn.ogg",
+   "h": "73bdb5808c4219eba99823577541fbb6a016e79eac3e8ec9ace7d6c4509428df",
+   "s": 12181
+  },
+  {
    "p": "assets/eryk_fail-jQPm2XiQ.ogg",
    "h": "1d8df1d15b2e8d52f6750c008f14cf1bbff420235d78cfb77deeec4e8d43dee8",
    "s": 18821
@@ -900,6 +1020,46 @@
    "s": 12684
   },
   {
+   "p": "assets/igor_bark_boss1-CCTOIdLl.ogg",
+   "h": "4e85e885cda203c3113186d11119efd4e9c44b8c2b49e03f43182bcca637ee0c",
+   "s": 12599
+  },
+  {
+   "p": "assets/igor_bark_boss2-CM8ugOPd.ogg",
+   "h": "a0cf8d88e25bb27eb292243d9d3e5a74c26f917ebddc4ced5e9f1eede43423aa",
+   "s": 8111
+  },
+  {
+   "p": "assets/igor_bark_levelup1-Dy8IfJzb.ogg",
+   "h": "a75bd818f26799555c385b9bac61a236dcae9db80ec445761c4eb65f1e1b4fdc",
+   "s": 7530
+  },
+  {
+   "p": "assets/igor_bark_levelup2-C299Xnzi.ogg",
+   "h": "3bbb471503d1a9b2bb326afc711cecce1639c7cf5112fa11e4de652db58d7892",
+   "s": 6996
+  },
+  {
+   "p": "assets/igor_bark_lowhp1-BqQ93ST6.ogg",
+   "h": "7242ac56a0e4ccc2fbb32e8ad6ed6e113c156d9da1252b8b3aa40de0880bdab6",
+   "s": 10721
+  },
+  {
+   "p": "assets/igor_bark_lowhp2-CZ30xNL5.ogg",
+   "h": "1b9eff8cfb327fdd68c15a6ece4efdd02397138e5f7ab102dd02d74eccd65ce9",
+   "s": 12577
+  },
+  {
+   "p": "assets/igor_bark_streak1-B9CQl4Gb.ogg",
+   "h": "cbba2aabf4a0c7f24e7786917f63be3a0696108451d21a5b4fb30b862fc088ac",
+   "s": 9402
+  },
+  {
+   "p": "assets/igor_bark_streak2-CtLuVv9G.ogg",
+   "h": "61ffcbd7899b36b5c2acd5ea56e8bf18efb9b6d4d27a056fa275e21c1ca7de90",
+   "s": 4538
+  },
+  {
    "p": "assets/igor_fail-D_YwvUoH.ogg",
    "h": "d8b5adaedd1ddaba33847ffbf245de6b0390a2c52331f727d58d743ffa771c78",
    "s": 15277
@@ -920,14 +1080,54 @@
    "s": 17494
   },
   {
+   "p": "assets/index-BXrlqB46.js",
+   "h": "795a8cf53f602e988afcb68aed8e777a8436a76da6ba55ce0ae4b4ee6c9ad2f0",
+   "s": 1074946
+  },
+  {
    "p": "assets/index-DyeM4dES.css",
    "h": "05539bd231c0d5a6a15ab2a6045d2f4a7cfc5749a7ef378ba874e85d406820ef",
    "s": 106182
   },
   {
-   "p": "assets/index-rN4wPvq3.js",
-   "h": "7596e32bc10df45ea4af7fc267aedce58ad9966ff8e3bdae4054ea31df48b72a",
-   "s": 1045056
+   "p": "assets/juras_bark_boss1-C3JWDPAT.ogg",
+   "h": "c36e1c50b7d38a8002a3516e0f090cb96dace55ff885b7f8daedb5c20ad75310",
+   "s": 12023
+  },
+  {
+   "p": "assets/juras_bark_boss2-CxN0Yg7U.ogg",
+   "h": "7da410ac1ccce3094ce85137e560c991fbe190796b62e5a1999389cd7e5f1549",
+   "s": 11793
+  },
+  {
+   "p": "assets/juras_bark_levelup1-hDH7YXau.ogg",
+   "h": "26f15fca3ae5579571e7d40ac1a0a59324103c1a7803d081ad51a28591d7a67c",
+   "s": 10367
+  },
+  {
+   "p": "assets/juras_bark_levelup2-twJ80ZBM.ogg",
+   "h": "483a9555e84da54e7f59ac1dcb6a443cc4b4228eeb35b8f740eba4e56f78bae1",
+   "s": 12364
+  },
+  {
+   "p": "assets/juras_bark_lowhp1-MWAsphnx.ogg",
+   "h": "916a1871f0b684508df18c1dc8306adfc4d010b5ffa3a047602bf95ccf7c29ee",
+   "s": 18807
+  },
+  {
+   "p": "assets/juras_bark_lowhp2-ljGJq3VC.ogg",
+   "h": "f37da58cc545e4ed9446770b2f0f3adcaa50824f989ae3b9b8e33e3e862369fb",
+   "s": 8185
+  },
+  {
+   "p": "assets/juras_bark_streak1-BsC3kPo0.ogg",
+   "h": "ccb0879e334cbcc32029ef8412963aa0206e015cc98d25854c77d2a0a316f04f",
+   "s": 10465
+  },
+  {
+   "p": "assets/juras_bark_streak2-kIq3dTE4.ogg",
+   "h": "c7953e5921f974bb5dc7f0b6f5f5df06cadbabe7d7ee1a530dc1eac8f2ac3a3c",
+   "s": 9383
   },
   {
    "p": "assets/juras_fail-5CdB4lm-.ogg",
@@ -950,6 +1150,46 @@
    "s": 22920
   },
   {
+   "p": "assets/kanek_bark_boss1-xrv4_fSm.ogg",
+   "h": "ead35c50032b9f23ab914e42469c86003d45d2492c04176a90691bb6a3b220b1",
+   "s": 16039
+  },
+  {
+   "p": "assets/kanek_bark_boss2-DICqlWfX.ogg",
+   "h": "bf31cb0a1d53bea0339ff862e5d3c8afd7819b994965780de4b0e2e0dae20293",
+   "s": 10473
+  },
+  {
+   "p": "assets/kanek_bark_levelup1-BmRbarm6.ogg",
+   "h": "648c53615b2e32511c5b77727702441a9eb6d080ef1f786ac771145752827783",
+   "s": 15199
+  },
+  {
+   "p": "assets/kanek_bark_levelup2-Dl1UhHaa.ogg",
+   "h": "7c250cad94f926d8b6372980e554ac9c38bd917adeaea11aa51722cdf478c7c9",
+   "s": 9773
+  },
+  {
+   "p": "assets/kanek_bark_lowhp1-bvQ-Wqn9.ogg",
+   "h": "ddd55f038288e88e8fd5e114a4ead32442016d81c630cf83a2bce48dbc89024b",
+   "s": 14101
+  },
+  {
+   "p": "assets/kanek_bark_lowhp2-CN7NrWDd.ogg",
+   "h": "5f3e7cb97095d9def1300963e5462d6b7cc0071be437a1357a3c470a1e937c1d",
+   "s": 15138
+  },
+  {
+   "p": "assets/kanek_bark_streak1-DAokUOt8.ogg",
+   "h": "279d3fe8595b5457cc37d5a792244da7b8d532ede4dcdc990134cec5ef44e339",
+   "s": 9497
+  },
+  {
+   "p": "assets/kanek_bark_streak2-BWZM4KS6.ogg",
+   "h": "2d295aa1aab4bb5ebeb932de0585fb1095608c08781cf68a13441d807803887b",
+   "s": 11223
+  },
+  {
    "p": "assets/kanek_fail-CP2eePo7.ogg",
    "h": "7c0f421a0d075da47df4b366a82ea1da4038f62fbc8c84f7b7af26917147de91",
    "s": 16710
@@ -968,6 +1208,46 @@
    "p": "assets/kanek_win-0Vz4yQsx.ogg",
    "h": "f97624c73b52918fa2e34f26a7105c27046ab01883f144929c7ba55cb84e5f28",
    "s": 25669
+  },
+  {
+   "p": "assets/karol_bark_boss1-CdrsM2fS.ogg",
+   "h": "c9b7930525aade3e6f2efe052ee0eb31318a9947a512377abc3be6030123469a",
+   "s": 11500
+  },
+  {
+   "p": "assets/karol_bark_boss2-BlqDwfVr.ogg",
+   "h": "481da4816aeddea7caddc71f7ada654fb73bdb4289b7e821d5d1efc1dd1138ba",
+   "s": 12197
+  },
+  {
+   "p": "assets/karol_bark_levelup1-Dd5sogpA.ogg",
+   "h": "1f7cd68419d52733a210a34e26a7077c6e2477e28d783af82e579f0b70b063d8",
+   "s": 6790
+  },
+  {
+   "p": "assets/karol_bark_levelup2-YVKFnlv4.ogg",
+   "h": "91686235b4c17867acbbb0ba6f849c20e0c9d9101120899b3b8dd49509ce58d7",
+   "s": 9402
+  },
+  {
+   "p": "assets/karol_bark_lowhp1-BwzMwAmw.ogg",
+   "h": "c0cbb498ce43217e85d5515306b9c68655e46ef129da43f08d398b9d4d31d48a",
+   "s": 7136
+  },
+  {
+   "p": "assets/karol_bark_lowhp2-B47mI71Q.ogg",
+   "h": "3fc863bbcf18ef723f4e9880b4cc2cdcd2b4fe89b44de04520ccd407f18a8eed",
+   "s": 10619
+  },
+  {
+   "p": "assets/karol_bark_streak1-Cj1iBKW6.ogg",
+   "h": "9583a2ba720c0cfb089a4af78a40ff95ea27459336bedf66b9016670cb95e63c",
+   "s": 7530
+  },
+  {
+   "p": "assets/karol_bark_streak2-yrlOstQQ.ogg",
+   "h": "bb8ebc529aa9cd56b535eb7b8fba000dc1f308fbc1ba935a37b879f91e65dcf7",
+   "s": 11027
   },
   {
    "p": "assets/karol_fail-Chp0ymxG.ogg",
@@ -995,6 +1275,46 @@
    "s": 1772085
   },
   {
+   "p": "assets/klekotek_bark_boss1-CVhGNV6x.ogg",
+   "h": "7ae57afc5e8af63f4a00527be2fd07f33d044fc7bc148de7743c01253f885953",
+   "s": 11828
+  },
+  {
+   "p": "assets/klekotek_bark_boss2-B0KjE0oL.ogg",
+   "h": "cadeeabc5b07d6451f131be59b374c65b178389d7f7804adb0956d570a0b3d87",
+   "s": 11088
+  },
+  {
+   "p": "assets/klekotek_bark_levelup1-BT4BJiHf.ogg",
+   "h": "b24a2f2fc8c05d92b83e0be64ca4d340a72bde477e47d5216dd4838dc011fdca",
+   "s": 12636
+  },
+  {
+   "p": "assets/klekotek_bark_levelup2-DEd1Hdt1.ogg",
+   "h": "f0d05b3a3640a1f2d4e4dfb39c6f5df8a78cfe1ab1d11ce2e97cc648b639dd3e",
+   "s": 10944
+  },
+  {
+   "p": "assets/klekotek_bark_lowhp1-C4zhbw1K.ogg",
+   "h": "7c579f4156946e288a1c7391346e16b88422905887c52f452926612c0ff572a0",
+   "s": 18273
+  },
+  {
+   "p": "assets/klekotek_bark_lowhp2-DPyKPQl6.ogg",
+   "h": "49cc802e6c56e837c3b766fa00c09db75fd56974c3634c24b470eb3713024bc8",
+   "s": 10940
+  },
+  {
+   "p": "assets/klekotek_bark_streak1-BGJrAOrp.ogg",
+   "h": "654d3689803ef1ddf4c1a5550378901d2c44282dd6655c5975631596b4d4fa9f",
+   "s": 14007
+  },
+  {
+   "p": "assets/klekotek_bark_streak2-Q_vn5fii.ogg",
+   "h": "867af814b8a6b0d247abbd17a0cd9578e7545919a7c4cc3518c0d2b06c2ca3a7",
+   "s": 9495
+  },
+  {
    "p": "assets/klekotek_fail-CtePxqZ0.ogg",
    "h": "f1c3b19b0d9a22ead1594692267e91ff45db3d447f9031f8d0d536113f5b315f",
    "s": 13182
@@ -1013,6 +1333,46 @@
    "p": "assets/klekotek_win-zJ1uKzLa.ogg",
    "h": "8afc50c7eacadfc65e6d091d3972de464b5b716382360324c34165489ec8bc45",
    "s": 22815
+  },
+  {
+   "p": "assets/korot_bark_boss1-D2u8dVf-.ogg",
+   "h": "e2ab4e3a78760a377619ebc21d912c7b080624bf6809efa6656df184650fcdf9",
+   "s": 10306
+  },
+  {
+   "p": "assets/korot_bark_boss2-BYXdHkCz.ogg",
+   "h": "ddfebd484ec31d526c804fd470cb72af3c48d46043da1a7adac2398ea8d5d4af",
+   "s": 12319
+  },
+  {
+   "p": "assets/korot_bark_levelup1-C64X0nUx.ogg",
+   "h": "abacb3b10419caf25bfbd857dc47891175f2482f80c442a4fbd486e48277949f",
+   "s": 24622
+  },
+  {
+   "p": "assets/korot_bark_levelup2-T-D74Fsv.ogg",
+   "h": "c8038575a3d15215830a1a9f46e7af684517e28d02d5c2e7c1f825d3cf53f967",
+   "s": 8724
+  },
+  {
+   "p": "assets/korot_bark_lowhp1-BMRKfD-A.ogg",
+   "h": "c35f4a1c0620b4e064f124b7b0707a113e3b62e55b0ff258bbc804737a392d55",
+   "s": 15615
+  },
+  {
+   "p": "assets/korot_bark_lowhp2-CD53xyfL.ogg",
+   "h": "609385fdf4ba9c46b6bb3a4abdecacf969f5e5ff3d5355153ee7a7bc4bc5d4e3",
+   "s": 9945
+  },
+  {
+   "p": "assets/korot_bark_streak1-BsRuUhn_.ogg",
+   "h": "adaa9c3741dbd7c7bae99e23f15c314a2bccb6ffa2cf404a9653d905570fd1a7",
+   "s": 19753
+  },
+  {
+   "p": "assets/korot_bark_streak2-qDy97sjM.ogg",
+   "h": "72035632945ae5d29c0dc3692d6c79b159a2b1301eff8e7a97ca17a0c2e6dc62",
+   "s": 12503
   },
   {
    "p": "assets/korot_fail-C0AAgWnB.ogg",
@@ -1035,6 +1395,46 @@
    "s": 22915
   },
   {
+   "p": "assets/kristov_bark_boss1-BdVg9Hu2.ogg",
+   "h": "98ea608d42ebefa52e01a064d31427a49febb4d80d5fa270e45f2b8e2104a194",
+   "s": 13889
+  },
+  {
+   "p": "assets/kristov_bark_boss2-Jx-Ff0pN.ogg",
+   "h": "3e66807c46cbe7c22dea9576cdcf82bfa0c144eddd5ebb6fa9215cd5db5ad08f",
+   "s": 11526
+  },
+  {
+   "p": "assets/kristov_bark_levelup1-Cahj7XOu.ogg",
+   "h": "d9209af8e5eb4b8bd50cd48fb28851acd592d62464f6577aa814ce8f846ada4e",
+   "s": 7039
+  },
+  {
+   "p": "assets/kristov_bark_levelup2-CV61jN1q.ogg",
+   "h": "3ab266b54911f386f2280f74b9536ff59cf521ccdedfb740a65f95ccbbf8fc85",
+   "s": 11643
+  },
+  {
+   "p": "assets/kristov_bark_lowhp1-DpkWD3Y3.ogg",
+   "h": "91e7b57f61cf41018ad18b10e5e717cd2ff4e7144b8a3d18e94cfce4366c18a9",
+   "s": 13518
+  },
+  {
+   "p": "assets/kristov_bark_lowhp2-DZlXMnFD.ogg",
+   "h": "58a6928350a30f0cba8ce3126b8d78c3f140d5e601c29bf0b735624abbb4141c",
+   "s": 12994
+  },
+  {
+   "p": "assets/kristov_bark_streak1-CtBAatlC.ogg",
+   "h": "777429c3e5740ccdf4f552e83a263d5bc208364c20ef1b49159410e1af113930",
+   "s": 7778
+  },
+  {
+   "p": "assets/kristov_bark_streak2-B0STAASq.ogg",
+   "h": "c2fe30c702f4a63390d05ef29766ad480597d169282e05971674e7623872289e",
+   "s": 12866
+  },
+  {
    "p": "assets/kristov_fail-Cdvz0IK-.ogg",
    "h": "77c502bfb41e9b02e0e6fdb7f18197fc36c6c46b9479520a1ac1df12da904853",
    "s": 18170
@@ -1055,6 +1455,46 @@
    "s": 16252
   },
   {
+   "p": "assets/madzia_bark_boss1-Dg2IbrTz.ogg",
+   "h": "ab4e207d261322eee567cb977079d490f862edeafd4e32a5ee6921a282f90a54",
+   "s": 9491
+  },
+  {
+   "p": "assets/madzia_bark_boss2-BTDkWUEt.ogg",
+   "h": "a4e18c974f8e248314300d3d0d19b5d80edeb3fb12076161c0ec02c36d5d76ec",
+   "s": 11588
+  },
+  {
+   "p": "assets/madzia_bark_levelup1-DOYvUeh7.ogg",
+   "h": "e8345b7f3adbb8810e79c3e51b9da6be7e49c892ae990c54314d54e5e0a95c2b",
+   "s": 12060
+  },
+  {
+   "p": "assets/madzia_bark_levelup2-nDFqMHQM.ogg",
+   "h": "a30d56f65f7133210889f49702817cd5358113133c80b528e8f89f64aeb66056",
+   "s": 16032
+  },
+  {
+   "p": "assets/madzia_bark_lowhp1-HAHBryMj.ogg",
+   "h": "e589f5acc246437cd52104676e9ab231dd9778215eb360a99e4e8af84f831af3",
+   "s": 13748
+  },
+  {
+   "p": "assets/madzia_bark_lowhp2-DlzSL65H.ogg",
+   "h": "593609bc18041ea36cf2252fbbdfb6aad7caba7f2e39f1d6cfb5c5f3d65a60dd",
+   "s": 13148
+  },
+  {
+   "p": "assets/madzia_bark_streak1-BSJrT-jn.ogg",
+   "h": "35622ae2997702689bc088273903b45a145d9d66147a5cb482815e079b123d65",
+   "s": 12047
+  },
+  {
+   "p": "assets/madzia_bark_streak2-DNr4HOB4.ogg",
+   "h": "30c9a213bb2ff5480235b54dd807e69f0f653778b83907231d5219e32e2e4ba6",
+   "s": 9022
+  },
+  {
    "p": "assets/madzia_fail-DYUeLW95.ogg",
    "h": "2f0e273ffb83776ab0c53ff40099966c87043f4e4c9cc0b0d9f2db50862f8f97",
    "s": 16915
@@ -1073,6 +1513,46 @@
    "p": "assets/madzia_win-RbfRIeI6.ogg",
    "h": "06f37ee138ca4117cd3ecda85c4e871e4cda04af81feaf3d91ed6940a6000855",
    "s": 17000
+  },
+  {
+   "p": "assets/mati_bark_boss1-C5lMT8_r.ogg",
+   "h": "0ff01c8ead7c3209504dd51cfa8dd9f61b63b913277e2aee4964b2ff53c9686f",
+   "s": 14495
+  },
+  {
+   "p": "assets/mati_bark_boss2-DXEESFlS.ogg",
+   "h": "f8144953d94a5bd853999e1e84d212b87dc6c24d27428eec59a0e42e48659074",
+   "s": 14639
+  },
+  {
+   "p": "assets/mati_bark_levelup1-BTveSpem.ogg",
+   "h": "9b07fb5be3549dc4e6d55185b8c650f178aa3de284a1d78040838f615422d763",
+   "s": 9715
+  },
+  {
+   "p": "assets/mati_bark_levelup2-B8QFRp3B.ogg",
+   "h": "2fef80dae41bbe90ccb4e08c0a46e3f0eabea3e8f20e544e188f63baada0d9ed",
+   "s": 10956
+  },
+  {
+   "p": "assets/mati_bark_lowhp1-CCMw2V7T.ogg",
+   "h": "5b414ab8944c3ea07ef4353254ebfa87e47351fb90f54909c0b4c3af7495f422",
+   "s": 12560
+  },
+  {
+   "p": "assets/mati_bark_lowhp2-D1-p6Ppo.ogg",
+   "h": "bc6fe8b1d5c8d4d1a1103a1c272ac0eb4ef0edb08bc43a73b144d9a616443a77",
+   "s": 14193
+  },
+  {
+   "p": "assets/mati_bark_streak1-BzG3EqKb.ogg",
+   "h": "bed03b51d1848167bf73323655b92efc8e9b25648b60e884f2638ddb988ee319",
+   "s": 14709
+  },
+  {
+   "p": "assets/mati_bark_streak2-D-kYgMJ3.ogg",
+   "h": "c949d9bf5f67e56a90faee7355516029bcf477a35fc692d28227fd3f5ffdd52d",
+   "s": 14899
   },
   {
    "p": "assets/mati_fail-CKVsEllZ.ogg",
@@ -1100,6 +1580,46 @@
    "s": 2882082
   },
   {
+   "p": "assets/mezi_bark_boss1-p9g4Vxvp.ogg",
+   "h": "46bcd6f84ffc7f4c6c8d6823e98758c745953f198c7526fafabe7c295e793bd9",
+   "s": 11036
+  },
+  {
+   "p": "assets/mezi_bark_boss2-D9oiaeG8.ogg",
+   "h": "8e62cf72db2a334f267d0d7162ec17c9c18a7c60b929e879c88ecede91753718",
+   "s": 8412
+  },
+  {
+   "p": "assets/mezi_bark_levelup1-Dccq2YOY.ogg",
+   "h": "edf59b0e752452ca5d46bff8d6052c9b190b1f590a8afc9e338fdec22ffa8695",
+   "s": 13681
+  },
+  {
+   "p": "assets/mezi_bark_levelup2-DrCnhY0b.ogg",
+   "h": "e21dc458f01aaaee664b6d1c60b247659fb4088d49d363d9c9ad0e7c201b8101",
+   "s": 9901
+  },
+  {
+   "p": "assets/mezi_bark_lowhp1-CIzDZP_q.ogg",
+   "h": "0cd13bfe229d2f4f9b2b274423f7986edb842257a528b0088e5cc495c2a56eb7",
+   "s": 14441
+  },
+  {
+   "p": "assets/mezi_bark_lowhp2-C_Tp1R_P.ogg",
+   "h": "cd144066ffafa96f803c17992edcf11bf1cec46da9f19c4e9729218f9f2ac8aa",
+   "s": 9134
+  },
+  {
+   "p": "assets/mezi_bark_streak1-D5aslQ6p.ogg",
+   "h": "f6f91b87ae5dd46b851dfd9892c976a17de9a8c4947f8a3325c126ec70664cf0",
+   "s": 6997
+  },
+  {
+   "p": "assets/mezi_bark_streak2-D4v_SzW6.ogg",
+   "h": "b09a506aa8708664a14cba56d22c03cda95ebb9300947880e81849f4ec80df1d",
+   "s": 13768
+  },
+  {
    "p": "assets/mezi_fail-DP6jn8MK.ogg",
    "h": "9d4130a7a62e00fe7b896aecc25ab9cc975eca6b0a6842370312db7c3f9110e2",
    "s": 22584
@@ -1118,6 +1638,46 @@
    "p": "assets/mezi_win-D0sO4X16.ogg",
    "h": "ffa185d9855f9cc57ef382446f1651a32461366dc82825e3ced1c84ee8f51f79",
    "s": 18324
+  },
+  {
+   "p": "assets/miazga_bark_boss1-DZb-z3gj.ogg",
+   "h": "158d72e7eeeda6b132ce87d2bb0f928fcea58afe536be5c268ea3584553f8d34",
+   "s": 23752
+  },
+  {
+   "p": "assets/miazga_bark_boss2-BwAUA5wK.ogg",
+   "h": "6b189acc6347423b33501279d70df23e49a26168a2bbc3b663c3f328e85392f2",
+   "s": 14086
+  },
+  {
+   "p": "assets/miazga_bark_levelup1-kaW5LHGo.ogg",
+   "h": "aea6113abab787847352fa2ef82c046973f83333f6fa38ebfef7cbfef307e339",
+   "s": 16131
+  },
+  {
+   "p": "assets/miazga_bark_levelup2-CqMgKIBM.ogg",
+   "h": "04419f5b3f5a3d11a7be34e5cafa02ecb5663241b6eb98b376ab4a464a9fdf6b",
+   "s": 10082
+  },
+  {
+   "p": "assets/miazga_bark_lowhp1-BFF2WvvW.ogg",
+   "h": "f051aa15122201faf3e85cce1f25bd348846971f56517893eae5933e3781f235",
+   "s": 15027
+  },
+  {
+   "p": "assets/miazga_bark_lowhp2-B3CXk3Pu.ogg",
+   "h": "c8888e46c023ea7b7959f4b2eda0fe7b754c86dc66587504a3784dd3beffbec7",
+   "s": 6994
+  },
+  {
+   "p": "assets/miazga_bark_streak1-BJQlo3i6.ogg",
+   "h": "95eded37a24216e6f5801e3df7907734f0950d79936cf7a5f0c74422bc91511e",
+   "s": 10506
+  },
+  {
+   "p": "assets/miazga_bark_streak2-BrItPHpX.ogg",
+   "h": "5d24335dce2999723811516b5c507868b532df82e1be9bc6d03c9cb58c8245d4",
+   "s": 18787
   },
   {
    "p": "assets/miazga_fail-QcCHDr7S.ogg",
@@ -1145,6 +1705,151 @@
    "s": 562965
   },
   {
+   "p": "assets/narr_boss1-CdaYPZHA.ogg",
+   "h": "60c2a9cf48dca6221d537c9e3fa102f7e86a0d3abef94c7f15f2101638f066d3",
+   "s": 15350
+  },
+  {
+   "p": "assets/narr_boss2-DFtJ73qC.ogg",
+   "h": "34b19975bcc4a079309fc42c4aa89fb443eff2dde464479eeec4d057d6de586d",
+   "s": 19143
+  },
+  {
+   "p": "assets/narr_boss3-D8QlNe5S.ogg",
+   "h": "2baefa57abdb90f6ce97875a48f3bbf1e890e76c20848ae22a8823fed7e94cf5",
+   "s": 13815
+  },
+  {
+   "p": "assets/narr_challenge1-DiicpyWn.ogg",
+   "h": "02575cd4bbaf06da56b1062d00faef15840c9b0a23babef49ee10390260b721c",
+   "s": 16880
+  },
+  {
+   "p": "assets/narr_death1-D082uED1.ogg",
+   "h": "ef9b3e23b2b62b658a6658e0dfb8cd3014116e549fc0fc03b1a665625b8c5405",
+   "s": 9185
+  },
+  {
+   "p": "assets/narr_death2-ngSWmhR4.ogg",
+   "h": "38b8994568a929a2eb02205c9bf2a7bc477c51d24b925df5a38d1cab461baf58",
+   "s": 13425
+  },
+  {
+   "p": "assets/narr_death3-DqwH6ClV.ogg",
+   "h": "3e1fdc326a6a91679df912bae19989787933351608a001ca9186fb6718a57b34",
+   "s": 11131
+  },
+  {
+   "p": "assets/narr_dusk1-CYSSjzag.ogg",
+   "h": "587adb8e5faa2921273f5daaa9ca7d859de565ec866dfa3f94ded4b6ce90a5ef",
+   "s": 16870
+  },
+  {
+   "p": "assets/narr_dusk2-DtIzauV8.ogg",
+   "h": "d36cf217ce7906ba725fda972b85faa2883eee6feeb98337569b9509cf7a927a",
+   "s": 19195
+  },
+  {
+   "p": "assets/narr_encircle1-BoOTwNP3.ogg",
+   "h": "e9edfc9552f74b7bfdc1f859a9d483ba5fc3b922c4c10d3789e68c7b7af62fb9",
+   "s": 18055
+  },
+  {
+   "p": "assets/narr_kostucha1-Dnj4AIPR.ogg",
+   "h": "084ef2ca3d5deda502a83fd07bbed475d895d6c9853fa059e191e58f26ee08c6",
+   "s": 18542
+  },
+  {
+   "p": "assets/narr_merchant1-DEhRGa4h.ogg",
+   "h": "944044828663ba6349da9449e50b064da7b5ee3ca5bbbdd93fea6e92496cdbac",
+   "s": 17246
+  },
+  {
+   "p": "assets/narr_merchant2-DuunK5MB.ogg",
+   "h": "c0f8b61b56e02dd75d07997c60428014f4123c9b969d910bfc0217b7177ddbf5",
+   "s": 17398
+  },
+  {
+   "p": "assets/narr_npc1-0_xk9uB4.ogg",
+   "h": "e3f221b02a61ba8b049aedcd3a774534a5dbb01fcd9d329dca27acab4f12bf7f",
+   "s": 21555
+  },
+  {
+   "p": "assets/narr_npc2-DOSN32Ai.ogg",
+   "h": "8546318d392fee8a369a600b1d459f3944bab591aacd63145599d8061210ceb1",
+   "s": 15144
+  },
+  {
+   "p": "assets/narr_pigeon1-B6zALv2i.ogg",
+   "h": "6ea1afa08c347e111af582223960414b0fa4db7d20cc5fa00749cff71e5fca19",
+   "s": 18770
+  },
+  {
+   "p": "assets/narr_start1-5lDYgfDy.ogg",
+   "h": "14b0b5cee59d80d48316f72cd671f95dbd820f7166c1978781584d8ca8294077",
+   "s": 19338
+  },
+  {
+   "p": "assets/narr_start2-BrG58z1A.ogg",
+   "h": "2b4b3e1a0821e28294379f97f202fbae7d6b77fa4e681dd71036bf37ff6cf65e",
+   "s": 15436
+  },
+  {
+   "p": "assets/narr_start3-BRMVcOa2.ogg",
+   "h": "db7f897687c22505ac2ccf757945fede944707cf3b471bfabc26eceebe8ffbe3",
+   "s": 16978
+  },
+  {
+   "p": "assets/narr_victory1-B-fJn4pI.ogg",
+   "h": "b678c62e4b1b6d3d1bd743e963cc32c0e60c499971703b376579075b21046c39",
+   "s": 21144
+  },
+  {
+   "p": "assets/narr_victory2-Bt_cnWOF.ogg",
+   "h": "0001497d08f18eaf4caa2d5dc82581c4363021da2f263274ce9f8c79d639ac87",
+   "s": 13732
+  },
+  {
+   "p": "assets/natalia_bark_boss1-Bwzc5P8-.ogg",
+   "h": "c6be70439af89c781200b0f5533409a6ed2da9fab7e0b371871b308775c7f739",
+   "s": 13656
+  },
+  {
+   "p": "assets/natalia_bark_boss2-CdaKWIky.ogg",
+   "h": "30f58ffa08e129767d5fd2ae78ca643a6e1ed5c72fbfbd935ca5c983eef0e3fb",
+   "s": 10423
+  },
+  {
+   "p": "assets/natalia_bark_levelup1-4FjycxGO.ogg",
+   "h": "7a76d931168bf5ae091ffb978900003ff1d21160c59447ec68700dd9948c8b25",
+   "s": 14097
+  },
+  {
+   "p": "assets/natalia_bark_levelup2-B4fob3ZO.ogg",
+   "h": "b25acc5773ffa961357d39bfc270bf10e25d841547dfba35d5263b170fc370f6",
+   "s": 11324
+  },
+  {
+   "p": "assets/natalia_bark_lowhp1-D0uGxXbf.ogg",
+   "h": "7b2b4a6c7b4a4237120b44e13980af5108fe0da02eab684ccb3e9a8bf03ff5d4",
+   "s": 14256
+  },
+  {
+   "p": "assets/natalia_bark_lowhp2-CGhg3ECX.ogg",
+   "h": "5079bb8b22174bad8f47bc69e4d27bfb382f9fe6963029b3b5f5ca4ce6716128",
+   "s": 10066
+  },
+  {
+   "p": "assets/natalia_bark_streak1-G100ShBm.ogg",
+   "h": "a3f542e0cf16efc55208080572525c839f057cd99b1b61e4a8f25170ee03bc1e",
+   "s": 14243
+  },
+  {
+   "p": "assets/natalia_bark_streak2-BiTYJ-Ai.ogg",
+   "h": "606b00fe3f0807354c9d9b53458a347c3df15fb046a504ee5380d3b4d9fe67f3",
+   "s": 18791
+  },
+  {
    "p": "assets/natalia_fail-Bu4SsUd_.ogg",
    "h": "cccbed2e745b6d05faec737fc065a4e842e39d948fef0b86e7d9177f7c75cfd3",
    "s": 17304
@@ -1163,6 +1868,46 @@
    "p": "assets/natalia_win-D5ABpq4x.ogg",
    "h": "f051f8e24f91c3e545b731b5b4896ebf8ee7ac04229d1aa18d8de023a2c42bbf",
    "s": 28367
+  },
+  {
+   "p": "assets/patrycja_bark_boss1-D0KB024a.ogg",
+   "h": "8a4a18e637e77bb3142880e10a983f36bf182564520d3f9e3b4f79d7e00b949c",
+   "s": 11385
+  },
+  {
+   "p": "assets/patrycja_bark_boss2-KjJVoWde.ogg",
+   "h": "66d424f335255cdfea12203facb1ef66e862c716e19c468a22a4453efb0ff5ff",
+   "s": 7886
+  },
+  {
+   "p": "assets/patrycja_bark_levelup1-trpydcFj.ogg",
+   "h": "f8dd7a772e18b28bf074454705e53bd0a4de600ad0f9c5847491cea770dd6d07",
+   "s": 8075
+  },
+  {
+   "p": "assets/patrycja_bark_levelup2-DP26sqwz.ogg",
+   "h": "1c20e48e2bb95cb21e78b76784bc2bdd072bd07800c758a836328cc5662356d4",
+   "s": 11018
+  },
+  {
+   "p": "assets/patrycja_bark_lowhp1-Dna9aI2z.ogg",
+   "h": "fcf1d3ea2651e3035861f1b5aa6e9afffe0bdab137d5476371815e0d433ba183",
+   "s": 10009
+  },
+  {
+   "p": "assets/patrycja_bark_lowhp2-kx38ppLO.ogg",
+   "h": "4a24f8742f6f704febc19b7b1981a8e1b065dab4816af55af9319bcf81c52e36",
+   "s": 10899
+  },
+  {
+   "p": "assets/patrycja_bark_streak1-Ug498JzW.ogg",
+   "h": "6821d17e321ea9766b8b6dcab1fec85ddc6b3a4ccca8e012ee0aee3ea4de7730",
+   "s": 9394
+  },
+  {
+   "p": "assets/patrycja_bark_streak2-D-qZrBSD.ogg",
+   "h": "e96c71dc9ae00df0904ab6a429149fa7c0c32f7fba5297171854b5e9507b634b",
+   "s": 10652
   },
   {
    "p": "assets/patrycja_fail-CmYQFPP2.ogg",
@@ -1185,6 +1930,46 @@
    "s": 20852
   },
   {
+   "p": "assets/pawel_bark_boss1-DlzyFELY.ogg",
+   "h": "cbb1bfa6124034641b46c58cd5e3a1fcef5d300e326b9287b2639a660e219617",
+   "s": 8147
+  },
+  {
+   "p": "assets/pawel_bark_boss2-Dwt7i5Mx.ogg",
+   "h": "b1c93575823bc3ea37b7423b0e36bbef7c9693afea810fb038f951497a417155",
+   "s": 8159
+  },
+  {
+   "p": "assets/pawel_bark_levelup1-CUUWdHnx.ogg",
+   "h": "07811d901ca83e01f61568d693538c86d9332d7d2248a95aac685dbd7ebb305f",
+   "s": 10521
+  },
+  {
+   "p": "assets/pawel_bark_levelup2-B00iViZ1.ogg",
+   "h": "9270fe714d015dd18314ffb92e850f2abe83a2b1f2678864d34a9631750202bb",
+   "s": 7401
+  },
+  {
+   "p": "assets/pawel_bark_lowhp1-BdmQo8NZ.ogg",
+   "h": "a1f852dad7e32bda382c3015a8190375138caab327977e5687b69dd76681ec2c",
+   "s": 8439
+  },
+  {
+   "p": "assets/pawel_bark_lowhp2-D_HlDOQG.ogg",
+   "h": "8241b99c848e595feb205929480861e2b75cc630d448b4c1bb015c2fe7d653f7",
+   "s": 7909
+  },
+  {
+   "p": "assets/pawel_bark_streak1-mck8X3hU.ogg",
+   "h": "9dd0813aff31db12f34eb62fdaaa429fd3f9f16d70a205ddf043c9ff93c6aca4",
+   "s": 9843
+  },
+  {
+   "p": "assets/pawel_bark_streak2-iUCCxOdR.ogg",
+   "h": "461c130b4bd4b21312b92dd381782247366f1414219f0856f5ad4840ecbc13a4",
+   "s": 6850
+  },
+  {
    "p": "assets/pawel_fail-ChTXiKiQ.ogg",
    "h": "7e1a31f5fafbf37539348a376b104628f6a77795491094c8d31f0ad28db53cf1",
    "s": 18280
@@ -1205,6 +1990,46 @@
    "s": 16145
   },
   {
+   "p": "assets/potas_bark_boss1-DNFeVSTP.ogg",
+   "h": "f6521f08610a6306b24568a264f435b7935023743c03c838a2a2dda85dfcb6a4",
+   "s": 8129
+  },
+  {
+   "p": "assets/potas_bark_boss2-Dozrfh2O.ogg",
+   "h": "a62cf028d9052be42752a04b01486b83e5a5efc34416b01cd43c1ccbc41d2dab",
+   "s": 6219
+  },
+  {
+   "p": "assets/potas_bark_levelup1-85m0OcUJ.ogg",
+   "h": "c76ed513d46fd60d79cd47b17bf64195d726cba1742ff957f3eae48e871338ca",
+   "s": 5654
+  },
+  {
+   "p": "assets/potas_bark_levelup2-D5z4I_p_.ogg",
+   "h": "068ec103c9151f68142e53ab1d10b88b8dcf1a6d8529fcbe355c19a16111b090",
+   "s": 11694
+  },
+  {
+   "p": "assets/potas_bark_lowhp1-DzZDdTHU.ogg",
+   "h": "5bc347282622afec8a420c2ad574a1bb35e33b0f824e7777e2735238a1ef4517",
+   "s": 8426
+  },
+  {
+   "p": "assets/potas_bark_lowhp2-DplKrpKQ.ogg",
+   "h": "429cb6422e02618ca75955a016d93106ffd1312420affba8ad3ba098b6683376",
+   "s": 11702
+  },
+  {
+   "p": "assets/potas_bark_streak1-CQZOrsFI.ogg",
+   "h": "83539c1f637082cecca6cf6b2dc10251471d010c2fa46513b915ef0a532baa09",
+   "s": 8037
+  },
+  {
+   "p": "assets/potas_bark_streak2-JjAjbrii.ogg",
+   "h": "c0abc50044d3e3d25ad68bc20d58fc048609b2337b9046950176c5c82a181158",
+   "s": 13062
+  },
+  {
    "p": "assets/potas_fail-B007K_s7.ogg",
    "h": "8c74f2176d4303e251b6c5c70d6051dedb4609e6a1fa6f4dfb03828eb487e0c7",
    "s": 12510
@@ -1223,6 +2048,46 @@
    "p": "assets/potas_win-DsVl5jDi.ogg",
    "h": "f922220053fb3f13d915a59b55f31b0fddc131d6cc0367ad3ecad934e3d92bc3",
    "s": 16247
+  },
+  {
+   "p": "assets/robert_bark_boss1-qroNfKjD.ogg",
+   "h": "a0a0bec27c4a75347862ba740a5259c30a63ec3308c2a0a7caa5219240937587",
+   "s": 13617
+  },
+  {
+   "p": "assets/robert_bark_boss2-CR_DQoCk.ogg",
+   "h": "209f0367ca9c75a54be8121851f282df1002ec5ec0f711fb9382d4d3686e09a6",
+   "s": 10174
+  },
+  {
+   "p": "assets/robert_bark_levelup1-DvaUnaez.ogg",
+   "h": "be62146078029a1f09cf05b1de6fbdb2983c6def5ef14c633bb6d0e6ca5bd99d",
+   "s": 8924
+  },
+  {
+   "p": "assets/robert_bark_levelup2-BNFHaRdt.ogg",
+   "h": "df88ba2498ef56158414cc2384a5a82b022328268b98acc452488c1b4c77578f",
+   "s": 10631
+  },
+  {
+   "p": "assets/robert_bark_lowhp1-Ck8wLJz8.ogg",
+   "h": "0f6935e15db2d4d8fce396a9953a33ef2bd7d3c020f76cd9adc4875a21ee64b7",
+   "s": 11127
+  },
+  {
+   "p": "assets/robert_bark_lowhp2-TYd6NKJl.ogg",
+   "h": "102964bfe11a571daf5a7121fa7fe76a0de4c1b36b76743b905c32569c29c4d6",
+   "s": 11202
+  },
+  {
+   "p": "assets/robert_bark_streak1-DkkUEm9k.ogg",
+   "h": "2bd74584191158bcd5fc23496da17400a1b85ae8e9a451b7698a6af0ba2f91b9",
+   "s": 6038
+  },
+  {
+   "p": "assets/robert_bark_streak2-DMc2eghe.ogg",
+   "h": "7232cf38be9a1cc85b96773fb4863295377cd6ab9ac11c86bdbdf0a09851d83d",
+   "s": 6528
   },
   {
    "p": "assets/robert_fail-D9QQa-wH.ogg",
@@ -1645,23 +2510,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-Bxjxmisk.js",
-   "h": "ba4c11252d236d66240e6711be1221828868c2fbb620bdd9b0a3fd546200386d",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DVlz6-Uj.js",
-   "h": "6814e4c633453be35615429a738ef084698da5484bc22406877ed370a362328f",
+   "p": "assets/web-C3aBJ5sK.js",
+   "h": "5c1d9b784aed56cfae399a5c1f2174a51c3060327a5821e5a4a82ffeadbdb8fd",
    "s": 8672
   },
   {
-   "p": "assets/web-NzC2WkTw.js",
-   "h": "5d8f07b68ae3fbf57be5cd087cc857a3e9ef22156b280cc36b30a23d6c63c38e",
+   "p": "assets/web-CxOD03yM.js",
+   "h": "e5f85f8320782b5e252a164e96177918344e67950a6c28877f3f77fafb070054",
    "s": 842
   },
   {
+   "p": "assets/web-DgHbOYWC.js",
+   "h": "ff825504eaf840165bde5ce41b3e8a75b417322380323245319469fa9dd1ee9b",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "41ca80a9ac5a2619a0e1cc024a21eac81de576af4fa7ee07cb6f999c3c0562e9",
+   "h": "6ac6a892706fb07ca834e90e61e23882598326f42a0bcde2646f52d014268f7e",
    "s": 493
   }
  ]
