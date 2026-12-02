@@ -1,8 +1,8 @@
 {
- "version": "0.12.64",
+ "version": "0.12.65",
  "shell": 1,
- "notes": "Nowe animacje postaci: obrażenia, unik, rzut, level up, idle, śmierć",
- "date": "2026-12-02T13:11:45.645Z",
+ "notes": "0.12.65 — landmarki Mieściska w stylu Jeziora Durowskiego",
+ "date": "2026-12-02T13:13:24.993Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
+   "p": "assets/index-BLbgbERH.js",
+   "h": "8e3939c67f46176f0fce40cc356efbf4cb3f9df1713686a89c72fb7b47b31c4c",
+   "s": 911977
+  },
+  {
    "p": "assets/index-COluztTA.css",
    "h": "24a992ea438a0af48cb7474e3ea58dd04b9f2a6568ad08f7da89c4e84c918ab0",
    "s": 49644
-  },
-  {
-   "p": "assets/index-Cmrs5j0y.js",
-   "h": "2ba16b9d87735965f12aaa1f3610143fdbb804470faa4ed493441ba4f2b18a73",
-   "s": 898800
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BUeg5nwU.js",
-   "h": "c11a3f3591ae4ccdce6c848f91c015f85a10eafb16a0cf00642c1f1f3755fd19",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DR3_U4SU.js",
-   "h": "a844ad8ddb00a6804b826b3b9e0eb25ff72e562d57eaea09a80865a55aaf8ee0",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-xMjV_RNp.js",
-   "h": "0dd122c6dfcd92d67ae167093c25fdbd5994a40ed175d28ea1f13871700f0e40",
+   "p": "assets/web-BPxvc1mk.js",
+   "h": "52c704df1ff1354abfc2cc291f0b39181bd0e4b9aa1777d6c7f76a93eed08fbe",
    "s": 842
   },
   {
+   "p": "assets/web-Cj-EFui3.js",
+   "h": "8bf9181874f9276703166b0b513f7efbdfb56e847b2cf7d0c98ada27d53529f8",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-DvFsOIFi.js",
+   "h": "920449a14fa50b822ce211245cebfed2b6a59928375bb028ba32f987fbb27ff6",
+   "s": 8672
+  },
+  {
    "p": "index.html",
-   "h": "12f0a01e0ec2f34fd3577996a88795f77a9d8470a26a467716573b7b441afbc3",
+   "h": "e11401cd7cea6ce5606503df99b3de939d3b6710f9d629797172a5d29275d678",
    "s": 493
   }
  ]
