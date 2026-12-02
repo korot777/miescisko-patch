@@ -1,8 +1,8 @@
 {
- "version": "0.12.81",
+ "version": "0.12.82",
  "shell": 1,
- "notes": "5 nowych rockowych utworów, każda mapa ma własną parę",
- "date": "2026-12-02T15:50:19.032Z",
+ "notes": "Pogoda na każdej mapie, żywe otoczenie (drzewa, ptaki, dym, latarnie) i ślady walki",
+ "date": "2026-12-02T16:18:14.541Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -580,9 +580,9 @@
    "s": 12684
   },
   {
-   "p": "assets/index-CFg6LqtS.js",
-   "h": "6fc389290122c2544d767e5352fa722c879b30eea9de7de847be4e670bf4bad1",
-   "s": 978545
+   "p": "assets/index-C91mHWf2.js",
+   "h": "56998cfc8710dc0c4aa688c85b9c5cf578d8ebe2cf4d6c637ad971e646e3ecd0",
+   "s": 999272
   },
   {
    "p": "assets/index-D_PVkzN9.css",
@@ -1005,23 +1005,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-B7MetjvV.js",
-   "h": "2c85fc6788bf1ca3a244e22fd2e3361d14638ee4dcc404222f256d3fef7d2d5b",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-BkqtlpvJ.js",
-   "h": "92b2fd75359c15625d189723f494d6f57334e91f4494da28116897dac1728e37",
+   "p": "assets/web-7tFqTn8A.js",
+   "h": "59f4c70d7231bc4b7c25d81507340cff6ab79a75962c3ece350245dd8891e7b5",
    "s": 842
   },
   {
-   "p": "assets/web-WGBwAwRB.js",
-   "h": "7fe7737d84ab78aac872e8ffabc747c6404c4443590c737fde19add8bb5c7fd0",
+   "p": "assets/web-CdpQ3LUE.js",
+   "h": "f1373826b6034ad3b71cc12f2f73f154a974ea467ecd3d53586d90e275f22c01",
    "s": 8672
   },
   {
+   "p": "assets/web-MXa4Kf89.js",
+   "h": "fb0bbcaa1645b3cf9f7f620d79b031cb6206549172f4f188b26c2631fc9e2fee",
+   "s": 1245
+  },
+  {
    "p": "index.html",
-   "h": "b1d1afa07a2d9a259f1808761eeafadba97bd98e0028262db21f3875296b3894",
+   "h": "93c4feab3324d586168b99b006e4335709975dd3424ce55d27adc62f277890a8",
    "s": 493
   }
  ]
