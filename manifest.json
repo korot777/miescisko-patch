@@ -1,8 +1,8 @@
 {
- "version": "0.12.96",
+ "version": "0.12.97",
  "shell": 1,
- "notes": "0.12.96 — nowy chód i oddech postaci",
- "date": "2026-12-02T21:58:43.990Z",
+ "notes": "0.12.97 — czerwony tryb Wyklucz na level-upie",
+ "date": "2026-12-02T22:08:20.714Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -920,14 +920,14 @@
    "s": 17494
   },
   {
-   "p": "assets/index-ZwCZ9S28.css",
-   "h": "d0c559e5ed0d2a6b17ae553aeae825a13563199e1b3675caf5e52e979c3e1224",
-   "s": 104749
+   "p": "assets/index-DyeM4dES.css",
+   "h": "05539bd231c0d5a6a15ab2a6045d2f4a7cfc5749a7ef378ba874e85d406820ef",
+   "s": 106182
   },
   {
-   "p": "assets/index-mPK5qA-B.js",
-   "h": "1c8b275349e0c9db31b030f3142dcc2fc7a9113054f9d0cc98ffc42a6761de17",
-   "s": 1044935
+   "p": "assets/index-rN4wPvq3.js",
+   "h": "7596e32bc10df45ea4af7fc267aedce58ad9966ff8e3bdae4054ea31df48b72a",
+   "s": 1045056
   },
   {
    "p": "assets/juras_fail-5CdB4lm-.ogg",
@@ -1645,23 +1645,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-BzqRDnGd.js",
-   "h": "8efc339041e2662209b3afb28003965f28d8a462eb1860f3f4f1475ded1677b0",
+   "p": "assets/web-Bxjxmisk.js",
+   "h": "ba4c11252d236d66240e6711be1221828868c2fbb620bdd9b0a3fd546200386d",
    "s": 1245
   },
   {
-   "p": "assets/web-DjyCC2M2.js",
-   "h": "4c94f7f4ddce6121579d1bc1f3aa6213ede39a1b459617fb4ec45d2abd72b279",
-   "s": 842
-  },
-  {
-   "p": "assets/web-GW3gFYag.js",
-   "h": "ac54bd8142bf3bb8bb8ba575b80844668bc6b3aecabaf504da74824c7490c464",
+   "p": "assets/web-DVlz6-Uj.js",
+   "h": "6814e4c633453be35615429a738ef084698da5484bc22406877ed370a362328f",
    "s": 8672
   },
   {
+   "p": "assets/web-NzC2WkTw.js",
+   "h": "5d8f07b68ae3fbf57be5cd087cc857a3e9ef22156b280cc36b30a23d6c63c38e",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "8cc455d48643b98d5e396793e8bc7cad71ffe653dda2f1e0db686f063e116d18",
+   "h": "41ca80a9ac5a2619a0e1cc024a21eac81de576af4fa7ee07cb6f999c3c0562e9",
    "s": 493
   }
  ]
