@@ -1,9 +1,19 @@
 {
- "version": "0.12.65",
+ "version": "0.12.66",
  "shell": 1,
- "notes": "0.12.65 — landmarki Mieściska w stylu Jeziora Durowskiego",
- "date": "2026-12-02T13:13:24.993Z",
+ "notes": "0.12.66 — menu i wybór postaci w stylu kartki, trudność pod Graj, wyraźniejszy HUD",
+ "date": "2026-12-02T13:18:53.798Z",
  "files": [
+  {
+   "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
+   "h": "8c1f1559771de47e1f30a87c2bf501d46f42fabc4d93361f4401de05d8e6efa6",
+   "s": 32716
+  },
+  {
+   "p": "assets/bitter-latin-wght-normal-C8X_T8j_.woff2",
+   "h": "0efe0fbe6068354f3fad5a88bf31384051206652468eaa22232119354e7ea423",
+   "s": 34072
+  },
   {
    "p": "assets/char_adam-19CNBOwN.png",
    "h": "3fa079ccf22013a9e42ceeb4de206908298552a48181cc66075f643dad29720e",
@@ -125,14 +135,14 @@
    "s": 20074
   },
   {
-   "p": "assets/index-BLbgbERH.js",
-   "h": "8e3939c67f46176f0fce40cc356efbf4cb3f9df1713686a89c72fb7b47b31c4c",
-   "s": 911977
+   "p": "assets/index-Dlw0S2XF.js",
+   "h": "ef5e6a56d91cf9734e396a28bfd94f829663f70558f6b1d91fa3e42748fc05bc",
+   "s": 912705
   },
   {
-   "p": "assets/index-COluztTA.css",
-   "h": "24a992ea438a0af48cb7474e3ea58dd04b9f2a6568ad08f7da89c4e84c918ab0",
-   "s": 49644
+   "p": "assets/index-uDnE2EcG.css",
+   "h": "611cb71bd75a27653081ac0c53c166c0f36cf85f5079793c9b9e77f9e677492c",
+   "s": 66204
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +545,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BPxvc1mk.js",
-   "h": "52c704df1ff1354abfc2cc291f0b39181bd0e4b9aa1777d6c7f76a93eed08fbe",
-   "s": 842
-  },
-  {
-   "p": "assets/web-Cj-EFui3.js",
-   "h": "8bf9181874f9276703166b0b513f7efbdfb56e847b2cf7d0c98ada27d53529f8",
+   "p": "assets/web-C9_Hhf4t.js",
+   "h": "0a5ba91b5141913f3441ba5632312dc9e98d1865d729267a0c4781e3c526f185",
    "s": 1245
   },
   {
-   "p": "assets/web-DvFsOIFi.js",
-   "h": "920449a14fa50b822ce211245cebfed2b6a59928375bb028ba32f987fbb27ff6",
+   "p": "assets/web-Cp9lCQ1O.js",
+   "h": "db50cd1ca7562fd8e3852f3e09e0a60448b9e32f859c52b2ee5243d578dd11e3",
+   "s": 842
+  },
+  {
+   "p": "assets/web-eapL1Iju.js",
+   "h": "925de328922d940f2f8f4da6159f820e77477d1b5b5217658701e08c2c4005d6",
    "s": 8672
   },
   {
    "p": "index.html",
-   "h": "e11401cd7cea6ce5606503df99b3de939d3b6710f9d629797172a5d29275d678",
+   "h": "3c5ac09f568f14fd558db0b608bc1dc24d6c5ee13e5e0373837e58ce7a3019f8",
    "s": 493
   }
  ]
