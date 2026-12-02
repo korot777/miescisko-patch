@@ -1,8 +1,8 @@
 {
- "version": "0.12.73",
+ "version": "0.12.74",
  "shell": 1,
- "notes": "0.12.73 — menu jako kartoteka, wszystkie okna w stylu kartki",
- "date": "2026-12-02T14:20:59.694Z",
+ "notes": "Płynne otwieranie kartoteki, poszarpana karta postaci i bursztynowa poświata gotowych połączeń.",
+ "date": "2026-12-02T14:39:39.466Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -521,13 +521,13 @@
   },
   {
    "p": "assets/index-ULZuTv80.js",
-   "h": "c6c63cb6100762514ee71ede91baa67a2577340114948029f966d73fd59a80af",
-   "s": 971316
+   "h": "05fe7e184ae8668d02f8f16ab2db65336de2c9404aeabeb895367993a0adc418",
+   "s": 971301
   },
   {
-   "p": "assets/index-Yjr5iZDm.css",
-   "h": "d350a1d9a877c8256389da2370a02371d4762d3484be14f57eb3b26fe9b2f813",
-   "s": 76844
+   "p": "assets/index-kartoteka-01274.css",
+   "h": "c2a6f5a5b18dc3617aaa6790a19ad740a803815dcc1c92a8bc849b0bb9d0de74",
+   "s": 80044
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -946,8 +946,8 @@
   },
   {
    "p": "index.html",
-   "h": "2e945527901e47b795344c08882d9f6601f25850e370c0d9dc849765466e33f4",
-   "s": 493
+   "h": "95a2139769958876a4a5e7f49264905ea38d2493627b5980e6e2b343700212d3",
+   "s": 500
   }
  ]
 }
