@@ -1,8 +1,8 @@
 {
- "version": "0.12.70",
+ "version": "0.12.71",
  "shell": 1,
- "notes": "0.12.70 — landmarki ostatnich 6 map",
- "date": "2026-12-02T13:56:35.508Z",
+ "notes": "0.12.71 — nowe tła map",
+ "date": "2026-12-02T14:01:13.787Z",
  "files": [
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -520,9 +520,9 @@
    "s": 20074
   },
   {
-   "p": "assets/index-C3_IazMx.js",
-   "h": "9f74dd79c60631a6a3b7b3c2d80faf24e37d6852301a4bc35c2a2ef44fc21f30",
-   "s": 964486
+   "p": "assets/index-BkbkTDzw.js",
+   "h": "fa738f55274466899a1157388e7c003aff469c94a310bb8990a515dd5eb5f347",
+   "s": 967667
   },
   {
    "p": "assets/index-uDnE2EcG.css",
@@ -930,23 +930,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BXBfdPer.js",
-   "h": "ae4778b144ac2ff9cd79a8abb1a7e6ef036a4239ecd7f620dd941273f3ac3efd",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-CtH8yrkB.js",
-   "h": "67b23bd697d4158710b00ff12520bff39cf79adac0941f29edd9578de0556ab3",
+   "p": "assets/web-DxRfvHPW.js",
+   "h": "40a18e67dda427262dabcac44114e7b8b0c1e4f7e3f89faee2afa178105d0048",
    "s": 8672
   },
   {
-   "p": "assets/web-DiwLas6q.js",
-   "h": "2a2ee2cc5d8e69643de1e92c9761a32a411b84054d51e7347a1eeda008f89317",
+   "p": "assets/web-DzwCmGEq.js",
+   "h": "c43578ee8c2c59c0a502ac5a5c8bc160bfd97292c74ff4bf4999fc906783ace8",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-pSL9Smfv.js",
+   "h": "50fddaf60d4afca9ea8b409737393980434dd5e077d20ca638d020ff25d2ca89",
    "s": 842
   },
   {
    "p": "index.html",
-   "h": "5c0b708392c8feb9d3fca58e5273e3f8e350eca2d690adc62dd67afc9f29f69d",
+   "h": "5bf5fd8eb53918af1e33d4ab1339a8d8d5b2cfad3771c3824b2318d7791f8164",
    "s": 493
   }
  ]
