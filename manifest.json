@@ -1,8 +1,8 @@
 {
- "version": "0.12.62",
+ "version": "0.12.63",
  "shell": 1,
- "notes": "Ostry HUD przy obniżonej jakości, bumerangi wracają do ręki, trudność na ekranie postaci, karuzela osiągnięć.",
- "date": "2026-12-02T12:15:40.917Z",
+ "notes": "Nowa muzyka: przygodowa per mapa, cięższe brzmienie przy bossie",
+ "date": "2026-12-02T13:10:06.036Z",
  "files": [
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -125,14 +125,14 @@
    "s": 20074
   },
   {
+   "p": "assets/index-BB1KKhXX.js",
+   "h": "dcac92d54d99f48f479a9cf8b09b1d57fcb17abf154c3be90704e67250c93474",
+   "s": 894597
+  },
+  {
    "p": "assets/index-COluztTA.css",
    "h": "24a992ea438a0af48cb7474e3ea58dd04b9f2a6568ad08f7da89c4e84c918ab0",
    "s": 49644
-  },
-  {
-   "p": "assets/index-DKo9xLLB.js",
-   "h": "07043596352d42ef14a87953d1ad46739047977bdbcbaee4c8eeeea849cd2a47",
-   "s": 889911
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -535,23 +535,23 @@
    "s": 13029
   },
   {
-   "p": "assets/web-BaqySbac.js",
-   "h": "f6ba4a44c6adb9a8ee52fe65f31d07df6d25b890028d4edc1f2376317e2c9279",
+   "p": "assets/web-BfRlY1aL.js",
+   "h": "dce1cda1f0f9db6f775f903608ee8c5bc12f798dba19e94f317892e36fe7a75e",
    "s": 8672
   },
   {
-   "p": "assets/web-BdKjTGYb.js",
-   "h": "c90d1e3320bb1186379db5d7eac0b3f5a31b0c25383490a4399245c892936ac4",
-   "s": 842
-  },
-  {
-   "p": "assets/web-w-CYwzJU.js",
-   "h": "324988118dcd4672f3ec76cc10304b2b8b2495f154fea5b4dd0f01c99af59071",
+   "p": "assets/web-Brdh8UWM.js",
+   "h": "39970813133a7554460bd6482d84b6811c0b4e377c62ad9943fe5cb9b74d51fc",
    "s": 1245
   },
   {
+   "p": "assets/web-O28m9K7w.js",
+   "h": "c5d6c18528e289ccbfa2048819729160be112c62e88f01e86d2a54f8a854762d",
+   "s": 842
+  },
+  {
    "p": "index.html",
-   "h": "fa0d1be0074c645b65b0e5c58031c5850d18d30f1c31be64751a3b8e76de0e88",
+   "h": "06b44ec0f487161bb838fb37bea33a652802f4088c98a6a3ec0e845bc1e5d3a9",
    "s": 493
   }
  ]
