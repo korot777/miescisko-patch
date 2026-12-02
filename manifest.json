@@ -1,8 +1,8 @@
 {
- "version": "0.12.90",
+ "version": "0.12.91",
  "shell": 1,
- "notes": "Numer poziomu broni i pasywek na HUD-zie",
- "date": "2026-12-02T17:49:03.712Z",
+ "notes": "6 utworów na bossów (rotacja)",
+ "date": "2026-12-02T20:59:43.785Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -23,6 +23,31 @@
    "p": "assets/boss-CJ6wEKO2.mp3",
    "h": "8125b1036cee8859ec531a0ed0418a5bc416e7b52aa3cb5db9e7062cf563d315",
    "s": 2274787
+  },
+  {
+   "p": "assets/boss2-DtSOBNWr.mp3",
+   "h": "665aa0cfdba0760027568618749bf3b16bfe78ab95cd8dfd3a50d32a3fca8da1",
+   "s": 4383714
+  },
+  {
+   "p": "assets/boss3-DB5jBOmD.mp3",
+   "h": "cb7a063140d4074e8b8dd3f36909cecc54944250152b270cd904e199ac06f2f7",
+   "s": 2468626
+  },
+  {
+   "p": "assets/boss4-ZkN_Te21.mp3",
+   "h": "8c58833c0108fcd25c9f6bfdfdd12f6c70bd294d46cd5833e959a2b4d43f7810",
+   "s": 3852906
+  },
+  {
+   "p": "assets/boss5-tGbZeA4b.mp3",
+   "h": "61d3ac235d158e10723e11f94215970d4575a7895a3afe1c74529b82a5be50a3",
+   "s": 3468384
+  },
+  {
+   "p": "assets/boss6--wM6_hnF.mp3",
+   "h": "90dc346d0d4c594cb4832c242df6fd3c357f73755b4e82f8b191d23072eda861",
+   "s": 4713969
   },
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -585,9 +610,9 @@
    "s": 100521
   },
   {
-   "p": "assets/index-DAA6JkMF.js",
-   "h": "e59705b3ebbfc597c21a16a678d9c875cc3aef51753407831a5f3a3bb289d643",
-   "s": 1027288
+   "p": "assets/index-D7NBdio0.js",
+   "h": "a27f1f0caebfca3f14715cc4499ae951d6a34be6f734dee04002ab608161ab69",
+   "s": 1027765
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -1005,23 +1030,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-B6KVeU6Y.js",
-   "h": "119288d6649a0beeb4b8712d8f76c7aba45df9ae3a4f68e98b020629d2960ca5",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DTsiq7z2.js",
-   "h": "50674124356be1a9e8a06798f927b28529e4bce915390445483618e0768fb356",
+   "p": "assets/web-BumlgJQj.js",
+   "h": "73481b4d3bddcae23f550ded927c6e25b86363b0d149a38cabe9fb19be9d673d",
    "s": 8672
   },
   {
-   "p": "assets/web-wBZnfUEe.js",
-   "h": "cc392c05f52ef5e363da938e3ff59f944604d74e35a343b90d97133681d37aef",
+   "p": "assets/web-CeCp-lrp.js",
+   "h": "a10d214316c1b781ddd48e615cd542129ce36fb40b1f9bbf711ff06d8e6c20f1",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-D_e0CrDC.js",
+   "h": "7f5892cb8070eda136a65208f3a4d01e8658476a496b4117d1cb19717182bdd2",
    "s": 842
   },
   {
    "p": "index.html",
-   "h": "3af3470a95371eb0168899fb6e8f7304c419fddf86e9ca3a0fb37ddfc34aabe5",
+   "h": "acd4d123db5258f63c1abcacb01838e36cd498a35cfd9877d9e1a92a32aa2848",
    "s": 493
   }
  ]
