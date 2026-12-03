@@ -1,8 +1,8 @@
 {
- "version": "0.12.104",
+ "version": "0.12.105",
  "shell": 1,
- "notes": "Mocniejsze orbity, aury i bicze, 5 nowych przedmiotów",
- "date": "2026-12-03T03:23:58.974Z",
+ "notes": "5 nowych zwykłych przedmiotów",
+ "date": "2026-12-03T03:35:24.846Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1225,9 +1225,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BAQDSDtq.js",
-   "h": "a101859330f166ab0072621ee4f86ce86c4096a06e5fcd1972202be461448c1b",
-   "s": 1110857
+   "p": "assets/index-Bv8na3tS.js",
+   "h": "362462609c241ca28e3fb7a95e141e2f0632557575e35590c3f47c7c69cfcc77",
+   "s": 1113832
   },
   {
    "p": "assets/index-CTpjK5CJ.css",
@@ -2720,19 +2720,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BhuRdZKZ.js",
-   "h": "a310bb8232f7353b0016ec955388de3f51558970b4e3dd5ca0bfae39affefe3a",
+   "p": "assets/web-BDg-YhKQ.js",
+   "h": "450bac58d261926fedb1cd69a86ceba0f22976861579e70a77cbcd4cb6482ff7",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-BdvyAx0_.js",
+   "h": "cdf8545e8f93551d4122afff7a06fb1e9a5955073fc64f4443bcd62ec397cff4",
    "s": 842
   },
   {
-   "p": "assets/web-DcetvaDx.js",
-   "h": "98e969108e766c141bb104d49126ea7a792a570b2587917c2966eac3507db9b5",
+   "p": "assets/web-DSuXo6tE.js",
+   "h": "fcf87510f9da178269a91c04b648624ea8aaceef80e9b00a7c3131d5bcbe4346",
    "s": 1245
-  },
-  {
-   "p": "assets/web-DveZD36o.js",
-   "h": "95027a84bb8c6c5e650949eecb7fbfed4f6615ae08fd18ad870c52d171f9a9bb",
-   "s": 8672
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -2761,7 +2761,7 @@
   },
   {
    "p": "index.html",
-   "h": "daeb5dcc53828d18c4c7dd59dcd0c54771e974343a42fd892b5a0c9b86f44477",
+   "h": "bccf873603d54827bc2d571a44d4551577573e2541e2a5e0794dd359029c6411",
    "s": 493
   }
  ]
