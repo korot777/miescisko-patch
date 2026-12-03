@@ -1,8 +1,8 @@
 {
- "version": "0.12.106",
+ "version": "0.12.107",
  "shell": 1,
- "notes": "Bez ryku przy okrążeniu i stampede",
- "date": "2026-12-03T03:56:38.328Z",
+ "notes": "Bez ryku bossa",
+ "date": "2026-12-03T08:29:34.668Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1230,9 +1230,9 @@
    "s": 109370
   },
   {
-   "p": "assets/index-wl-RWumW.js",
-   "h": "3299d37e6d452d1c032fe4f7bece1fa037d5438452813d4d1cae923dadcf10f6",
-   "s": 1113814
+   "p": "assets/index-F9Q-oCwO.js",
+   "h": "80749ad14fe93276d696f7fdfd71141867f9a96d8df85f7752c90e91a4b5db67",
+   "s": 1113398
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -2205,26 +2205,6 @@
    "s": 74052
   },
   {
-   "p": "assets/roar1-BafX5IXl.ogg",
-   "h": "cccb0e84074e83d88fe23ef63b61a88f966f423d5975c9ce98c80ce40df4084e",
-   "s": 17542
-  },
-  {
-   "p": "assets/roar2-C_XYObRI.ogg",
-   "h": "1bff0204482c8fb76acb2728dfc7a78062a840cfbbb786c87322597b498e7d1b",
-   "s": 18137
-  },
-  {
-   "p": "assets/roar3-BgmFvvow.ogg",
-   "h": "2ea665db27b78d3d2f0761ed35a668f35500974ba5804173b2d19a43999bfa78",
-   "s": 19023
-  },
-  {
-   "p": "assets/roar4-DNwLiz-8.ogg",
-   "h": "8a04451883d28514c160f4c7f21f6627e08b8ccc054a0c452da6b97c0b2fada2",
-   "s": 16407
-  },
-  {
    "p": "assets/robert_bark_boss1-BOR6FfXi.ogg",
    "h": "9d5d0c836857523ffa2cf109ab5087177af9547c0d3d365212f351bef821a7f6",
    "s": 63425
@@ -2720,19 +2700,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-Dai67u5C.js",
-   "h": "f9428cc810593db5954ff1bc7bacf164ed50ca842cbfc07b738726fb71561afc",
+   "p": "assets/web-Dj1YsFQq.js",
+   "h": "92b486fb6a259dea43ee5477d209c57cd520db452bbacda5f540087aad7b919a",
    "s": 8672
   },
   {
-   "p": "assets/web-DcRO9aYf.js",
-   "h": "7e358dbd68f183b6ce3cec04996ebb661cab90b8befa624d0d6e83042f90be34",
-   "s": 842
+   "p": "assets/web-DkY-aKAP.js",
+   "h": "29bb94de87c2efa8d7d3ad7ed9fc9219f7d927c302300d6f804f5bdbdb3d8aee",
+   "s": 1245
   },
   {
-   "p": "assets/web-TZUhm0ai.js",
-   "h": "4a016f1e53e28f80df19759f4cb2bf3cf41c2d206fd2d0641b999ea7e7050ba9",
-   "s": 1245
+   "p": "assets/web-ZjJF1XNe.js",
+   "h": "9ac2604bd6e11d45d389a3b38da15f8496358fac74e3b7337bb29af62c5d07d7",
+   "s": 842
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -2761,7 +2741,7 @@
   },
   {
    "p": "index.html",
-   "h": "d286ccd6a43ed735def08bd43c41fb79fc4441b2cec426fd280406de95f89874",
+   "h": "29d01072f9c34ad31ad10f4832a9423e566d43f3279435170a27280e0826e0aa",
    "s": 493
   }
  ]
