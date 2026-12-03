@@ -1,8 +1,8 @@
 {
- "version": "0.12.112",
+ "version": "0.12.113",
  "shell": 1,
- "notes": "Mody żywiołów i 4 nowe przedmioty",
- "date": "2026-12-03T18:48:16.254Z",
+ "notes": "Lektor: poprawiona wymowa",
+ "date": "2026-12-03T20:01:44.837Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1240,14 +1240,14 @@
    "s": 94826
   },
   {
+   "p": "assets/index-COqgm02N.js",
+   "h": "83b9925ca5272e6d87fadcdb17e4da85d36e08b5902f70376942955f19dfa8cc",
+   "s": 1139947
+  },
+  {
    "p": "assets/index-CTpjK5CJ.css",
    "h": "10597ac95f75525b654f7bb3c37eb06c689d398d37e89a10c27efe34f40b839d",
    "s": 109370
-  },
-  {
-   "p": "assets/index-Db6iD4D1.js",
-   "h": "2ba2a8b4bce8aa36cead69f80d7755854e288feca3ad61cef64410d8e52a0820",
-   "s": 1139939
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -1925,14 +1925,14 @@
    "s": 77610
   },
   {
-   "p": "assets/narr_boss4-C-fJNPF-.ogg",
-   "h": "1aac648ce6a0fc554f2171cf8b9a7e7ac58aa456fbbafe75ac3bf53691d61e66",
-   "s": 96046
+   "p": "assets/narr_boss4-BippfCu0.ogg",
+   "h": "67ddd44594638d35973cc1fbad4e29126960db87b0ecc887946a18b1802d39cb",
+   "s": 85508
   },
   {
-   "p": "assets/narr_boss5-77YF-iN4.ogg",
-   "h": "b01490be63012c61368db9656962d8f59467eeec0835a23b3474269d96db0393",
-   "s": 86790
+   "p": "assets/narr_boss5-DEfT0Fu-.ogg",
+   "h": "b1d4b7d429cfdd331a1b052abf0adb7ee2c5b3d9f9c4b05b303fb9e4fe1d2ee3",
+   "s": 104027
   },
   {
    "p": "assets/narr_boss6-BoLwXHAS.ogg",
@@ -1940,14 +1940,14 @@
    "s": 74942
   },
   {
-   "p": "assets/narr_bosskill1-DW9rbXK_.ogg",
-   "h": "45eaa2d6dfb8fa8f90b1c5e0e3d958373c5b5d67963e78ed7d29799af2d91a21",
-   "s": 84427
+   "p": "assets/narr_bosskill1-DE9S0VPd.ogg",
+   "h": "f4a1d629e6a6cd86a0076cb083f6a94749174ca7380fe7f980ce461b5526627a",
+   "s": 98717
   },
   {
-   "p": "assets/narr_bosskill2-BFrN8vQn.ogg",
-   "h": "8edc50a226bc2d8d46d2edd2329c0df23d5811b34df7c61fc74582db4501e5de",
-   "s": 109991
+   "p": "assets/narr_bosskill2-CDnGVEhi.ogg",
+   "h": "5482ed9c5b3f61232228fc5cbf7b7fcb509f5d5a859997926f66c8317be837c9",
+   "s": 84296
   },
   {
    "p": "assets/narr_challenge1-DU8lFS3h.ogg",
@@ -2015,9 +2015,9 @@
    "s": 88569
   },
   {
-   "p": "assets/narr_encircle2-CiTnoCiz.ogg",
-   "h": "eedb91dd3a483c72d59439496943feaf5697264c05796486dd08539dfb05b1e2",
-   "s": 79750
+   "p": "assets/narr_encircle2-DfxV05Qd.ogg",
+   "h": "75c640177489c3e2de142a5492ffc808be81df6616f858bb676664bf5275c8d4",
+   "s": 69348
   },
   {
    "p": "assets/narr_encircle3-B-uFb0Rx.ogg",
@@ -2910,19 +2910,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-AEGPAi3a.js",
-   "h": "4b04b8e2aeef44dc9820bbb901d4502eb85edc23ddc703a301b83e8bb5817017",
-   "s": 1245
+   "p": "assets/web-9547pmVR.js",
+   "h": "160e19b0e722df7e958008bb2e4089254d8d17c39de1e3d6593672ce53d9b2e7",
+   "s": 8672
   },
   {
-   "p": "assets/web-BAmrKemO.js",
-   "h": "0300a33b7229c599d09b4fd8ccd6d542f0a4273434bedd4a563149cc4bec1c79",
+   "p": "assets/web-B_Ex3gVx.js",
+   "h": "33ac24e6800c15241ba7a3e4af297672962def45ee3bcfbfd1f9c3804be5a428",
    "s": 842
   },
   {
-   "p": "assets/web-Cxogojuk.js",
-   "h": "08eb95487146154e815c70563c8aefe81fd2c3bfd48e6d7d1814ab6e98ca46c6",
-   "s": 8672
+   "p": "assets/web-unRLh8Xl.js",
+   "h": "a24c7bf8cad14f2504887644493a95000bac2c7af7875139bfb3564697115bf9",
+   "s": 1245
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -2951,7 +2951,7 @@
   },
   {
    "p": "index.html",
-   "h": "975fc2fcd45452e49d8ea0404e078828d3b26a6f015a7ffc24f05000271ed05d",
+   "h": "6a61ad43c27d7c214a9df29da32815ed4a284bf8c221b936fcc559a431e908ce",
    "s": 493
   }
  ]
