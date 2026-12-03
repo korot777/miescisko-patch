@@ -1,8 +1,8 @@
 {
- "version": "0.12.103",
+ "version": "0.12.104",
  "shell": 1,
- "notes": "Agnieszka z emocjami, kobiecy dźwięk obrażeń",
- "date": "2026-12-03T03:09:17.440Z",
+ "notes": "Mocniejsze orbity, aury i bicze, 5 nowych przedmiotów",
+ "date": "2026-12-03T03:23:58.974Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1225,14 +1225,14 @@
    "s": 94826
   },
   {
+   "p": "assets/index-BAQDSDtq.js",
+   "h": "a101859330f166ab0072621ee4f86ce86c4096a06e5fcd1972202be461448c1b",
+   "s": 1110857
+  },
+  {
    "p": "assets/index-CTpjK5CJ.css",
    "h": "10597ac95f75525b654f7bb3c37eb06c689d398d37e89a10c27efe34f40b839d",
    "s": 109370
-  },
-  {
-   "p": "assets/index-CwWXO5Zc.js",
-   "h": "26c772d4c1efaddc6cd4759e23aa53b213e6cff3e50f65be3788ad947047fd22",
-   "s": 1106050
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -2720,18 +2720,18 @@
    "s": 32989
   },
   {
-   "p": "assets/web-E1SlwpR7.js",
-   "h": "e258bec408d1ca541d4f450e1f3e74118686c392a4468b63e2318ff6dc478ee0",
+   "p": "assets/web-BhuRdZKZ.js",
+   "h": "a310bb8232f7353b0016ec955388de3f51558970b4e3dd5ca0bfae39affefe3a",
    "s": 842
   },
   {
-   "p": "assets/web-ZTehSJGt.js",
-   "h": "b2c99dc2c88c30141df330862ea14a7e302988a5663cb722ff0f00678db322ff",
+   "p": "assets/web-DcetvaDx.js",
+   "h": "98e969108e766c141bb104d49126ea7a792a570b2587917c2966eac3507db9b5",
    "s": 1245
   },
   {
-   "p": "assets/web-rkfQXyaj.js",
-   "h": "3911a5da3069e59bfa2a853042f55324b3d42720e91acbbb931a69fcba3c8ced",
+   "p": "assets/web-DveZD36o.js",
+   "h": "95027a84bb8c6c5e650949eecb7fbfed4f6615ae08fd18ad870c52d171f9a9bb",
    "s": 8672
   },
   {
@@ -2761,7 +2761,7 @@
   },
   {
    "p": "index.html",
-   "h": "90d1e5ffd208d2c6ee8e9388fd6471fd843def253787bd0c0e96e21b564b5ad6",
+   "h": "daeb5dcc53828d18c4c7dd59dcd0c54771e974343a42fd892b5a0c9b86f44477",
    "s": 493
   }
  ]
