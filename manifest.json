@@ -1,8 +1,8 @@
 {
- "version": "0.12.109",
+ "version": "0.12.110",
  "shell": 1,
- "notes": "Ładniejsze animacje postaci",
- "date": "2026-12-03T18:00:26.027Z",
+ "notes": "Zamach przed atakiem bossa",
+ "date": "2026-12-03T18:07:51.767Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1240,9 +1240,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-1bGmcokl.js",
-   "h": "b5beeed9c17cccceb078416cf6899520575f615190be598c8820052182dc31b4",
-   "s": 1120284
+   "p": "assets/index-C14tfwQ4.js",
+   "h": "c75ca0eb238a716de24b2c3dcc2439d68d8328e9d498a5779dd78c6e6ce588d7",
+   "s": 1122943
   },
   {
    "p": "assets/index-CTpjK5CJ.css",
@@ -2770,19 +2770,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BA3jFykD.js",
-   "h": "d3fcecc3aacde37de3ed737468d4fc80a631cc63068861b7002218b0952cd26a",
-   "s": 8672
+   "p": "assets/web-CmRRA5QV.js",
+   "h": "0df449653c07b4b915a180fdddc2f2afa825123a4a30d10bb4f5f471ddb93386",
+   "s": 842
   },
   {
-   "p": "assets/web-BVORmOrs.js",
-   "h": "3b73e17898a489fb190d88f77d5cccc4d94b2df960aa879fed0c5706daad6799",
+   "p": "assets/web-TcfXBFdd.js",
+   "h": "3f2de8fc1d8b189960fd3306c657d1162ab3d2c168d240ad67219b813f4187a2",
    "s": 1245
   },
   {
-   "p": "assets/web-KjcYrYws.js",
-   "h": "df7ee998a12513aaa3f620f4e44dc0402ae2c00cf668da11a688d16f6da1ab7c",
-   "s": 842
+   "p": "assets/web-jBquKOPy.js",
+   "h": "553603546ae5976db7f464ad0222650d75a6a6b2b3df74a369ac4191334a3f8e",
+   "s": 8672
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -2811,7 +2811,7 @@
   },
   {
    "p": "index.html",
-   "h": "5bd827a4add11cbdcc229b6834919fea2bdc7079ef351cf80dbbf0e87cbf57fc",
+   "h": "b4d88ace1a90d1dba57fb57307b9be2e9060be7858963fb032eeedf96e1cc41c",
    "s": 493
   }
  ]
