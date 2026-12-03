@@ -1,8 +1,8 @@
 {
- "version": "0.12.114",
+ "version": "0.12.115",
  "shell": 1,
- "notes": "Nowe głosy: Natalia, Madzia, Patrycja, Agnieszka, Mati",
- "date": "2026-12-03T21:43:57.145Z",
+ "notes": "Nowy głos Karola",
+ "date": "2026-12-03T21:55:11.311Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1240,14 +1240,14 @@
    "s": 94826
   },
   {
+   "p": "assets/index-Bm4K7oRj.js",
+   "h": "876eb9576e6ef5372ef061343213af9ea4bf5708546e4842398b8617ae20dc4d",
+   "s": 1140214
+  },
+  {
    "p": "assets/index-CTpjK5CJ.css",
    "h": "10597ac95f75525b654f7bb3c37eb06c689d398d37e89a10c27efe34f40b839d",
    "s": 109370
-  },
-  {
-   "p": "assets/index-D4g7-DxN.js",
-   "h": "ea711ecf69e0caa5b0e4e0f8936aa47f0d960dcdd2ea708ed673a8c9294db6e9",
-   "s": 1140214
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -1375,69 +1375,69 @@
    "s": 74888
   },
   {
-   "p": "assets/karol_bark_boss1-ddOzCKtG.ogg",
-   "h": "972f18dc253ce157671ba128784cd80dd615b1bd0b25ad5f9b5847b8fb8606f4",
-   "s": 52368
+   "p": "assets/karol_bark_boss1-CZVBnbY-.ogg",
+   "h": "13611834356ae086d136d2535efdfd94e264541ffaa4d56dd417e283c8c3ee4c",
+   "s": 62636
   },
   {
-   "p": "assets/karol_bark_boss2-ZPi4U5A_.ogg",
-   "h": "7943c9895738e383e6625d2112c7326b996a8df643a45c523b70315c867dacdb",
-   "s": 37623
+   "p": "assets/karol_bark_boss2-DsVVTljt.ogg",
+   "h": "38860b434332c5a6bb16cc8a4c1159d15c46796d830aa38dc163ae0e034893fd",
+   "s": 47066
   },
   {
-   "p": "assets/karol_bark_chest1-BlPVO6Gu.ogg",
-   "h": "dc2332f4da5f212abdbe827fea1c8eebf00c8ec9afb06302e9b57d3e3766cead",
-   "s": 38207
+   "p": "assets/karol_bark_chest1-gx-BPXfE.ogg",
+   "h": "dca50a72aad796fbfa79c823df8653cbe62eb04b1af81c2c68cd319974c95fd0",
+   "s": 56614
   },
   {
-   "p": "assets/karol_bark_levelup1-CiccKASf.ogg",
-   "h": "b9feece46751230177385d57af7b5a4bbbe08042c9371a2ed78620e6cbe1f7c6",
-   "s": 53532
+   "p": "assets/karol_bark_levelup1-B3vxGzul.ogg",
+   "h": "e91063f168b1243a476c007e05d51041580ba8b9f872007b39d2b537f2303e86",
+   "s": 54048
   },
   {
-   "p": "assets/karol_bark_levelup2-DOI8ZB9k.ogg",
-   "h": "d6f1d7b335aa5700a125c3e842065ab5b6275bec409cafc1f952310a4ff42e16",
-   "s": 37757
+   "p": "assets/karol_bark_levelup2-DoVngnKq.ogg",
+   "h": "b1e41efdb529e3ff30733641642f205398bd6a8c8ba016aeb1335bc8fd62aef4",
+   "s": 67674
   },
   {
-   "p": "assets/karol_bark_lowhp1-COwAiBWb.ogg",
-   "h": "49810d442de673052f8d0415a7154d536377216340a9b395015c72e4ed4fc9f7",
-   "s": 47520
+   "p": "assets/karol_bark_lowhp1-zvVpjqK-.ogg",
+   "h": "1c2780cf8e95b7bc157829df28fc5e09bf146ef67761cd65e95da0a6ccb8153d",
+   "s": 50874
   },
   {
-   "p": "assets/karol_bark_lowhp2-8xpB3AtL.ogg",
-   "h": "762c6f811c33ed1712d405ef6a42c83ff31b51bfc66745a92279c70ba1898b73",
-   "s": 44904
+   "p": "assets/karol_bark_lowhp2-DSM7LBYQ.ogg",
+   "h": "520f3f478be25b3158c5193c8a45223993faf930cdb3ea9c3e33dd90184d6f86",
+   "s": 86652
   },
   {
-   "p": "assets/karol_bark_streak1-skiZTx1c.ogg",
-   "h": "9cf7e16f4ddcc112bf95c2782ada50543841e22a6dd562b2d35c1d5a74273c7d",
-   "s": 51351
+   "p": "assets/karol_bark_streak1-Cd0OvSF4.ogg",
+   "h": "c1781b462bc853a96519e0462e618d9369a0b361cc944e3df9a4a572cf972eee",
+   "s": 42996
   },
   {
-   "p": "assets/karol_bark_streak2-CK9hMZCT.ogg",
-   "h": "4ed7993474f3309d133444b3a1c560b0c80d2401d5376978cfbf93bf9460132d",
-   "s": 37804
+   "p": "assets/karol_bark_streak2-M5ciq8Rr.ogg",
+   "h": "6794b7ca7c246719201ff8013a80ae23ad6382651b291d9f4a02faba603f900e",
+   "s": 65189
   },
   {
-   "p": "assets/karol_fail-BhcfzV0L.ogg",
-   "h": "9c6d5c5444182c39dba04c2c119fcecf7e672c98191f79de869f692b5d44896d",
-   "s": 64641
+   "p": "assets/karol_fail-PlUyatYU.ogg",
+   "h": "e492bd679da00271b0e6cdf2395e4b6b637cf698a3cff273036acb9245b62758",
+   "s": 107456
   },
   {
-   "p": "assets/karol_greet-BpGLbwG9.ogg",
-   "h": "4910032d956e5897445c4b8ecf19fcd510b77038c26c9113f39105a73526c033",
-   "s": 61724
+   "p": "assets/karol_greet-CN9ZCCpN.ogg",
+   "h": "10e8662a528d37c78255c315763f6aa6ea619fc2b248e246ef25f69c76bfb1b9",
+   "s": 89666
   },
   {
-   "p": "assets/karol_refuse-CX9BnZep.ogg",
-   "h": "0def1931680ad4250400aec9846112a433da0c5c1c6eb60006373f089203e5f5",
-   "s": 37128
+   "p": "assets/karol_refuse-k63rA3DQ.ogg",
+   "h": "02743d7ab1becc7fe8662363080eb1655c24e24538015f09d6c147bfbe5219d1",
+   "s": 63580
   },
   {
-   "p": "assets/karol_win-nkG_7fww.ogg",
-   "h": "bc3a06ac5646df1a2e2943ac51f1ffa497046e230319b9fa06ba6f0172475149",
-   "s": 67493
+   "p": "assets/karol_win-DNKgcJpX.ogg",
+   "h": "b6360e140def9666426fc3178b04addeb3eb1b2a0c03f9eb85ea2be8114a9f28",
+   "s": 86229
   },
   {
    "p": "assets/kasper-DPKXIUOV.mp3",
@@ -2910,19 +2910,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BZLS_ihW.js",
-   "h": "62a773de7ccdad8bd9b3c14cd58ee87d65939202f23f5b50316e322e5d0270ec",
+   "p": "assets/web-CkxmAhoc.js",
+   "h": "0aa0af4c544b8b1cc981f74aaf80a8d93467ec43e153305842abc34c0c457d8a",
+   "s": 842
+  },
+  {
+   "p": "assets/web-DeBavKLp.js",
+   "h": "50e379d66c050bf909dfb04e2e918d89bbac87f31b3f7694b4835cc36167975f",
    "s": 8672
   },
   {
-   "p": "assets/web-By0krtNx.js",
-   "h": "9b7a0e10dde6961a25ed98a71dc106529b4a3e48d3ae908846794dc0a08f1bed",
+   "p": "assets/web-_Bl4VGsq.js",
+   "h": "dd8a6c158bf5e669048911ef11cbb4d8a7c06fd46ca633a0bdc62c1b24c09546",
    "s": 1245
-  },
-  {
-   "p": "assets/web-K3yWGG0a.js",
-   "h": "a11ef19a456e9428af417dcf6533aa9fc77696011661d127fd3f5359eeca8fb5",
-   "s": 842
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -2951,7 +2951,7 @@
   },
   {
    "p": "index.html",
-   "h": "57f4e6dbb78e2844ab0f1f005850fe217fac26042426ac5fc0d9faf550392b6d",
+   "h": "684edafaa98174dbe4d3857d2aa4f524212f8d6478a45b33e3833d8d6028a9ea",
    "s": 493
   }
  ]
