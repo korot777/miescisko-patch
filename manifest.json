@@ -1,9 +1,14 @@
 {
- "version": "0.12.99",
+ "version": "0.12.100",
  "shell": 1,
- "notes": "Nowy dubbing postaci, bossów i Radia Mieścisko oraz czytelniejsza Kolekcja i HUD.",
- "date": "2026-12-03T01:04:28.376Z",
+ "notes": "Czytelniejsze fiszki Kolekcji, ceny, Arsenał i komunikaty HUD",
+ "date": "2026-12-03T01:32:14.436Z",
  "files": [
+  {
+   "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
+   "h": "8b1ea412679c6f827eaad5f20fad7a52fb86ccd577e23e4b3a36754f1b9e4c27",
+   "s": 2895665
+  },
   {
    "p": "assets/adam_bark_boss1-Ru5PlbKG.ogg",
    "h": "a8a1c9c177b0abd7de1c0a71cc95cf6b0af0f6150369e2a241e441d72c31c7df",
@@ -123,11 +128,6 @@
    "p": "assets/agnieszka_win-AqDqijg2.ogg",
    "h": "2b7f16c2a2dc40aa37ace840a4743ebd7791971ab257e5930be9e014cbff06ad",
    "s": 118242
-  },
-  {
-   "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
-   "h": "8b1ea412679c6f827eaad5f20fad7a52fb86ccd577e23e4b3a36754f1b9e4c27",
-   "s": 2895665
   },
   {
    "p": "assets/bitter-latin-ext-wght-normal-BaDBgC7F.woff2",
@@ -1080,14 +1080,14 @@
    "s": 103921
   },
   {
-   "p": "assets/index-BcROnKqm.js",
-   "h": "4cbbd5fee7797f4f7de080724628dd0235531a348f5794fa5ffc1f6096e450f9",
-   "s": 1075006
+   "p": "assets/index-C3VYz3LW.js",
+   "h": "d211a7ccd8a70e3bd77cd6a12a4efc6f8cdec1f8f00de9934a9fb07d7825b8d6",
+   "s": 1075630
   },
   {
-   "p": "assets/index-By2xpTpL.css",
-   "h": "4ff06900ffea4e5a3c6f4aef0d5ab55d4e02b3825e6935f80212729ec5cb92a2",
-   "s": 106745
+   "p": "assets/index-CTpjK5CJ.css",
+   "h": "10597ac95f75525b654f7bb3c37eb06c689d398d37e89a10c27efe34f40b839d",
+   "s": 109370
   },
   {
    "p": "assets/juras_bark_boss1-C3nKbPZP.ogg",
@@ -2510,23 +2510,23 @@
    "s": 3102555
   },
   {
-   "p": "assets/web-Dh_QTQnu.js",
-   "h": "777d7ef14460c99aff47d729d9b12563558b9905cc1233116abb2f36e25f0408",
+   "p": "assets/web-BJuk1Bo2.js",
+   "h": "41f3c901cbf60859ca37fe1e07da7c3e4b0a3b9634a037824e993f150a4fa15f",
    "s": 8672
   },
   {
-   "p": "assets/web-qduT1f6w.js",
-   "h": "b8652e9c0ba8217ef81fbb7501ad4c1d7f18252677d3d7db74a4d8ac3ce46ac3",
+   "p": "assets/web-BxuhFrLn.js",
+   "h": "69d3ef05c9b534f1c55c50c9ce0283f80212bccd7eb1b63b61414c064dc412d7",
    "s": 1245
   },
   {
-   "p": "assets/web-V7CqOWyQ.js",
-   "h": "af0a040005f4bd93ab362b4d593dafcf728dd2b61ebe6634aa195344b7fadb2f",
+   "p": "assets/web-DJsUQx90.js",
+   "h": "120e079f018b9acbf98eb4c0fca32b1afcd3e1811bf5beff84bba177e1ea31f2",
    "s": 842
   },
   {
    "p": "index.html",
-   "h": "70b6e99eb4aa72d9a2b5d24d4c8067d38bcf6a8c7bf658e9fc072c6537ce14f0",
+   "h": "cb382bde47f246944d3cf45d50030dd2258c968d310c15f6b01b356287757116",
    "s": 493
   }
  ]
