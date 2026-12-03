@@ -1,8 +1,8 @@
 {
- "version": "0.12.111",
+ "version": "0.12.112",
  "shell": 1,
- "notes": "Więcej kwestii lektora",
- "date": "2026-12-03T18:44:13.276Z",
+ "notes": "Mody żywiołów i 4 nowe przedmioty",
+ "date": "2026-12-03T18:48:16.254Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1240,14 +1240,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BJ0QKUGi.js",
-   "h": "c6a0aff3ce5c5afc51f725c7f4bda951256f626fb08a9d3390db0323929e9cc0",
-   "s": 1127433
-  },
-  {
    "p": "assets/index-CTpjK5CJ.css",
    "h": "10597ac95f75525b654f7bb3c37eb06c689d398d37e89a10c27efe34f40b839d",
    "s": 109370
+  },
+  {
+   "p": "assets/index-Db6iD4D1.js",
+   "h": "2ba2a8b4bce8aa36cead69f80d7755854e288feca3ad61cef64410d8e52a0820",
+   "s": 1139939
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -2910,19 +2910,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-C6mpkrrQ.js",
-   "h": "8a30cb0b348a5ee96c04960e57850c3dd6fdb9606a1ebf5bec5e025d49f6acb3",
-   "s": 8672
+   "p": "assets/web-AEGPAi3a.js",
+   "h": "4b04b8e2aeef44dc9820bbb901d4502eb85edc23ddc703a301b83e8bb5817017",
+   "s": 1245
   },
   {
-   "p": "assets/web-DfFzIeER.js",
-   "h": "cafa6537d9615f2c09467ef5bbb096442e61561991d8da4701ab077ef8821d1c",
+   "p": "assets/web-BAmrKemO.js",
+   "h": "0300a33b7229c599d09b4fd8ccd6d542f0a4273434bedd4a563149cc4bec1c79",
    "s": 842
   },
   {
-   "p": "assets/web-M5atvVgk.js",
-   "h": "31fd5e8da18ba86d3ea38daee31b1b0697d399bca5dc3546288b8e1e436a9b7c",
-   "s": 1245
+   "p": "assets/web-Cxogojuk.js",
+   "h": "08eb95487146154e815c70563c8aefe81fd2c3bfd48e6d7d1814ab6e98ca46c6",
+   "s": 8672
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -2951,7 +2951,7 @@
   },
   {
    "p": "index.html",
-   "h": "17e1bb4dbe64a0366296d8467256145fb442eacf0576ffb8058df8dab1cb733c",
+   "h": "975fc2fcd45452e49d8ea0404e078828d3b26a6f015a7ffc24f05000271ed05d",
    "s": 493
   }
  ]
