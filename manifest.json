@@ -1,8 +1,8 @@
 {
- "version": "0.12.117",
+ "version": "0.12.118",
  "shell": 1,
- "notes": "Większe drzwi, ołtarz klątw i kapliczka",
- "date": "2026-12-04T00:41:06.825Z",
+ "notes": "Nowa Studnia Życzeń, droższa",
+ "date": "2026-12-04T00:47:22.325Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1240,9 +1240,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BtPvlKEu.js",
-   "h": "64ff510e0db041b37aa9a40f8eb063919fd234c4f347b0aa12df2eeebbd53186",
-   "s": 1142701
+   "p": "assets/index-Bxgjs87q.js",
+   "h": "ed310dffe615a7217e07d8f57797364c77610e8adeff835eb5ed7571a05692dc",
+   "s": 1142825
   },
   {
    "p": "assets/index-CTpjK5CJ.css",
@@ -1668,6 +1668,11 @@
    "p": "assets/lm_sekret-C8BYem-l.png",
    "h": "859a0c03a55ae40bdd7afae55650524794c53f0ef65f76746db4d35b92dabdde",
    "s": 76312
+  },
+  {
+   "p": "assets/lm_studnia-Cp_YmEth.png",
+   "h": "b950c587336c504af56c84d0fbd031b3fd3c78b06ba703c92d015ec4ea3e638a",
+   "s": 85464
   },
   {
    "p": "assets/madzia_bark_boss1-BNHjqjGL.ogg",
@@ -2960,19 +2965,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BqAuPyE8.js",
-   "h": "642e52a169d8b8b1ca5f618fd5fa7ca8fef29f92a07f95c19f8097fb2de98cd2",
+   "p": "assets/web-CJMDXMrU.js",
+   "h": "50a6a34c6a008d649c808419418c6c4d4171bee82155123076739f78434cdc42",
    "s": 842
   },
   {
-   "p": "assets/web-CUnNySQc.js",
-   "h": "2b50db18e8fded17389a4f73f95e6640c814264e3215ebeb7042c735ed20b28b",
-   "s": 1245
+   "p": "assets/web-CUxNKzGi.js",
+   "h": "dbdfd99bee3f889c6ef1fe0b77285e6e16aa0fdab900900d2ab49d860853056d",
+   "s": 8672
   },
   {
-   "p": "assets/web-O4CO6vQO.js",
-   "h": "256fdb4373ce4ce109beb736689b47bf8955ce65c8da6e3145270a6a9ee0d088",
-   "s": 8672
+   "p": "assets/web-DVlon98Z.js",
+   "h": "1cc36b4ca9c1c7fdfc9fa7181bc94e9f6589249a8214e6fce7e6f90cf1f8c994",
+   "s": 1245
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -3001,7 +3006,7 @@
   },
   {
    "p": "index.html",
-   "h": "4178a6194fbc01710659a7fe5acf6c64117388b3ba4f080c5b5eaa5abbc38baf",
+   "h": "a99b13f16400ca4072a84d67e3b3122ad7bb0182bd21a4102769c487870f96f3",
    "s": 493
   }
  ]
