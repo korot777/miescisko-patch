@@ -1,8 +1,8 @@
 {
- "version": "0.12.118",
+ "version": "0.12.119",
  "shell": 1,
- "notes": "Nowa Studnia Życzeń, droższa",
- "date": "2026-12-04T00:47:22.325Z",
+ "notes": "Mniejsze komunikaty na ekranie",
+ "date": "2026-12-04T11:11:37.178Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1240,9 +1240,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-Bxgjs87q.js",
-   "h": "ed310dffe615a7217e07d8f57797364c77610e8adeff835eb5ed7571a05692dc",
-   "s": 1142825
+   "p": "assets/index-CEUaDfJZ.js",
+   "h": "863a7446494bef8fd59237f1e30dac5cb77413d93ff4dcff67636b4a9bb26420",
+   "s": 1143783
   },
   {
    "p": "assets/index-CTpjK5CJ.css",
@@ -2965,19 +2965,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-CJMDXMrU.js",
-   "h": "50a6a34c6a008d649c808419418c6c4d4171bee82155123076739f78434cdc42",
-   "s": 842
+   "p": "assets/web-BBFy4Mjz.js",
+   "h": "25fe91ed9eed47726ef73df2a753e4e1cd67bdc73ece840781bda3e44117b079",
+   "s": 1245
   },
   {
-   "p": "assets/web-CUxNKzGi.js",
-   "h": "dbdfd99bee3f889c6ef1fe0b77285e6e16aa0fdab900900d2ab49d860853056d",
+   "p": "assets/web-CUcF9dRx.js",
+   "h": "b7e66f3a5acc182070d6947abb8e1b523c71c70de35bab487434abb76c7e01b4",
    "s": 8672
   },
   {
-   "p": "assets/web-DVlon98Z.js",
-   "h": "1cc36b4ca9c1c7fdfc9fa7181bc94e9f6589249a8214e6fce7e6f90cf1f8c994",
-   "s": 1245
+   "p": "assets/web-D0pMO8p4.js",
+   "h": "71e747ef584c60c16877b298f072e1690007edcb4294dcf9d2e961d354771ab8",
+   "s": 842
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -3006,7 +3006,7 @@
   },
   {
    "p": "index.html",
-   "h": "a99b13f16400ca4072a84d67e3b3122ad7bb0182bd21a4102769c487870f96f3",
+   "h": "5a774d4056307f10cd88d1edeab376ca10b479e7220ef3721fc6f78f4007f25a",
    "s": 493
   }
  ]
