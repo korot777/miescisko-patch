@@ -1,8 +1,8 @@
 {
- "version": "0.12.116",
+ "version": "0.12.117",
  "shell": 1,
- "notes": "Nowe grafiki obiektów na mapie, obiekty nie nachodzą na siebie",
- "date": "2026-12-04T00:39:11.105Z",
+ "notes": "Większe drzwi, ołtarz klątw i kapliczka",
+ "date": "2026-12-04T00:41:06.825Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1240,14 +1240,14 @@
    "s": 94826
   },
   {
+   "p": "assets/index-BtPvlKEu.js",
+   "h": "64ff510e0db041b37aa9a40f8eb063919fd234c4f347b0aa12df2eeebbd53186",
+   "s": 1142701
+  },
+  {
    "p": "assets/index-CTpjK5CJ.css",
    "h": "10597ac95f75525b654f7bb3c37eb06c689d398d37e89a10c27efe34f40b839d",
    "s": 109370
-  },
-  {
-   "p": "assets/index-DGfGjJqv.js",
-   "h": "8fb9d5e47b6bf549d9ec2e77c115fb4e875aab5db2ec6e2b67c0850f3fa2be71",
-   "s": 1142700
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -2960,18 +2960,18 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BVkTHhfz.js",
-   "h": "11db4776a213b995850b490f62f3a05a9e6c6ff2ee3a8acac4f56228c2b42c4b",
+   "p": "assets/web-BqAuPyE8.js",
+   "h": "642e52a169d8b8b1ca5f618fd5fa7ca8fef29f92a07f95c19f8097fb2de98cd2",
    "s": 842
   },
   {
-   "p": "assets/web-Bgag4aZm.js",
-   "h": "78e60255dab5c000c8bd6789a76dfbd33041a2b12becdaeed9d2eae18b4452fe",
+   "p": "assets/web-CUnNySQc.js",
+   "h": "2b50db18e8fded17389a4f73f95e6640c814264e3215ebeb7042c735ed20b28b",
    "s": 1245
   },
   {
-   "p": "assets/web-CYMumHom.js",
-   "h": "1a7c1facadcc3a8c571f1f4d90985087f6b8b2b280fbc33c2526dea01cf00bec",
+   "p": "assets/web-O4CO6vQO.js",
+   "h": "256fdb4373ce4ce109beb736689b47bf8955ce65c8da6e3145270a6a9ee0d088",
    "s": 8672
   },
   {
@@ -3001,7 +3001,7 @@
   },
   {
    "p": "index.html",
-   "h": "4bd0e0db59c279f38f49d15d0c1e3e177bc70011442c08a1d081f3a7eee90319",
+   "h": "4178a6194fbc01710659a7fe5acf6c64117388b3ba4f080c5b5eaa5abbc38baf",
    "s": 493
   }
  ]
