@@ -1,8 +1,8 @@
 {
- "version": "0.12.115",
+ "version": "0.12.116",
  "shell": 1,
- "notes": "Nowy głos Karola",
- "date": "2026-12-03T21:55:11.311Z",
+ "notes": "Nowe grafiki obiektów na mapie, obiekty nie nachodzą na siebie",
+ "date": "2026-12-04T00:39:11.105Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1240,14 +1240,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-Bm4K7oRj.js",
-   "h": "876eb9576e6ef5372ef061343213af9ea4bf5708546e4842398b8617ae20dc4d",
-   "s": 1140214
-  },
-  {
    "p": "assets/index-CTpjK5CJ.css",
    "h": "10597ac95f75525b654f7bb3c37eb06c689d398d37e89a10c27efe34f40b839d",
    "s": 109370
+  },
+  {
+   "p": "assets/index-DGfGjJqv.js",
+   "h": "8fb9d5e47b6bf549d9ec2e77c115fb4e875aab5db2ec6e2b67c0850f3fa2be71",
+   "s": 1142700
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -1633,6 +1633,41 @@
    "p": "assets/levelup-LNu_yWFU.ogg",
    "h": "c77d6ff18395a0110aa1d3aa1098de0d538a660f3a959a995db0af4de9fb9c7e",
    "s": 16274
+  },
+  {
+   "p": "assets/lm_automat-BVust7oc.png",
+   "h": "3a17250cfee86b6851efd61a70cae48370ba52695bfd88d2fe88601450336afd",
+   "s": 54992
+  },
+  {
+   "p": "assets/lm_challenge-Ba7JYPX_.png",
+   "h": "61249abbfb81f2164deba213212121057b0eb0562f87bad7a2d9120f5c7d4f71",
+   "s": 81825
+  },
+  {
+   "p": "assets/lm_kapliczka-DIgD6zJX.png",
+   "h": "6ace21d94d2d67bf9ac6a4fa5c818e1091cd786c03bd5fa127f079caef81df1e",
+   "s": 49929
+  },
+  {
+   "p": "assets/lm_klatwa-BIxLX6vF.png",
+   "h": "7101051d1b5dfc226550861bd797e4bd8ed454cf904746df4ebcb2b93687dd2d",
+   "s": 73263
+  },
+  {
+   "p": "assets/lm_kupiec-Nh8cBWTV.png",
+   "h": "59fcca4aa2df68f1079dc140dacbcd4db6291250acec476854d4b6d951314f0c",
+   "s": 91697
+  },
+  {
+   "p": "assets/lm_oltarz-CBC0W_uW.png",
+   "h": "79b703df5245cc6b256e40836187be3e808c56e4fc30d59872fdaa3b64d30e71",
+   "s": 83117
+  },
+  {
+   "p": "assets/lm_sekret-C8BYem-l.png",
+   "h": "859a0c03a55ae40bdd7afae55650524794c53f0ef65f76746db4d35b92dabdde",
+   "s": 76312
   },
   {
    "p": "assets/madzia_bark_boss1-BNHjqjGL.ogg",
@@ -2350,6 +2385,16 @@
    "s": 73313
   },
   {
+   "p": "assets/pickup_chest-CXPoazeE.png",
+   "h": "a388d00743735a860b58c1e7f9143d5887ae15543b813be007350123aa4d71f8",
+   "s": 45463
+  },
+  {
+   "p": "assets/pickup_chest_evo-CfhmCF4y.png",
+   "h": "d6d445482df2983c7563bc2581c0fd05fe347c621f1774a13a91ef5b2697c257",
+   "s": 62863
+  },
+  {
    "p": "assets/potas_bark_boss1-ugFcZbAI.ogg",
    "h": "91a85df93220e3724582e6538559f11924fec1b1eb7aae2a91d57dff849e3d75",
    "s": 46647
@@ -2900,6 +2945,11 @@
    "s": 4988
   },
   {
+   "p": "assets/treasure_pedestal-DNQ7RVNn.png",
+   "h": "886c180804af36d865fad7209f5f3d02e8c05a1211acc4b1578c481adf4c4ea7",
+   "s": 35082
+  },
+  {
    "p": "assets/true_adversity-C_CBTgfY.mp3",
    "h": "bef58923d30b870fa0167832645ea874dc21134ec2c7d81328e46446b780ca1f",
    "s": 3102555
@@ -2910,19 +2960,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-CkxmAhoc.js",
-   "h": "0aa0af4c544b8b1cc981f74aaf80a8d93467ec43e153305842abc34c0c457d8a",
+   "p": "assets/web-BVkTHhfz.js",
+   "h": "11db4776a213b995850b490f62f3a05a9e6c6ff2ee3a8acac4f56228c2b42c4b",
    "s": 842
   },
   {
-   "p": "assets/web-DeBavKLp.js",
-   "h": "50e379d66c050bf909dfb04e2e918d89bbac87f31b3f7694b4835cc36167975f",
-   "s": 8672
+   "p": "assets/web-Bgag4aZm.js",
+   "h": "78e60255dab5c000c8bd6789a76dfbd33041a2b12becdaeed9d2eae18b4452fe",
+   "s": 1245
   },
   {
-   "p": "assets/web-_Bl4VGsq.js",
-   "h": "dd8a6c158bf5e669048911ef11cbb4d8a7c06fd46ca633a0bdc62c1b24c09546",
-   "s": 1245
+   "p": "assets/web-CYMumHom.js",
+   "h": "1a7c1facadcc3a8c571f1f4d90985087f6b8b2b280fbc33c2526dea01cf00bec",
+   "s": 8672
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -2951,7 +3001,7 @@
   },
   {
    "p": "index.html",
-   "h": "684edafaa98174dbe4d3857d2aa4f524212f8d6478a45b33e3833d8d6028a9ea",
+   "h": "4bd0e0db59c279f38f49d15d0c1e3e177bc70011442c08a1d081f3a7eee90319",
    "s": 493
   }
  ]
