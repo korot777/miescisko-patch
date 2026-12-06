@@ -1,8 +1,8 @@
 {
- "version": "0.12.128",
+ "version": "0.12.129",
  "shell": 1,
- "notes": "0.12.128 — nocna oprawa wszystkich map",
- "date": "2026-12-06T22:48:51.158Z",
+ "notes": "0.12.129 — bez jezior w środku miast",
+ "date": "2026-12-06T22:55:28.818Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1260,9 +1260,9 @@
    "s": 136363
   },
   {
-   "p": "assets/index-C85GwN11.js",
-   "h": "9b23e2c413b95f12c5688e3f5824322fc38183de24e90ead1d854cd85794e6f4",
-   "s": 1236695
+   "p": "assets/index-L_me431O.js",
+   "h": "2f6a3e190b87c5999696ce3edc4dd64bdc934811f194846014424c4f403067d1",
+   "s": 1236939
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3005,18 +3005,18 @@
    "s": 32989
   },
   {
-   "p": "assets/web-1Ol6Xf6C.js",
-   "h": "03394d8a4b8eee17a6469b820443cc36cb85ef6fe7d45681a62436d8a44ae2bb",
+   "p": "assets/web-B9VpycX_.js",
+   "h": "8e7c6118b00ef8f84aedd18ddc4c72a7b50e6f2fec4a35f5c7fe38b9a4bf325c",
    "s": 842
   },
   {
-   "p": "assets/web-Ct4yHk1F.js",
-   "h": "0035ff1ba7391b02c9ca02db96a2ac552e763cce2921c893db625ccf698bc7f3",
+   "p": "assets/web-C0leMlQd.js",
+   "h": "060b18f1804bd4cc58f57787b7739a3119b933d0d03b54db34030af9919e7e3d",
    "s": 8672
   },
   {
-   "p": "assets/web-_juszL_J.js",
-   "h": "129153959ccb0d87a72783b54237a942c4da1638ebec0cecf8ab94644ff73ab0",
+   "p": "assets/web-DLw1_atf.js",
+   "h": "fd85d41250aa52ba71dd89bb94b2e6d1bbde63014791fb72c0f1f6306d45c336",
    "s": 1245
   },
   {
@@ -3046,7 +3046,7 @@
   },
   {
    "p": "index.html",
-   "h": "008e345c80a3b82e339b93169e0738b11994caf76749920278973bf05bed4a17",
+   "h": "63828bf69702ad5fbb35e05fef500fb69b740e453a732b4240bcc5e4a2c16634",
    "s": 493
   }
  ]
