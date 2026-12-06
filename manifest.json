@@ -1,8 +1,8 @@
 {
- "version": "0.12.123",
+ "version": "0.12.124",
  "shell": 1,
- "notes": "0.12.123 — pakiet graficzny 3 (pobocza dróg, ścieżki, nowe ikony)",
- "date": "2026-12-06T18:36:27.186Z",
+ "notes": "0.12.124 — limit FPS w Opcjach + płynność (pakiet V4)",
+ "date": "2026-12-06T19:09:24.933Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1255,9 +1255,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-C3S-1I1U.js",
-   "h": "0483ecb3d96a40df5a03ac8ae86105e61a046e88faa15318c8bd22fe98a7dbf9",
-   "s": 1170109
+   "p": "assets/index-Dr4bfGtT.js",
+   "h": "0676ec8c9f3d78ca44b5a23718fe85cc0240fc3f15f7bae640108e40c2224023",
+   "s": 1174054
   },
   {
    "p": "assets/index-oFzgvvF2.css",
@@ -2995,19 +2995,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BU_84cnC.js",
-   "h": "1b681cca957177adb622bfbc6efc7ceee345f36fa6b9fc011e6defb4aace9b0b",
+   "p": "assets/web-BasFzYNG.js",
+   "h": "bb988f4021c20b03d1e3fb3a09e56f91cb47a446d35e9ee412bfb59ce3c5e913",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-CLOC8C9t.js",
+   "h": "5231094b0d9d64062780ddde99f570d647753a03181a6b3a922690851e6913c4",
    "s": 8672
   },
   {
-   "p": "assets/web-CV6J49mQ.js",
-   "h": "6212ef91027bc1da8de1eef2d4d4add714325b86b461ce862a007da273c0c4bf",
+   "p": "assets/web-DtMnqRYl.js",
+   "h": "cf77a5cea894077f88754afb2f6b26e8c5b61b4466efc0e937bbff3df8738b19",
    "s": 842
-  },
-  {
-   "p": "assets/web-DHBI02jh.js",
-   "h": "f19e4bef1b7b10f93fa024641d14c91a0e10b64bf6e9d4a9870881bac6e0b8b8",
-   "s": 1245
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -3036,7 +3036,7 @@
   },
   {
    "p": "index.html",
-   "h": "b5a67ac05f2e0b45aa58719d5d288bb4485532848b89eb3b4ec7b4809fc399e3",
+   "h": "2ef7873adb590f548b12208a271b7a1206b8cd6e05d27c6df5b7097cb797a8b7",
    "s": 493
   }
  ]
