@@ -1,8 +1,8 @@
 {
- "version": "0.12.129",
+ "version": "0.12.130",
  "shell": 1,
- "notes": "0.12.129 — bez jezior w środku miast",
- "date": "2026-12-06T22:55:28.818Z",
+ "notes": "0.12.130 — jednolite nocne podłoże w miastach",
+ "date": "2026-12-06T23:34:11.024Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1255,14 +1255,14 @@
    "s": 94826
   },
   {
+   "p": "assets/index-9a2DU94P.js",
+   "h": "ab0d1e6ff75ddbd1dd3d1ea58e9fe26c1094938c02c38eba4aa3da842978820a",
+   "s": 1237141
+  },
+  {
    "p": "assets/index-BgqE7hzx.css",
    "h": "88cefcd56e3b05e7d5d84af8a549760c6c8e08226893d7545f3e71322e616dfd",
    "s": 136363
-  },
-  {
-   "p": "assets/index-L_me431O.js",
-   "h": "2f6a3e190b87c5999696ce3edc4dd64bdc934811f194846014424c4f403067d1",
-   "s": 1236939
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3005,19 +3005,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-B9VpycX_.js",
-   "h": "8e7c6118b00ef8f84aedd18ddc4c72a7b50e6f2fec4a35f5c7fe38b9a4bf325c",
+   "p": "assets/web-8wmR2DWy.js",
+   "h": "02fee2c77036d0e8823a7fdc060b1e34574fb1307d87ffa994c8e58d08344f2c",
    "s": 842
   },
   {
-   "p": "assets/web-C0leMlQd.js",
-   "h": "060b18f1804bd4cc58f57787b7739a3119b933d0d03b54db34030af9919e7e3d",
-   "s": 8672
+   "p": "assets/web-B6dKcOiN.js",
+   "h": "3120b50244d5016d31b4f68829f4f708761730dda28288867fa6a93a7eb431de",
+   "s": 1245
   },
   {
-   "p": "assets/web-DLw1_atf.js",
-   "h": "fd85d41250aa52ba71dd89bb94b2e6d1bbde63014791fb72c0f1f6306d45c336",
-   "s": 1245
+   "p": "assets/web-DFqsdm5a.js",
+   "h": "15ed6a42a99b7a6df767ab80adb531f82d1cd4e63e94cb0d4275b1222fd24772",
+   "s": 8672
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -3046,7 +3046,7 @@
   },
   {
    "p": "index.html",
-   "h": "63828bf69702ad5fbb35e05fef500fb69b740e453a732b4240bcc5e4a2c16634",
+   "h": "bdd4a9130d76f81738faf40c112dbd8f529e7200426f40deb5e42f293f5bb86f",
    "s": 493
   }
  ]
