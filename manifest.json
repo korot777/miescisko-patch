@@ -1,8 +1,8 @@
 {
- "version": "0.12.130",
+ "version": "0.12.131",
  "shell": 1,
- "notes": "0.12.130 — jednolite nocne podłoże w miastach",
- "date": "2026-12-06T23:34:11.024Z",
+ "notes": "0.12.131 — ziemne drogi w Khorinis i Archolos",
+ "date": "2026-12-06T23:38:19.737Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1255,14 +1255,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-9a2DU94P.js",
-   "h": "ab0d1e6ff75ddbd1dd3d1ea58e9fe26c1094938c02c38eba4aa3da842978820a",
-   "s": 1237141
-  },
-  {
    "p": "assets/index-BgqE7hzx.css",
    "h": "88cefcd56e3b05e7d5d84af8a549760c6c8e08226893d7545f3e71322e616dfd",
    "s": 136363
+  },
+  {
+   "p": "assets/index-COCzr8qp.js",
+   "h": "bcf6d26cd02506f14d07c346abe5edd11c51afad6ab802f0540d41dc00a9ce3c",
+   "s": 1237157
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3005,19 +3005,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-8wmR2DWy.js",
-   "h": "02fee2c77036d0e8823a7fdc060b1e34574fb1307d87ffa994c8e58d08344f2c",
-   "s": 842
-  },
-  {
-   "p": "assets/web-B6dKcOiN.js",
-   "h": "3120b50244d5016d31b4f68829f4f708761730dda28288867fa6a93a7eb431de",
+   "p": "assets/web-C5E3F8d-.js",
+   "h": "0f4b7da13a5f1f5b6b4fdf714eef4dd4786d540365cddee0608ca402eeee7f82",
    "s": 1245
   },
   {
-   "p": "assets/web-DFqsdm5a.js",
-   "h": "15ed6a42a99b7a6df767ab80adb531f82d1cd4e63e94cb0d4275b1222fd24772",
+   "p": "assets/web-Dff2HHsG.js",
+   "h": "4295b582e4323d592bc4b99ed34681f4dcdca983bc9db13d936f9e9f603f5a3e",
    "s": 8672
+  },
+  {
+   "p": "assets/web-avLNxaPR.js",
+   "h": "8ddd2071794d8acf1b62c421d26e61bc490d6aad12a909b4dbccfcba9c55666d",
+   "s": 842
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -3046,7 +3046,7 @@
   },
   {
    "p": "index.html",
-   "h": "bdd4a9130d76f81738faf40c112dbd8f529e7200426f40deb5e42f293f5bb86f",
+   "h": "fc07aa76f54ff70e90e71943ddfd878be9c229fb4959ed81e5d5071ed62f78bc",
    "s": 493
   }
  ]
