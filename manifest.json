@@ -1,8 +1,8 @@
 {
- "version": "0.12.121",
+ "version": "0.12.122",
  "shell": 1,
- "notes": "0.12.121 — buff Kałacha, Zraszacza i łańcuchów na bossie",
- "date": "2026-12-06T16:31:41.826Z",
+ "notes": "0.12.122 — pakiet graficzny 2 (skrzynie, nagrody, porty, dworce, latarnia)",
+ "date": "2026-12-06T18:15:00.169Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -593,6 +593,21 @@
    "p": "assets/death-Bb9OQA-1.ogg",
    "h": "f4dc51803438dd5e57b9badbe0a66355fc9e7a2817a1f9502ffbb2872c7043eb",
    "s": 17842
+  },
+  {
+   "p": "assets/decor_port_rope-CmwY-i_n.png",
+   "h": "b2a683e36836fc36a4f82d8f13bbe06096ba7815f17979cfe781ae222a9e874d",
+   "s": 61454
+  },
+  {
+   "p": "assets/decor_port_wet_planks-CI0m5Xup.png",
+   "h": "120ff61d103d5b2d1a86d16b10f608c12f357684058ec93f6452b2f571b9ed62",
+   "s": 264433
+  },
+  {
+   "p": "assets/decor_station_wet_cobbles-BN3lLdV8.png",
+   "h": "292df405aa5c6d929cb2c0ffe4af286497f94d0ae1e6a64562190c5cea236593",
+   "s": 247349
   },
   {
    "p": "assets/dossier-leather-B73Yfxh0.jpg",
@@ -1240,14 +1255,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CTpjK5CJ.css",
-   "h": "10597ac95f75525b654f7bb3c37eb06c689d398d37e89a10c27efe34f40b839d",
-   "s": 109370
+   "p": "assets/index-BzA6W1rC.js",
+   "h": "47fd3a9f9cd5c3593a97a557329c41bbcf488164e37fbc220a7d3dbc696523e5",
+   "s": 1157721
   },
   {
-   "p": "assets/index-D2tSPj68.js",
-   "h": "612262212b3b54f469dc2a8ee8e91dd9544e1438307e75d4b9d788621a0558c1",
-   "s": 1144086
+   "p": "assets/index-oFzgvvF2.css",
+   "h": "6a94b66be67affe97c5e9eb32833b4923ab20ba9808390d1d338f5dc8c8c65ae",
+   "s": 114559
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -1673,6 +1688,16 @@
    "p": "assets/lm_spot_zamek-CR2Mq93p.png",
    "h": "2ec2e7c371c8a1f3ed933124ba062ecdf4a3605d1731f7520b2496bf294fb990",
    "s": 69551
+  },
+  {
+   "p": "assets/lm_spot_zamek_ajar-Be5e4JaQ.png",
+   "h": "beb234c72c7ecf7ad879bad30ede710248c562b9bcc42754b5863e5513671172",
+   "s": 71371
+  },
+  {
+   "p": "assets/lm_spot_zamek_open-CgBqDd4l.png",
+   "h": "92f2fd14cb1ee2edfd2bf1c7955bf7ba456f818000c641c6708daa832b76e11a",
+   "s": 72538
   },
   {
    "p": "assets/lm_studnia-Cp_YmEth.png",
@@ -2970,18 +2995,18 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BDN2IaS2.js",
-   "h": "e7c999f801711f1530bb0ca31abb8d2fc154bb464295b96738b2328755237743",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DP2PldfA.js",
-   "h": "808eef1cb85011dd9d58ebbf7c5bf99bf66ecc480dad2e8ca59a00ed01958a3e",
+   "p": "assets/web-CWwECmmN.js",
+   "h": "bbff13adad17c61d317a74b7c59c624bcda7b14590d538aaada8eb870dc600d3",
    "s": 8672
   },
   {
-   "p": "assets/web-DPECpVRz.js",
-   "h": "3c83e6a040966e3180935edb7673061e72c409879fb8bcba0141904b9b4b9836",
+   "p": "assets/web-dvyfUMcT.js",
+   "h": "178a99dbaa19e9ed7d223cfa213b004b60cf2a6cd60057288ddb02b6b636d6f2",
+   "s": 842
+  },
+  {
+   "p": "assets/web-wM8aO2qm.js",
+   "h": "5cd95d61d40daf236e9b5e7e1281ba3fba04534416ed0452d80d9d264d7c1507",
    "s": 1245
   },
   {
@@ -3011,7 +3036,7 @@
   },
   {
    "p": "index.html",
-   "h": "950a98b38c672274e45cd4ee2da993312cd1f6f2dc9b623a6e610587cd3fdfe4",
+   "h": "f580b756915043b5ad029a169d84c6ed893214a62f36e951c36a4e1ac4bc65af",
    "s": 493
   }
  ]
