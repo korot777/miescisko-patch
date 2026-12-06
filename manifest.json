@@ -1,8 +1,8 @@
 {
- "version": "0.12.125",
+ "version": "0.12.126",
  "shell": 1,
- "notes": "0.12.125 — lektor: poprawna wymowa „ch” i „ó”",
- "date": "2026-12-06T19:56:26.831Z",
+ "notes": "0.12.126 — paski HP wszystkich bossów + nowy wybór augmentu",
+ "date": "2026-12-06T20:56:53.619Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1255,14 +1255,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BCoSb7Dk.js",
-   "h": "74c7eba07c5209ebd666765f2e1533bc5e711f269d170fa983ee50b36926de28",
-   "s": 1174054
+   "p": "assets/index-BSFit1DF.js",
+   "h": "3835aa5788844c7fecbc80799537f6bdf330e149b48c188ed1c582aab665ed9e",
+   "s": 1189610
   },
   {
-   "p": "assets/index-oFzgvvF2.css",
-   "h": "6a94b66be67affe97c5e9eb32833b4923ab20ba9808390d1d338f5dc8c8c65ae",
-   "s": 114559
+   "p": "assets/index-CrLJ66qw.css",
+   "h": "2310f04b7c334e2021f66c884d685603ce52ba56920a57b5660d22097a3d350d",
+   "s": 123444
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -2995,18 +2995,18 @@
    "s": 32989
   },
   {
-   "p": "assets/web-Chxu9GEr.js",
-   "h": "a72b6e259ae053cd4f96caab10b5246f2f519a21c68c5113cb6d134668150499",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DprwcWj3.js",
-   "h": "18683d1bcbbcd9b486b6a175d9638a7ee9326c001650ee0ad499f964c45d06ec",
+   "p": "assets/web-C2rGmrxL.js",
+   "h": "645c15d2f0f8d2e0cced2b09be45459f6de2c0a960db4323d2a3ddb2cfd118f2",
    "s": 842
   },
   {
-   "p": "assets/web-uK0qkZgq.js",
-   "h": "04dfed9b16eeddf5ee8510843b9ede318d2d617f0750c454e9cda8801dc2185a",
+   "p": "assets/web-CTx9kXej.js",
+   "h": "cc35c0f43e5fd09abfee3ed2d24fa2912eb22fc815155ff180a4e3d310a3b8aa",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-DwIcY0MO.js",
+   "h": "73d58fdf26287ad9f6b68c4ee3463dea557f0574aad20732ed7857bc9e12fff7",
    "s": 1245
   },
   {
@@ -3036,7 +3036,7 @@
   },
   {
    "p": "index.html",
-   "h": "c3da19587b28d7afa99aefd1562d80c7007a4ee1787452d5ff39db532696e703",
+   "h": "f09245c73abd722b8598448b868036d81e257ef4fd8068c515f25e059eb72261",
    "s": 493
   }
  ]
