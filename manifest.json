@@ -1,8 +1,8 @@
 {
- "version": "0.12.127",
+ "version": "0.12.128",
  "shell": 1,
- "notes": "0.12.127 — Kronika runa, przypięta kombinacja, ilustracje Kart Losu",
- "date": "2026-12-06T22:16:01.668Z",
+ "notes": "0.12.128 — nocna oprawa wszystkich map",
+ "date": "2026-12-06T22:48:51.158Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1260,9 +1260,9 @@
    "s": 136363
   },
   {
-   "p": "assets/index-CbFSA1To.js",
-   "h": "a64f51ebf77bc9dab25bbb5c11650f9d01a238729f278a5164e22570ae44986f",
-   "s": 1227438
+   "p": "assets/index-C85GwN11.js",
+   "h": "9b23e2c413b95f12c5688e3f5824322fc38183de24e90ead1d854cd85794e6f4",
+   "s": 1236695
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -1668,6 +1668,11 @@
    "p": "assets/lm_klatwa-BIxLX6vF.png",
    "h": "7101051d1b5dfc226550861bd797e4bd8ed454cf904746df4ebcb2b93687dd2d",
    "s": 73263
+  },
+  {
+   "p": "assets/lm_kosciol_night-DctOPI3F.png",
+   "h": "f011992b308b83abdbfdbe098777c11bb2740a8ebc4e9ad382f7d525cecd12e4",
+   "s": 200704
   },
   {
    "p": "assets/lm_kupiec-Nh8cBWTV.png",
@@ -2288,6 +2293,11 @@
    "p": "assets/natalia_win-BX-aQcJ7.ogg",
    "h": "2cbb219ca1df4911ce77691f0408efa71f4b264165e62aabdfc536aee69d0f6f",
    "s": 110348
+  },
+  {
+   "p": "assets/night_surface_atlas-mC6s05IB.png",
+   "h": "f5c54efac84919df346b5b50c2fb7042fced4c04dc3bc93ce1d221bacb87b521",
+   "s": 782949
   },
   {
    "p": "assets/patrycja_bark_boss1-C-RKHfvL.ogg",
@@ -2995,19 +3005,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BaYIfIq2.js",
-   "h": "7609a5e8cff7017678f39fb6fd12605aee118d9e968ccadcb32ad36d806f8e2b",
+   "p": "assets/web-1Ol6Xf6C.js",
+   "h": "03394d8a4b8eee17a6469b820443cc36cb85ef6fe7d45681a62436d8a44ae2bb",
+   "s": 842
+  },
+  {
+   "p": "assets/web-Ct4yHk1F.js",
+   "h": "0035ff1ba7391b02c9ca02db96a2ac552e763cce2921c893db625ccf698bc7f3",
    "s": 8672
   },
   {
-   "p": "assets/web-Bc7dYLoC.js",
-   "h": "499d586c183f66dd3f6fac3dba2a25682ecf1cd530a31d04eba07017f824e96e",
+   "p": "assets/web-_juszL_J.js",
+   "h": "129153959ccb0d87a72783b54237a942c4da1638ebec0cecf8ab94644ff73ab0",
    "s": 1245
-  },
-  {
-   "p": "assets/web-DqgT14Jk.js",
-   "h": "69b4a3e6f7b8e174c163303beb2c8325e0c21b65a29111fef9384603054838aa",
-   "s": 842
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -3036,7 +3046,7 @@
   },
   {
    "p": "index.html",
-   "h": "4d6bc46b55e6f41948c42a51a1c81d8bcf44ce2a53840c55acbbaa8e89a22133",
+   "h": "008e345c80a3b82e339b93169e0738b11994caf76749920278973bf05bed4a17",
    "s": 493
   }
  ]
