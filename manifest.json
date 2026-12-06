@@ -1,8 +1,8 @@
 {
- "version": "0.12.120",
+ "version": "0.12.121",
  "shell": 1,
- "notes": "Nowa grafika Zamkniętej Skrzyni",
- "date": "2026-12-06T16:18:23.400Z",
+ "notes": "0.12.121 — buff Kałacha, Zraszacza i łańcuchów na bossie",
+ "date": "2026-12-06T16:31:41.826Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1240,14 +1240,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-B2H5p-VP.js",
-   "h": "2e9912875b94dc19c3b891d5c51c55cac998efee89964dbbac2263cd90c7c875",
-   "s": 1143890
-  },
-  {
    "p": "assets/index-CTpjK5CJ.css",
    "h": "10597ac95f75525b654f7bb3c37eb06c689d398d37e89a10c27efe34f40b839d",
    "s": 109370
+  },
+  {
+   "p": "assets/index-D2tSPj68.js",
+   "h": "612262212b3b54f469dc2a8ee8e91dd9544e1438307e75d4b9d788621a0558c1",
+   "s": 1144086
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -2970,19 +2970,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-DO2mnXIm.js",
-   "h": "eaeb6f2741042b8efe6329b9d9c939a2154889dc99993f4cefd98e953e8b327e",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-Da9tL3Ew.js",
-   "h": "82a3b85cc91a88a91ecc469d37e6ef15a506ee6ed9665bf53b933c624ee75c2d",
+   "p": "assets/web-BDN2IaS2.js",
+   "h": "e7c999f801711f1530bb0ca31abb8d2fc154bb464295b96738b2328755237743",
    "s": 842
   },
   {
-   "p": "assets/web-DsF41CIM.js",
-   "h": "b0a7d1a0df1a1f11566632fb5dcb829124e9f640725e79fe9222ea1028965616",
+   "p": "assets/web-DP2PldfA.js",
+   "h": "808eef1cb85011dd9d58ebbf7c5bf99bf66ecc480dad2e8ca59a00ed01958a3e",
    "s": 8672
+  },
+  {
+   "p": "assets/web-DPECpVRz.js",
+   "h": "3c83e6a040966e3180935edb7673061e72c409879fb8bcba0141904b9b4b9836",
+   "s": 1245
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -3011,7 +3011,7 @@
   },
   {
    "p": "index.html",
-   "h": "52f008c9103a817761be1786d23428520a962404f802c257aecaa9474aa849b2",
+   "h": "950a98b38c672274e45cd4ee2da993312cd1f6f2dc9b623a6e610587cd3fdfe4",
    "s": 493
   }
  ]
