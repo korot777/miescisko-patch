@@ -1,8 +1,8 @@
 {
- "version": "0.12.126",
+ "version": "0.12.127",
  "shell": 1,
- "notes": "0.12.126 — paski HP wszystkich bossów + nowy wybór augmentu",
- "date": "2026-12-06T20:56:53.619Z",
+ "notes": "0.12.127 — Kronika runa, przypięta kombinacja, ilustracje Kart Losu",
+ "date": "2026-12-06T22:16:01.668Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1255,14 +1255,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BSFit1DF.js",
-   "h": "3835aa5788844c7fecbc80799537f6bdf330e149b48c188ed1c582aab665ed9e",
-   "s": 1189610
+   "p": "assets/index-BgqE7hzx.css",
+   "h": "88cefcd56e3b05e7d5d84af8a549760c6c8e08226893d7545f3e71322e616dfd",
+   "s": 136363
   },
   {
-   "p": "assets/index-CrLJ66qw.css",
-   "h": "2310f04b7c334e2021f66c884d685603ce52ba56920a57b5660d22097a3d350d",
-   "s": 123444
+   "p": "assets/index-CbFSA1To.js",
+   "h": "a64f51ebf77bc9dab25bbb5c11650f9d01a238729f278a5164e22570ae44986f",
+   "s": 1227438
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -2995,19 +2995,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-C2rGmrxL.js",
-   "h": "645c15d2f0f8d2e0cced2b09be45459f6de2c0a960db4323d2a3ddb2cfd118f2",
-   "s": 842
-  },
-  {
-   "p": "assets/web-CTx9kXej.js",
-   "h": "cc35c0f43e5fd09abfee3ed2d24fa2912eb22fc815155ff180a4e3d310a3b8aa",
+   "p": "assets/web-BaYIfIq2.js",
+   "h": "7609a5e8cff7017678f39fb6fd12605aee118d9e968ccadcb32ad36d806f8e2b",
    "s": 8672
   },
   {
-   "p": "assets/web-DwIcY0MO.js",
-   "h": "73d58fdf26287ad9f6b68c4ee3463dea557f0574aad20732ed7857bc9e12fff7",
+   "p": "assets/web-Bc7dYLoC.js",
+   "h": "499d586c183f66dd3f6fac3dba2a25682ecf1cd530a31d04eba07017f824e96e",
    "s": 1245
+  },
+  {
+   "p": "assets/web-DqgT14Jk.js",
+   "h": "69b4a3e6f7b8e174c163303beb2c8325e0c21b65a29111fef9384603054838aa",
+   "s": 842
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -3036,7 +3036,7 @@
   },
   {
    "p": "index.html",
-   "h": "f09245c73abd722b8598448b868036d81e257ef4fd8068c515f25e059eb72261",
+   "h": "4d6bc46b55e6f41948c42a51a1c81d8bcf44ce2a53840c55acbbaa8e89a22133",
    "s": 493
   }
  ]
