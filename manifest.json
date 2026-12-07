@@ -1,8 +1,8 @@
 {
- "version": "0.12.132",
+ "version": "0.12.133",
  "shell": 1,
- "notes": "0.12.132 — nowe podłoża map, akta bossa, pęknięcia po ciosach, winieta stanu",
- "date": "2026-12-07T19:06:10.611Z",
+ "notes": "0.12.133 — płynniejsza późna faza (3× mniej CPU na rysowanie przy 400 wrogach), tekstury zostają przy obniżonej jakości, F1 pokazuje czasy klatki",
+ "date": "2026-12-07T19:43:53.205Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1290,9 +1290,9 @@
    "s": 138417
   },
   {
-   "p": "assets/index-DJVodhwy.js",
-   "h": "7464102a7d5faacdc8c753a411528f7fbc5f486c6f2ee587245f8554a84e3ecd",
-   "s": 1246001
+   "p": "assets/index-CU1264Bu.js",
+   "h": "3b59d108f5103a0b8e9eaf247ea580191f96d43fde8d585d3683e07be69b35a1",
+   "s": 1248536
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3035,19 +3035,19 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BuU5Edaw.js",
-   "h": "e6de3f2d654ffd170b53a70176611300ffc4584616d176fb96832cf7eb399ab3",
+   "p": "assets/web-B-jy3-ma.js",
+   "h": "5ae4cc31d201ec3fd832692010ffb6bea7dd2b8246d93c5bff923ab428e6b941",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-CWVX7pWc.js",
+   "h": "23c2a5d1e88f0d3e8184ceefdaef2b7ad6515affe108932f5e30e8f613af8830",
    "s": 842
   },
   {
-   "p": "assets/web-D0bwQHz2.js",
-   "h": "e1a2e5c04009d32878ceb0474b58ee00e974bfaf44a530c9874acce5fcf9f00f",
+   "p": "assets/web-bOr-cUEU.js",
+   "h": "8a8a04d741e2c1a137e9ee2e4d024d331a957f3717a5bf7612fd02a02bff23e4",
    "s": 8672
-  },
-  {
-   "p": "assets/web-pOFu7M5o.js",
-   "h": "d62ce1ccebd4c21ec25723b41c822fb7bc3fdbec596ede6b6996044fd933694b",
-   "s": 1245
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -3076,7 +3076,7 @@
   },
   {
    "p": "index.html",
-   "h": "bcabc7fcc695fd56f86e9fa558abf2a7f65abf7425d3ddec1be05376420695d4",
+   "h": "eaa722b6deecdb9fd20e671b80d502b5ee73a3fcd7af3bf977c16a7025e1b3ea",
    "s": 493
   }
  ]
