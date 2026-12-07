@@ -1,8 +1,8 @@
 {
- "version": "0.12.133",
+ "version": "0.12.134",
  "shell": 1,
- "notes": "0.12.133 — płynniejsza późna faza (3× mniej CPU na rysowanie przy 400 wrogach), tekstury zostają przy obniżonej jakości, F1 pokazuje czasy klatki",
- "date": "2026-12-07T19:43:53.205Z",
+ "notes": "0.12.134 — wiązki bossów (np. Kierowca Busa) widocznie strzelają po ostrzeżeniu, boss stoi podczas ładowania",
+ "date": "2026-12-07T21:18:04.129Z",
  "files": [
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -1290,9 +1290,9 @@
    "s": 138417
   },
   {
-   "p": "assets/index-CU1264Bu.js",
-   "h": "3b59d108f5103a0b8e9eaf247ea580191f96d43fde8d585d3683e07be69b35a1",
-   "s": 1248536
+   "p": "assets/index-LurkhP-h.js",
+   "h": "501a7d2721be97715bf6f8ff3463cddb3cae8385bf5a76618f213c39abea5a88",
+   "s": 1249217
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3035,18 +3035,18 @@
    "s": 32989
   },
   {
-   "p": "assets/web-B-jy3-ma.js",
-   "h": "5ae4cc31d201ec3fd832692010ffb6bea7dd2b8246d93c5bff923ab428e6b941",
+   "p": "assets/web-Ce2PRqWj.js",
+   "h": "aa58f3e5909cecc8d36d4afa08709cc17dff1cdf11291cb982300b93d38b6937",
    "s": 1245
   },
   {
-   "p": "assets/web-CWVX7pWc.js",
-   "h": "23c2a5d1e88f0d3e8184ceefdaef2b7ad6515affe108932f5e30e8f613af8830",
+   "p": "assets/web-ClVLI_om.js",
+   "h": "622c7187237d7bb798397686c71fe16dfb2062d7caa1aa5b6cd54fd6d72105d0",
    "s": 842
   },
   {
-   "p": "assets/web-bOr-cUEU.js",
-   "h": "8a8a04d741e2c1a137e9ee2e4d024d331a957f3717a5bf7612fd02a02bff23e4",
+   "p": "assets/web-Csm-k1ek.js",
+   "h": "38e0817d6a2cfd7c6f54b1826aeda559c23575ece52662d4b9f7ea31ddde5b8f",
    "s": 8672
   },
   {
@@ -3076,7 +3076,7 @@
   },
   {
    "p": "index.html",
-   "h": "eaa722b6deecdb9fd20e671b80d502b5ee73a3fcd7af3bf977c16a7025e1b3ea",
+   "h": "ef8379078d8630827bbeb24e33047e1fbc2940885509c84b6b0d6b76447565f2",
    "s": 493
   }
  ]
