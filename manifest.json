@@ -1,14 +1,9 @@
 {
- "version": "0.12.134",
+ "version": "0.12.135",
  "shell": 1,
- "notes": "0.12.134 — wiązki bossów (np. Kierowca Busa) widocznie strzelają po ostrzeżeniu, boss stoi podczas ładowania",
- "date": "2026-12-07T21:18:04.129Z",
+ "notes": "0.12.135 — tryby wyzwań, Pakt Ryzyka, Run Dnia i Tygodnia, Wielkie Kowadło oraz WebGL2",
+ "date": "2026-12-08T01:32:41.883Z",
  "files": [
-  {
-   "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
-   "h": "8b1ea412679c6f827eaad5f20fad7a52fb86ccd577e23e4b3a36754f1b9e4c27",
-   "s": 2895665
-  },
   {
    "p": "assets/adam_bark_boss1-DbVFpaHd.ogg",
    "h": "9d6b8a1ceb4d7fd3de52cffe090a9865100eb3bb0d98bafe77e445b26a868bfe",
@@ -138,6 +133,11 @@
    "p": "assets/agnieszka_win-DcsRGRAg.ogg",
    "h": "126bef3311b9d7daadb268d65c625fad854199176b104fc3b06b18ffb1ff4540",
    "s": 95679
+  },
+  {
+   "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
+   "h": "8b1ea412679c6f827eaad5f20fad7a52fb86ccd577e23e4b3a36754f1b9e4c27",
+   "s": 2895665
   },
   {
    "p": "assets/ball_fire-xOr_N68K.ogg",
@@ -465,9 +465,19 @@
    "s": 70582
   },
   {
+   "p": "assets/browserAll-CqEeE2Qm.js",
+   "h": "c4822d5c3a561ac2123e5c350b673a62bb2a9d85b564cefc11fe7dacabf81c93",
+   "s": 44024
+  },
+  {
    "p": "assets/bubble_hit-COOnqoAP.ogg",
    "h": "0c5c0a31b360c87703916deee9b8b0b928267090b7951f412645da6533947f01",
    "s": 4887
+  },
+  {
+   "p": "assets/CanvasRenderer-DxPGicQd.js",
+   "h": "254b7101750d7b154776d06562516422249f4bed28943c85cdd10cfa2412532a",
+   "s": 17893
   },
   {
    "p": "assets/char_adam-19CNBOwN.png",
@@ -1120,6 +1130,11 @@
    "s": 9001
   },
   {
+   "p": "assets/getTexelRangeRects-B8B-td6f.js",
+   "h": "90033fa8fb1c2dca00339c8b0f8e0ee41b7f3cc84c94b24da4905cec97fb916b",
+   "s": 11495
+  },
+  {
    "p": "assets/grenze-gotisch-latin-ext-wght-normal-HmOq8Fgg.woff2",
    "h": "0fe9ba2a10e0c5d35480102eb6e5a3f78b3beff8bb7fa044331ae61abeabffd9",
    "s": 31384
@@ -1285,14 +1300,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CLN32BDr.css",
-   "h": "68504396a1cc70d3115e7f22d2d39166029fd62f9ef165289b6962e308575c27",
-   "s": 138417
+   "p": "assets/index-Ave94aW9.js",
+   "h": "48c9671556dcf8eac0e3094988220a682f8abe55ac3a56bae0ddb38ae795e50b",
+   "s": 1284928
   },
   {
-   "p": "assets/index-LurkhP-h.js",
-   "h": "501a7d2721be97715bf6f8ff3463cddb3cae8385bf5a76618f213c39abea5a88",
-   "s": 1249217
+   "p": "assets/index-DgWUZHot.css",
+   "h": "f7b22327bbef09f76130b34bb16a3577b7546e67d697d0859d3f7a6281c88804",
+   "s": 139858
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -1703,6 +1718,11 @@
    "p": "assets/lm_kosciol_night-DctOPI3F.png",
    "h": "f011992b308b83abdbfdbe098777c11bb2740a8ebc4e9ad382f7d525cecd12e4",
    "s": 200704
+  },
+  {
+   "p": "assets/lm_kowadlo-s5Vovh45.png",
+   "h": "00128db4db1fc638f2b51994c4d340cc6728ffa25d188ff2c1121726450b4956",
+   "s": 105754
   },
   {
    "p": "assets/lm_kupiec-Nh8cBWTV.png",
@@ -2470,6 +2490,11 @@
    "s": 62863
   },
   {
+   "p": "assets/PixiRenderer-C1sQ1Ueg.js",
+   "h": "d1db82886409cbbae98b1ac8274a186524836e1ae6541b523ead992150162157",
+   "s": 337199
+  },
+  {
    "p": "assets/potas_bark_boss1-ugFcZbAI.ogg",
    "h": "91a85df93220e3724582e6538559f11924fec1b1eb7aae2a91d57dff849e3d75",
    "s": 46647
@@ -2533,6 +2558,11 @@
    "p": "assets/potas_win-B5FSYnk9.ogg",
    "h": "ce0af489157fb954b263e82a7113af50db2a0feaac57bb7b59b92882bc33a80e",
    "s": 60904
+  },
+  {
+   "p": "assets/RenderTargetSystem-oyR5KJx5.js",
+   "h": "1d4033d7af34072700669eef223bf582cf90b4b5b1a6195e0a0cf01fc2aa307a",
+   "s": 54736
   },
   {
    "p": "assets/robert_bark_boss1-BOR6FfXi.ogg",
@@ -3035,19 +3065,34 @@
    "s": 32989
   },
   {
-   "p": "assets/web-Ce2PRqWj.js",
-   "h": "aa58f3e5909cecc8d36d4afa08709cc17dff1cdf11291cb982300b93d38b6937",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-ClVLI_om.js",
-   "h": "622c7187237d7bb798397686c71fe16dfb2062d7caa1aa5b6cd54fd6d72105d0",
+   "p": "assets/web-CCDGecsd.js",
+   "h": "9e80f18882105e7ed8aeeb83659cfb6e65ebbb0dfe7ce223a36243ac64277594",
    "s": 842
   },
   {
-   "p": "assets/web-Csm-k1ek.js",
-   "h": "38e0817d6a2cfd7c6f54b1826aeda559c23575ece52662d4b9f7ea31ddde5b8f",
+   "p": "assets/web-CLxtMq0X.js",
+   "h": "5ba751f756e9de733aac25b2f8b1a30ea5aab9d4624cb14f96a4beaf29fe8086",
    "s": 8672
+  },
+  {
+   "p": "assets/web-DmB8UVYb.js",
+   "h": "8f0c84e05289ba631e7fed6716520e65482e589430a2de6e3be9a12bd6400586",
+   "s": 1245
+  },
+  {
+   "p": "assets/WebGLRenderer-DTt97t5O.js",
+   "h": "969bba855802218d924b1063167824c417f49f4040b116c78c68063aa40a6afb",
+   "s": 76867
+  },
+  {
+   "p": "assets/WebGPURenderer-BSz6Tj9f.js",
+   "h": "7dc7b07d83f0d6d063e550fe987cb7a922dc1617eea12f702de7672fcee0a4f7",
+   "s": 61512
+  },
+  {
+   "p": "assets/webworkerAll-DZfanGAI.js",
+   "h": "80e2da40b9a25cd7ee72afa16e0d6ae35bc8d86fc1dd99eb73cf9aa94e15d130",
+   "s": 15364
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -3076,7 +3121,7 @@
   },
   {
    "p": "index.html",
-   "h": "ef8379078d8630827bbeb24e33047e1fbc2940885509c84b6b0d6b76447565f2",
+   "h": "cbd85e336a3d7045e15aec7b0a817f43f62fc977bfd0b95a9c63032fd9a7c930",
    "s": 493
   }
  ]
