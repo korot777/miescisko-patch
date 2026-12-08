@@ -1,8 +1,8 @@
 {
- "version": "0.12.153",
+ "version": "0.12.154",
  "shell": 1,
- "notes": "Optymalizacja GPU, poprawione proporcje i podstawy obiektow, jednolity wzrost postaci i nowe skorki.",
- "date": "2026-12-08T23:34:48.098Z",
+ "notes": "Wlasciwe stroje Eryka oraz nowe grafiki Agnieszki, Korota, Miazgi i Roberta.",
+ "date": "2026-12-08T23:47:48.908Z",
  "files": [
   {
    "p": "assets/adam_bark_boss1-DbVFpaHd.ogg",
@@ -470,8 +470,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-DOg2ENoe.js",
-   "h": "d751e86b1876f952d952df4f3591e9f3830e4a312362e2db4c511f15fc39c7b3",
+   "p": "assets/browserAll-CVv0Rmwc.js",
+   "h": "9dad2a6d422ecde922ea640393a62a1cce5a1b35f8564fbb70e84dd8b0e71132",
    "s": 44024
   },
   {
@@ -480,8 +480,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-DVg7U95h.js",
-   "h": "338e88be2a565e17c83e76baf98d9009c318030f3a9239d82bd350fce40c6b97",
+   "p": "assets/CanvasRenderer-BX59qAqt.js",
+   "h": "4f3c1346d226636b0029da64e544321c2b97126bc4e0504bd53f228add37dd9d",
    "s": 17893
   },
   {
@@ -490,14 +490,14 @@
    "s": 43171
   },
   {
-   "p": "assets/char_agnieszka-Cqee5DKd.png",
-   "h": "0d5c756508a00af27681cb544ace8db7cb2d53448d356c4038a9b8d49d4f4355",
-   "s": 32820
+   "p": "assets/char_agnieszka-DhUz0maU.png",
+   "h": "0f37791e9aa39053a176f4a38b3b0d8a4d34913459f6a4b8cd8ea0fe4804dc4b",
+   "s": 37781
   },
   {
-   "p": "assets/char_eryk-CY1ahkCQ.png",
-   "h": "639fd3d515f2415fb18e0fa30deb662c4f9f5d8a90d817b77d47ef4b4aeea9d4",
-   "s": 31662
+   "p": "assets/char_eryk-BANcaAh1.png",
+   "h": "cc7a8b0574830f2a24917353fe773701a79b05e753602150f9abbf714fae664e",
+   "s": 34467
   },
   {
    "p": "assets/char_igor-hw2fb-9j.png",
@@ -530,9 +530,9 @@
    "s": 47431
   },
   {
-   "p": "assets/char_korot-D86VALDM.png",
-   "h": "2bb34391f37e5a07a17e0ca398ba1aa68984e7ab9de7c9215f2ccce0269f35e5",
-   "s": 32023
+   "p": "assets/char_korot-kcZaO1bb.png",
+   "h": "4c250d1598a4fd1a4d08f9805702e508e0728caba3dd6a9044d53c8a710623ed",
+   "s": 31708
   },
   {
    "p": "assets/char_kristov-IE_iYMeI.png",
@@ -1145,8 +1145,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-BumQl0zp.js",
-   "h": "c0dfaeec71e0fb84a860125446a9451e1bcce34119d47db69f05489122beed32",
+   "p": "assets/getTexelRangeRects-DKN38ABh.js",
+   "h": "6ed8388d1208048eff1d2a747cab17360323e8763433bc4d9c76535ab008f9a7",
    "s": 11495
   },
   {
@@ -1325,9 +1325,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CNx1Ehbu.js",
-   "h": "645b102168cccb6271279733bedcec37c28770e9fb6932c9bda66507773339dc",
-   "s": 1315691
+   "p": "assets/index-CKT4XSsF.js",
+   "h": "70944d43bb5b4531dbaae4f73d87b6e183e85b5557b3a60abd90491047cbad21",
+   "s": 1315800
   },
   {
    "p": "assets/index-CPNXZ3SG.css",
@@ -2525,8 +2525,8 @@
    "s": 62863
   },
   {
-   "p": "assets/PixiRenderer-BNsHuRhc.js",
-   "h": "8ab13ab14e6bac9e2a7ab16fff0a3068f52f62e2e8eb373c1571e7889f7d7c13",
+   "p": "assets/PixiRenderer-CDL6ufZo.js",
+   "h": "ff232330dc10a13b7e5404d239a12b82046c27d1f14e94db673f81320ea6259c",
    "s": 361854
   },
   {
@@ -2850,8 +2850,8 @@
    "s": 29248
   },
   {
-   "p": "assets/RenderTargetSystem-D5agyaWC.js",
-   "h": "c41191e600de78de65eeafe36005e031cf1d974c5b96032d81320817344c6bbd",
+   "p": "assets/RenderTargetSystem-DX9F_JZb.js",
+   "h": "9e2a930ad5f21d1130b5f94dec5140102807f4eec6f6e4d9cde5fa35eef3a1c9",
    "s": 54736
   },
   {
@@ -2925,9 +2925,9 @@
    "s": 33995
   },
   {
-   "p": "assets/skin2_eryk-BeIPuPjX.png",
-   "h": "13b47d52e57d60af91856594e64b82143bc93f3f0d5fa5baf4b43a17b3e4f015",
-   "s": 42100
+   "p": "assets/skin2_eryk-DWb-jFDs.png",
+   "h": "3ba423c6350e60e374b3f31bdab985383921b76d6af64e40fde29d4ccbefdcea",
+   "s": 44531
   },
   {
    "p": "assets/skin2_igor-BIOFPkcW.png",
@@ -2955,9 +2955,9 @@
    "s": 47503
   },
   {
-   "p": "assets/skin2_korot-Cbj-V0Ym.png",
-   "h": "b02a28eec4d86ec9f5a2eb80c7209ce04f34f562c029455e36f45a1ef0117fc1",
-   "s": 33968
+   "p": "assets/skin2_korot-BSNsRriL.png",
+   "h": "94b6dd1b4cb84e326b80f88da31a13361ff18e9112a2effbef5fdb2fc0149bb0",
+   "s": 33826
   },
   {
    "p": "assets/skin2_kristov-JcSaO5z-.png",
@@ -2980,9 +2980,9 @@
    "s": 36400
   },
   {
-   "p": "assets/skin2_miazga-C_mYnOpx.png",
-   "h": "84b6b620c849eb18dd6592e80a0ad4e06a84fef0072288f271e48544a2d1f7ce",
-   "s": 42026
+   "p": "assets/skin2_miazga-B8D4hrcJ.png",
+   "h": "6a6bc4870458bb4c83356b57fb38f7934289ae1c1d7f1fade9e302c0e2d37e3d",
+   "s": 39813
   },
   {
    "p": "assets/skin2_natalia-BSZFMta4.png",
@@ -3005,9 +3005,9 @@
    "s": 37394
   },
   {
-   "p": "assets/skin2_robert-DFvVJioR.png",
-   "h": "1371fb91c2f2cbf12efbbb3244ffe2defba3ac2308be4a84a218b43cbdccb50f",
-   "s": 43464
+   "p": "assets/skin2_robert-BodHfaq5.png",
+   "h": "7a735286202e556b6409d3bf4acb625bf6cdc999500fe21de05d0944296ec164",
+   "s": 44398
   },
   {
    "p": "assets/skin3_adam-yMZZPvR6.png",
@@ -3050,9 +3050,9 @@
    "s": 44019
   },
   {
-   "p": "assets/skin3_korot-Bmc4gAmI.png",
-   "h": "7b60d5c39a496d80702d79f61a8693817681cf2a70181f5af3583a5776b3e7f4",
-   "s": 34502
+   "p": "assets/skin3_korot-mbf141gn.png",
+   "h": "283738e7248411d420e39a0b5e3f510a019427d67918a830c6e1aa885c264901",
+   "s": 33397
   },
   {
    "p": "assets/skin3_kristov-DUnRf2Qp.png",
@@ -3115,9 +3115,9 @@
    "s": 31792
   },
   {
-   "p": "assets/skin_eryk-CDvpjNJH.png",
-   "h": "8b19fc33bfdfae7aeac6b79bf557719bf85c74c9664557d72e86d88eb42162db",
-   "s": 46329
+   "p": "assets/skin_eryk-CY1ahkCQ.png",
+   "h": "639fd3d515f2415fb18e0fa30deb662c4f9f5d8a90d817b77d47ef4b4aeea9d4",
+   "s": 31662
   },
   {
    "p": "assets/skin_gold_adam-BKHkzhz6.png",
@@ -3165,9 +3165,9 @@
    "s": 48102
   },
   {
-   "p": "assets/skin_gold_korot-Bt0csU6v.png",
-   "h": "96ccb7379667fd5f50293bb7ee0e6488ccbf642704b4d1a04cf81c6de8d177e3",
-   "s": 38791
+   "p": "assets/skin_gold_korot-uZA6rmxa.png",
+   "h": "3185959c5911f17f6e8f3909495a66a67c28c0fd1f0eb5e9e4f347546b823b78",
+   "s": 37572
   },
   {
    "p": "assets/skin_gold_kristov-DbTTsCrP.png",
@@ -3245,9 +3245,9 @@
    "s": 44749
   },
   {
-   "p": "assets/skin_korot-h90QH6ik.png",
-   "h": "09649232b60c2cb93d7dc933af0c7a7e97f05af8c4cc862c26e052804af2f8d6",
-   "s": 33255
+   "p": "assets/skin_korot-f0ShsT2o.png",
+   "h": "a5e57fa28d5ef2bec470fa209730a25259b79b2838184874c57233a63a91514c",
+   "s": 32713
   },
   {
    "p": "assets/skin_kristov-CBRrhG4A.png",
@@ -3355,33 +3355,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-CaT2v1y2.js",
-   "h": "1792193b5f288b73c291f0fbb29764cdf6443924978662df7e336a3c514ae87b",
+   "p": "assets/web-B6XPPLJa.js",
+   "h": "ae3eb2a92582d222ed1681400c1c9729cc407d8655b9c37709473660eee13f75",
    "s": 8672
   },
   {
-   "p": "assets/web-D-TXyj6B.js",
-   "h": "ad3e8928a6cb5bda6c5142bf748defc121374574e1b2c7369dfece35b2f9a483",
-   "s": 842
-  },
-  {
-   "p": "assets/web-xI47G86L.js",
-   "h": "9ceb1321302b090ce39c18cbe8cf7e1dd6480b1630b624ab00441b5cf3e421ad",
+   "p": "assets/web-BWOETU6v.js",
+   "h": "a35e0acd76c7e18af780baa3f5c8885bb831da7f15987e5a246aa8ae3cf202ab",
    "s": 1245
   },
   {
-   "p": "assets/WebGLRenderer-CkOzeV73.js",
-   "h": "5dbbe57c07e2465f64fa24d962babea404e9884eaebb168a367fd566b482aba6",
+   "p": "assets/web-Cg4yzdmA.js",
+   "h": "cbbc0b056a815d1b8ac2304e84052be5a3f3383c096632d116e934efbe167988",
+   "s": 842
+  },
+  {
+   "p": "assets/WebGLRenderer-jSYQYEPd.js",
+   "h": "e3a4976c008ec473279d9aa7efb2cf2a1e862f76fbf8b69886f99cb5a9202843",
    "s": 76867
   },
   {
-   "p": "assets/WebGPURenderer-DFZnKxHB.js",
-   "h": "65ac65dfc777e0938a4bf1287d6e82b3a5c455991e12068a7b293bc38b4fd653",
+   "p": "assets/WebGPURenderer-B9Vdh4bM.js",
+   "h": "8a2754631df7422654a5d8d68a18c4234bfe270a60a6c308371acfcc13f239c6",
    "s": 61512
   },
   {
-   "p": "assets/webworkerAll-CAwLNrum.js",
-   "h": "044382a6f05f4bc07a3ede7f2d34accd18b583dd4414464d16a3799ad6446e1e",
+   "p": "assets/webworkerAll-DuFV2ccA.js",
+   "h": "533232e3a83467df4824dbf6dc934e651377ae643b393d86df102d17b4bfe2b0",
    "s": 15989
   },
   {
@@ -3411,7 +3411,7 @@
   },
   {
    "p": "index.html",
-   "h": "6a4da909e90d52a61c23a9ebbaea0cd6570fd0f77d0e30eea6824859424ccbe8",
+   "h": "022d9b9fd67d421a94f184c88eaaf48b43875f1566c8dcd9918c2da129f64236",
    "s": 493
   }
  ]
