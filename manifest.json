@@ -1,8 +1,8 @@
 {
- "version": "0.12.139",
+ "version": "0.12.140",
  "shell": 1,
- "notes": "0.12.139 — portrety Kartoteki, spójny wygląd Korota i poprawiona przezroczystość skórek mistrzowskich.",
- "date": "2026-12-08T09:40:08.437Z",
+ "notes": "0.12.140 — pięć strojów Korota w stylu Igora i nowy portret.",
+ "date": "2026-12-08T09:53:03.659Z",
  "files": [
   {
    "p": "assets/adam_bark_boss1-DbVFpaHd.ogg",
@@ -133,36 +133,6 @@
    "p": "assets/agnieszka_win-DcsRGRAg.ogg",
    "h": "126bef3311b9d7daadb268d65c625fad854199176b104fc3b06b18ffb1ff4540",
    "s": 95679
-  },
-  {
-   "p": "assets/anim_korot_0-7T-3LCE-.png",
-   "h": "0afc3e3468565808f44ba103bd502022992d756858cda76fc978daeb0afceb07",
-   "s": 40052
-  },
-  {
-   "p": "assets/anim_korot_1-BnFPMAOP.png",
-   "h": "5b4dbf8ac3024b68a8d066baaf29ce1f50ef5eb4014c4bd48e8025358ebbd71c",
-   "s": 39061
-  },
-  {
-   "p": "assets/anim_korot_2-fxmVROSh.png",
-   "h": "a53d1224c535e6fc9cd838ae75553d38e9db4eb8e377b6842b3018d40ad3c10d",
-   "s": 38580
-  },
-  {
-   "p": "assets/anim_korot_3-DyzZt0LI.png",
-   "h": "a5bbee363d5e6f7a51ec7a37ad007442b99f29ac9698559a6e82d9ec9e3432b0",
-   "s": 36734
-  },
-  {
-   "p": "assets/anim_korot_4-BD-QrTnD.png",
-   "h": "07c4d3e42e38c47a1b60ca443a96cd67d310985f144affc6a5f996108142f9ce",
-   "s": 35098
-  },
-  {
-   "p": "assets/anim_korot_5-B6na-LKY.png",
-   "h": "4a0554237eb72a0fea62f386f5dfaa173a781f3c8a7eb7d28aa5b8e83747d343",
-   "s": 38321
   },
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -495,8 +465,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-EaMBmr4Y.js",
-   "h": "37c4ab968e13156f6540ffacdeb7978df3e5159c795c27abd88f49bad8f3f147",
+   "p": "assets/browserAll-DfdrBgQi.js",
+   "h": "d5586a35c68358259afc3b4041a1a9e3a05cff2986ad48b227b978d57a1da2f0",
    "s": 44024
   },
   {
@@ -505,8 +475,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-Dp5T1QGM.js",
-   "h": "aab982d529cdb73e8d159b31421896e7f9599070aaa73e673ae0cbd0d55df30d",
+   "p": "assets/CanvasRenderer-DU1hmTLn.js",
+   "h": "42cb8a35cf99baacf259ac4c62f028cd100727ba4f62c2ee3e40b5df23dda59f",
    "s": 17893
   },
   {
@@ -555,9 +525,9 @@
    "s": 47431
   },
   {
-   "p": "assets/char_korot-2exEZtjz.png",
-   "h": "9a6e28ad5bfb174d3f561c922a8652007ba97a379a9d90a2a1351fa5d0ea8354",
-   "s": 40262
+   "p": "assets/char_korot-BzxnUYdF.png",
+   "h": "b2dcd19f5b2abd75faf344147b2cab0ac25d61433943c60a46c6ebc9ea03c9d3",
+   "s": 38131
   },
   {
    "p": "assets/char_kristov-IE_iYMeI.png",
@@ -1160,8 +1130,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-D-E1FixD.js",
-   "h": "eb8c3e0d05e06fe2777cf3ea4f025d8acc8e8a8957fd5c60afd448e118e3f8b8",
+   "p": "assets/getTexelRangeRects-BV206d6t.js",
+   "h": "73cb2d17b057b548a61ae75495921b33c51eec3dcdce4d5f8fb156f23ef0f3f0",
    "s": 11495
   },
   {
@@ -1340,9 +1310,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BpdYBO5O.js",
-   "h": "3ed13e34d1a26313c560107563a39e61a2258ba2c3c64fa05eefa48118e2dfae",
-   "s": 1297493
+   "p": "assets/index-BVPcRQU-.js",
+   "h": "10689311608db000f51fed549c013f4a7d8200571cfe6d503d0d924a5d9688e3",
+   "s": 1296415
   },
   {
    "p": "assets/index-CQJe_KYr.css",
@@ -2535,8 +2505,8 @@
    "s": 62863
   },
   {
-   "p": "assets/PixiRenderer-Dx6c_WPq.js",
-   "h": "3686bb59ce572a55f79ebe85a94fa577f181052c86a5c528dd703349c9defa98",
+   "p": "assets/PixiRenderer-DP7E2nWJ.js",
+   "h": "1c9b06eb12fad82d4eeee2db1771e55e4edd46435ffc9d193197affb6c595641",
    "s": 356696
   },
   {
@@ -2580,9 +2550,9 @@
    "s": 46401
   },
   {
-   "p": "assets/portrait_korot-DqLyoOaR.jpg",
-   "h": "f99612f58f517b3bf61915241ed8635c9569937574d15e52d982559355b46094",
-   "s": 59026
+   "p": "assets/portrait_korot-PIax6DPv.jpg",
+   "h": "fc40e4a0deb05d63ffd11dd5eb1dc6d2201c0827a9c2880fa14a3dec97d260ea",
+   "s": 53533
   },
   {
    "p": "assets/portrait_kristov-D9vBnI-l.jpg",
@@ -2790,8 +2760,8 @@
    "s": 57669
   },
   {
-   "p": "assets/RenderTargetSystem-DxflC4St.js",
-   "h": "61a3fe96ee43733434e655b09657e8cbe9c7d40ec2269c9ee6698b5243f2117f",
+   "p": "assets/RenderTargetSystem-BzRxx4RS.js",
+   "h": "2937db0244119b9438a790cd96f48917b7d08d1066eba4c4ad81a8b06366a377",
    "s": 54736
   },
   {
@@ -2895,9 +2865,9 @@
    "s": 47503
   },
   {
-   "p": "assets/skin2_korot-DDNiTZ_F.png",
-   "h": "544f13f8ccd35db17ce4e999d79f105a9caa4aaa3e39a5e577c2e3f3103f4a2d",
-   "s": 33928
+   "p": "assets/skin2_korot-DKXrQadD.png",
+   "h": "78da4e81e5ba464829f76fc08a0a7e99d3cf975d4ee0a9e54b7b9fa006cd0351",
+   "s": 36986
   },
   {
    "p": "assets/skin2_kristov-JcSaO5z-.png",
@@ -2990,9 +2960,9 @@
    "s": 44019
   },
   {
-   "p": "assets/skin3_korot-BR46Yx2W.png",
-   "h": "62fe460acedf72f0adeb11379262c6bd81ea44a1330976cc00fe032394b4cacd",
-   "s": 38425
+   "p": "assets/skin3_korot-DErj7ACg.png",
+   "h": "be7d1dbb6d2cf0557c3624e8bd3b45042dd3f96c067329bd1547d812fb792311",
+   "s": 38323
   },
   {
    "p": "assets/skin3_kristov-DkpIJ5Sb.png",
@@ -3105,9 +3075,9 @@
    "s": 48102
   },
   {
-   "p": "assets/skin_gold_korot-2SLFl0Hv.png",
-   "h": "1c8140e7fe6a58ea843c23f011f2c7add8c66e43fc25a4de54e57fbba68c92e3",
-   "s": 42023
+   "p": "assets/skin_gold_korot-CjulbidF.png",
+   "h": "1115a748863d32842ce93e12c4df03929467f404a3152c79c4d7b99b6e21a9d9",
+   "s": 40915
   },
   {
    "p": "assets/skin_gold_kristov-DbTTsCrP.png",
@@ -3185,9 +3155,9 @@
    "s": 44749
   },
   {
-   "p": "assets/skin_korot-DEBQz3tU.png",
-   "h": "acd43fe2d89fc58746c4a940c76677a883122d7569dbf6bec9894bf090461d4f",
-   "s": 35086
+   "p": "assets/skin_korot-5S0smSxk.png",
+   "h": "c4306d660af71800e8f01babc3fc502c8c5ffbc3831464b9b0a976681f1b0276",
+   "s": 38075
   },
   {
    "p": "assets/skin_kristov-CBRrhG4A.png",
@@ -3295,33 +3265,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BrcABG2l.js",
-   "h": "b0557f78d011cf8e083bce58670f93569b0b4cb229b5dee4c567bcc9d2018982",
-   "s": 842
-  },
-  {
-   "p": "assets/web-esB3hLkf.js",
-   "h": "8b93c36f665a02ed3363c78b9766963572b12a5ff940215cceed494e92c2c801",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-LRxNbPd7.js",
-   "h": "bdf3f4c7c9456410673f32558cff14ebeeabd70389d37d3ddedc8e9583d3f6bc",
+   "p": "assets/web-D7QM6Tek.js",
+   "h": "1b6a7b9707e8ac9a6bae2b9b3da943ee37aa26af916e8a1308b2ac174ef943fb",
    "s": 8672
   },
   {
-   "p": "assets/WebGLRenderer-CjPrjZdD.js",
-   "h": "521db4cdeb9646691864b84f18bbb95172a5155a41ef7f4626c5757ea9da78d1",
+   "p": "assets/web-DbnWtkkt.js",
+   "h": "d961e1fb0d6f722a44dca5b9096ecaa2742e5674aed2c07293876647628722a9",
+   "s": 842
+  },
+  {
+   "p": "assets/web-DVU6pzsl.js",
+   "h": "44d6ea06c23aef6f71691e266968d625efb07bfd2e471347a945f66424259303",
+   "s": 1245
+  },
+  {
+   "p": "assets/WebGLRenderer-DBZZBDEt.js",
+   "h": "f265650e2d2f11b539472ae5b6241755c730a2352374f930aabf3ccb3ab2e4be",
    "s": 76867
   },
   {
-   "p": "assets/WebGPURenderer-B9JR0hd7.js",
-   "h": "1ae15b9cbeebca0b436ab1a2854fe2a017f88051e5a950bf0e39eca27ab27668",
+   "p": "assets/WebGPURenderer-Qz2egLj1.js",
+   "h": "c2a57dfe7ed0735d06bc2843425aa12ad68aecc0bb2db95450e543ebde814b2c",
    "s": 61512
   },
   {
-   "p": "assets/webworkerAll-CfN23R8i.js",
-   "h": "19ed1ba7196fe79c38dd86d69f09c04b45e68abf4f559af0062ebc6c0ba6d3d7",
+   "p": "assets/webworkerAll-CUoLM0Ml.js",
+   "h": "1952b86fc13abd66872d7b0c8428ab9e586371018926765c885c35fb230e61a3",
    "s": 15364
   },
   {
@@ -3351,7 +3321,7 @@
   },
   {
    "p": "index.html",
-   "h": "9f59df95a0de9eeba05012f7fcef5fcf086adb4caf7de4a4b44d7d6f0e85ed7f",
+   "h": "e61e8ac479219e34d84ff73a648ad134dfa719f01426b0e60f4706f587eb36fb",
    "s": 493
   }
  ]
