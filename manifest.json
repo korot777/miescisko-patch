@@ -1,8 +1,8 @@
 {
- "version": "0.12.146",
+ "version": "0.12.150",
  "shell": 1,
- "notes": "Ujednolicone skórki Korota, nowe pozy postaci, poprawiony chód i portrety Kartoteki",
- "date": "2026-12-08T17:55:16.843Z",
+ "notes": "Animacje dopasowane do grafiki kazdej postaci i skorki, gladszy podglad postaci oraz efekty Zywego Swiata.",
+ "date": "2026-12-08T19:32:33.855Z",
  "files": [
   {
    "p": "assets/adam_bark_boss1-DbVFpaHd.ogg",
@@ -133,6 +133,11 @@
    "p": "assets/agnieszka_win-DcsRGRAg.ogg",
    "h": "126bef3311b9d7daadb268d65c625fad854199176b104fc3b06b18ffb1ff4540",
    "s": 95679
+  },
+  {
+   "p": "assets/ambient_pigeon_fly-BPlGDGST.png",
+   "h": "fcf1bf4dcd0e018462cd031dc974f15b4b2e91646f0d18578426ec3fc53fb21d",
+   "s": 14080
   },
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -465,8 +470,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-CS9KoFVy.js",
-   "h": "e69ad1b8dfb13bd8478bf47b58460cd1a392ab4bb44f5a40ba7468099d6a184e",
+   "p": "assets/browserAll-x_-nBWtC.js",
+   "h": "59fe2f9c66786d4d27a652d214a64df07ddd94c8d8702007a8d3773c16da2a41",
    "s": 44024
   },
   {
@@ -475,8 +480,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-WZrRsnmu.js",
-   "h": "300dd900fbb322f41c541c5463c4c14b521e33f817e834d1ecdaa6c5a93ef956",
+   "p": "assets/CanvasRenderer-DEbfx2EZ.js",
+   "h": "04d089f252a5d58f53c5ac6c61dbb277c44a6779649ee8ca4504a976ff8da85c",
    "s": 17893
   },
   {
@@ -603,6 +608,16 @@
    "p": "assets/death-Bb9OQA-1.ogg",
    "h": "f4dc51803438dd5e57b9badbe0a66355fc9e7a2817a1f9502ffbb2872c7043eb",
    "s": 17842
+  },
+  {
+   "p": "assets/decal_crater-BsjqKwBF.png",
+   "h": "372681f6f1c0033c1c0fae3afb693b27d470dc3e4f0f1e600c4feba4a7b9bdd2",
+   "s": 86245
+  },
+  {
+   "p": "assets/decal_puddle-BHIPvvph.png",
+   "h": "265642d49526a50936c05b7d62b3aa51ab48c8465ca2a91792144c8884044672",
+   "s": 39340
   },
   {
    "p": "assets/decor_port_rope-CmwY-i_n.png",
@@ -1130,8 +1145,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-5zMtgyUW.js",
-   "h": "d7e231312c9e01e80c2b51dc4525b42ff32135b9e70852f3894eb456a9693d61",
+   "p": "assets/getTexelRangeRects-BKmjBIos.js",
+   "h": "02eaaa3a42323535aa536bb7189b8c4a2c96dfd1f6f6e29b07ca2f141c0a9761",
    "s": 11495
   },
   {
@@ -1310,14 +1325,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CdwRzmc1.js",
-   "h": "9b831111c951bc69647fe2a3f1d9ae77b06740f284c5eb529c7c642805dd8d43",
-   "s": 1301305
+   "p": "assets/index-eKxBkwR2.js",
+   "h": "7f440dbf3f98f3b87ce72dc68cdfd2b551b3cfaacc4a539cd984f96182a09ff6",
+   "s": 1313629
   },
   {
-   "p": "assets/index-IKisHJz8.css",
-   "h": "8b048f4cdad81a7a68095d932987bf65558a8f1d22adb802c884fa0a8adb5caf",
-   "s": 142968
+   "p": "assets/index-vfVXFtsO.css",
+   "h": "6a433b76bce95f55d07fca9b0e503181767b72002ef96bb6df6a28c975dfc58d",
+   "s": 142885
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -1705,9 +1720,9 @@
    "s": 16274
   },
   {
-   "p": "assets/lm_automat-BVust7oc.png",
-   "h": "3a17250cfee86b6851efd61a70cae48370ba52695bfd88d2fe88601450336afd",
-   "s": 54992
+   "p": "assets/lm_automat-BZ5Jixy3.png",
+   "h": "baf68ab107b9aa0c72fefcbe78bfbedae212597330af22eb93e00345e3ed1d3e",
+   "s": 51246
   },
   {
    "p": "assets/lm_challenge-Ba7JYPX_.png",
@@ -1715,9 +1730,9 @@
    "s": 81825
   },
   {
-   "p": "assets/lm_kapliczka-DIgD6zJX.png",
-   "h": "6ace21d94d2d67bf9ac6a4fa5c818e1091cd786c03bd5fa127f079caef81df1e",
-   "s": 49929
+   "p": "assets/lm_kapliczka-BdWJQG5J.png",
+   "h": "24ee7fab5c8d31f9d0cc113553434c0880f881db3954fe9a179a330e028befef",
+   "s": 75090
   },
   {
    "p": "assets/lm_klatwa-BIxLX6vF.png",
@@ -1773,6 +1788,11 @@
    "p": "assets/lm_studnia-Cp_YmEth.png",
    "h": "b950c587336c504af56c84d0fbd031b3fd3c78b06ba703c92d015ec4ea3e638a",
    "s": 85464
+  },
+  {
+   "p": "assets/lm_woz_kupca-DV7OLlOB.png",
+   "h": "a93aee4370077ca2515f9d61241e82aeefac07bbba057faba513583922dbe150",
+   "s": 147766
   },
   {
    "p": "assets/madzia_bark_boss1-BNHjqjGL.ogg",
@@ -2505,9 +2525,9 @@
    "s": 62863
   },
   {
-   "p": "assets/PixiRenderer-BQG6K9Pw.js",
-   "h": "5dfe455a4401e3c888fd5d44bb945d435fdeb6e924423f2dcd31927a9dfc245b",
-   "s": 359804
+   "p": "assets/PixiRenderer-BEb_6M7e.js",
+   "h": "c387765cb1e44423a4b1ea5aa19ca42daf142033e54c85bc87bd170ab2ad7b0a",
+   "s": 385299
   },
   {
    "p": "assets/portrait_adam-CAEKXde_.jpg",
@@ -2685,6 +2705,11 @@
    "s": 19675
   },
   {
+   "p": "assets/prop_bus_stop-CE-_PeqG.png",
+   "h": "e06136ecbd5f0bbd2cde232ce53fd1e08b68dc82f4c8cfdadfda4e83430cc4c2",
+   "s": 133446
+  },
+  {
    "p": "assets/prop_car-D8UiFrqU.png",
    "h": "d65da43fd8fe8f03c064277a09e9365f4e33dec1e8d2c095e71f6d57afa8b6d2",
    "s": 38085
@@ -2700,6 +2725,16 @@
    "s": 25107
   },
   {
+   "p": "assets/prop_forest_campfire-Dlu1_Lzl.png",
+   "h": "9a8364a604f4edee90b834c4e213634ae661ea5014e010070f09350d2ad2abd0",
+   "s": 45514
+  },
+  {
+   "p": "assets/prop_forest_runestone-DPxxU3cP.png",
+   "h": "302707eafd9314d999c8f784792111fef789e1959f74a6803ee6f9c065470e22",
+   "s": 64695
+  },
+  {
    "p": "assets/prop_haystack-mM1RcyAU.png",
    "h": "a691d199d5034a6bb8ceabac30f1f031d97c804283849d3ad78a1c86df686b1b",
    "s": 29401
@@ -2708,6 +2743,11 @@
    "p": "assets/prop_lamp-Bzh61qlJ.png",
    "h": "fc2259add37efa2ce28d112720be3cec7b145d6dc2a1b91e0f8fe1c39fbf0536",
    "s": 19070
+  },
+  {
+   "p": "assets/prop_lamp_ornate-BmW_pktf.png",
+   "h": "771f2c7d3bd8d1dd72015caab83a28331bc15f5c66d61f5a6277f52a076b9892",
+   "s": 17489
   },
   {
    "p": "assets/prop_mushrooms-d8toSAcL.png",
@@ -2728,6 +2768,16 @@
    "p": "assets/prop_rock-BPqHJeo0.png",
    "h": "ed699643f2b94fff200eca8cf52b86aefd8031e5f7c21cab4bf0321710e4c31e",
    "s": 19324
+  },
+  {
+   "p": "assets/prop_sanatorium_fountain-BKWGanvH.png",
+   "h": "dd1dcb76e92352523859ef45bfe1a03aa2a94ce3ad8babefb95e3537b2179eec",
+   "s": 134885
+  },
+  {
+   "p": "assets/prop_sanatorium_wheelchair-DYr3qgBW.png",
+   "h": "c4329ed6f06b088e420653606cedd2dcc5b79fb285739d1c7c73ec093ecadaf9",
+   "s": 45279
   },
   {
    "p": "assets/prop_stump-D5VZ0jyp.png",
@@ -2755,13 +2805,53 @@
    "s": 46417
   },
   {
+   "p": "assets/prop_urban_kiosk-K-40PU9H.png",
+   "h": "a359499daff2acbc5607915b805b0b06ae8e6d3778519a7b3386f8ce14affff1",
+   "s": 148555
+  },
+  {
+   "p": "assets/prop_valley_brazier-B64g09tJ.png",
+   "h": "78ad8944a274e6b69a3b98f0048be91ad3a94bbfd87762bff6814c12c9963815",
+   "s": 25039
+  },
+  {
+   "p": "assets/prop_valley_tomb-45wyWMeY.png",
+   "h": "7e78bd6642e71a99347fcf38b784bafd323aef27d1bd188c8b32ae5e4ff5749e",
+   "s": 74063
+  },
+  {
+   "p": "assets/prop_village_woodpile-LOejmC83.png",
+   "h": "a8e88a9ae56d913f304e3a5218dfb7f2104e7c2656fc564bd08cccc326e7a878",
+   "s": 87410
+  },
+  {
    "p": "assets/prop_well-BKa-qLYk.png",
    "h": "6bbcdab087a0250d59748983a5d1c1435e18014ceb206dbedab07875d243363c",
    "s": 57669
   },
   {
-   "p": "assets/RenderTargetSystem-DXok-Woz.js",
-   "h": "8be831cab706abe94fd8f88c1aae65cebbcb6ed7605684b0b7e338e589e089bd",
+   "p": "assets/prop_wreckage_trash-PBNyp-Cm.png",
+   "h": "3630a91ef8ad167e27c8824f1d160c5a057b8d47c4da0f6764d7d12c0983f2b2",
+   "s": 30586
+  },
+  {
+   "p": "assets/prop_wreckage_wood-CU7tzZJ0.png",
+   "h": "399dab85e8248e7d18408ebe85b6ae0e4a4171a9137deb38b362d5a52e4d4f2c",
+   "s": 40956
+  },
+  {
+   "p": "assets/prop_zakopane_sleigh-BWYIvTzR.png",
+   "h": "71ab930d59a4db8c88af25163dbbe45aa464c4a9e306dfc8044175f9305065b9",
+   "s": 73458
+  },
+  {
+   "p": "assets/prop_zakopane_snowman-BcTkrFhh.png",
+   "h": "b0262051db74648483c96a523fd108a09c6fd8d0a697bf6651dfc73ef92619c9",
+   "s": 29248
+  },
+  {
+   "p": "assets/RenderTargetSystem-ombo6IEa.js",
+   "h": "6bea87be998d9793e719e20edcafae2ffd950116c60cd0a1e2a54c7986b53789",
    "s": 54736
   },
   {
@@ -3265,33 +3355,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-51aJOodl.js",
-   "h": "50f83d5b3e09cc060c917786d6d420d8e2ffff8fe4ea7ab1b9847da1625b1e3a",
-   "s": 842
-  },
-  {
-   "p": "assets/web-D6wHM6la.js",
-   "h": "823b5d4d3cf5d252b3751ba7a2eb5c60b9d3cf90505bf29ad69076689f061c25",
+   "p": "assets/web-BHgeA3AC.js",
+   "h": "c703503bc7e9cf3e29a8b658639cdd8c10eba01c136aa721246f931bd2baa056",
    "s": 8672
   },
   {
-   "p": "assets/web-H1eg9-lJ.js",
-   "h": "b81259d996982bd7f77f0bdf4588860144a956b2605b8a089455462e72e1b936",
+   "p": "assets/web-CWeU1FOp.js",
+   "h": "86fd7617d02de060ec222c5f42336c067bd4d72aac33dd430de60fb621bf3099",
    "s": 1245
   },
   {
-   "p": "assets/WebGLRenderer-CgDA21n2.js",
-   "h": "fdd362ac56093e39ed35e2636f2b257200a4ffb731e02a8e6fb2d3d5aba7c408",
+   "p": "assets/web-D-4HvmCp.js",
+   "h": "94cb1c21c5651134f8d356ad56eeacdf21c7fc5ca145d23010ab089632d64034",
+   "s": 842
+  },
+  {
+   "p": "assets/WebGLRenderer-9QjBwFif.js",
+   "h": "61636a0d72b73b897f4f774dc8764645213aa6ba7749630219f8e19dad6699ad",
    "s": 76867
   },
   {
-   "p": "assets/WebGPURenderer-BEhHW4Eg.js",
-   "h": "7934b0869574dceb9c83650a8be4274522357c7d83770098acf18dd742674c7a",
+   "p": "assets/WebGPURenderer-DuPNXl6S.js",
+   "h": "8dd5dcd66dcb02ebbaf16a580f28f6459290a37f29f03fd1fa9f44f828a786a2",
    "s": 61512
   },
   {
-   "p": "assets/webworkerAll-CgshLExb.js",
-   "h": "3692ff965eeef3b6f5b99c51333ff697e94fae2bf5797c14197f2712b7ef8d4b",
+   "p": "assets/webworkerAll-8qHv-OYm.js",
+   "h": "7a6e488aeb80cbc5fc06abee2bec0e01cd4953f1006f0be00e84b6ad4b797317",
    "s": 15364
   },
   {
@@ -3321,7 +3411,7 @@
   },
   {
    "p": "index.html",
-   "h": "9f7f0a6b06286040aaa9f4de8861b95113345e29f8785ae9d255063aa47f1274",
+   "h": "18ec2f855771d66db89cf0563742a0803c3d54271d78aa3a657d6165a24d7629",
    "s": 493
   }
  ]
