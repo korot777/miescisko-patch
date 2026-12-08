@@ -1,8 +1,8 @@
 {
- "version": "0.12.150",
+ "version": "0.12.151",
  "shell": 1,
- "notes": "Animacje dopasowane do grafiki kazdej postaci i skorki, gladszy podglad postaci oraz efekty Zywego Swiata.",
- "date": "2026-12-08T19:32:33.855Z",
+ "notes": "Ostrzejsze, wieksze postacie w grze oraz wyrazniejszy podglad skorek.",
+ "date": "2026-12-08T19:43:56.062Z",
  "files": [
   {
    "p": "assets/adam_bark_boss1-DbVFpaHd.ogg",
@@ -470,8 +470,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-x_-nBWtC.js",
-   "h": "59fe2f9c66786d4d27a652d214a64df07ddd94c8d8702007a8d3773c16da2a41",
+   "p": "assets/browserAll-BuCXqMKn.js",
+   "h": "c6246048cc5b62a0e7dd0d0652201d3bc33c2906f6f32c4984d8e7e1aaeb4970",
    "s": 44024
   },
   {
@@ -480,8 +480,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-DEbfx2EZ.js",
-   "h": "04d089f252a5d58f53c5ac6c61dbb277c44a6779649ee8ca4504a976ff8da85c",
+   "p": "assets/CanvasRenderer-BeC2Zr1f.js",
+   "h": "b29804e50bc217e294f3307140105be7a6daf3b9ea80193542c437777b1cf34b",
    "s": 17893
   },
   {
@@ -1145,8 +1145,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-BKmjBIos.js",
-   "h": "02eaaa3a42323535aa536bb7189b8c4a2c96dfd1f6f6e29b07ca2f141c0a9761",
+   "p": "assets/getTexelRangeRects-Cvzv9eZe.js",
+   "h": "3eadb3dbe98ce1b081bf9b10f6673abc90ed2aa05a770eeae3c39ac57b23bebf",
    "s": 11495
   },
   {
@@ -1325,14 +1325,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-eKxBkwR2.js",
-   "h": "7f440dbf3f98f3b87ce72dc68cdfd2b551b3cfaacc4a539cd984f96182a09ff6",
-   "s": 1313629
+   "p": "assets/index-CPNXZ3SG.css",
+   "h": "696d46e9c66266af90333b080b0c1a63132bdbe3af8f54905e09065011a193da",
+   "s": 142487
   },
   {
-   "p": "assets/index-vfVXFtsO.css",
-   "h": "6a433b76bce95f55d07fca9b0e503181767b72002ef96bb6df6a28c975dfc58d",
-   "s": 142885
+   "p": "assets/index-XHYu304S.js",
+   "h": "c7d414f161d93856fec8c16a120c32a0d31552d64989ee8b647df05b0b9673b9",
+   "s": 1314787
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -2525,9 +2525,9 @@
    "s": 62863
   },
   {
-   "p": "assets/PixiRenderer-BEb_6M7e.js",
-   "h": "c387765cb1e44423a4b1ea5aa19ca42daf142033e54c85bc87bd170ab2ad7b0a",
-   "s": 385299
+   "p": "assets/PixiRenderer-04yVIZIU.js",
+   "h": "8d57ce4311b4eeaeed89d26e195b9b6b1cd4678c4e64c7fa675bbd4ea88d480d",
+   "s": 384092
   },
   {
    "p": "assets/portrait_adam-CAEKXde_.jpg",
@@ -2850,8 +2850,8 @@
    "s": 29248
   },
   {
-   "p": "assets/RenderTargetSystem-ombo6IEa.js",
-   "h": "6bea87be998d9793e719e20edcafae2ffd950116c60cd0a1e2a54c7986b53789",
+   "p": "assets/RenderTargetSystem-DBWGvS1k.js",
+   "h": "e6a8ffceb490e05f74564ff3bf71fd8ea0344fbeaa52c036d508989f9c5cad68",
    "s": 54736
   },
   {
@@ -3355,33 +3355,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BHgeA3AC.js",
-   "h": "c703503bc7e9cf3e29a8b658639cdd8c10eba01c136aa721246f931bd2baa056",
+   "p": "assets/web-CPrLX3sZ.js",
+   "h": "b4f283cfaeb370030b53fb317f6876bd60318d05c2ac9a3265e3ccc10ebad8f5",
    "s": 8672
   },
   {
-   "p": "assets/web-CWeU1FOp.js",
-   "h": "86fd7617d02de060ec222c5f42336c067bd4d72aac33dd430de60fb621bf3099",
+   "p": "assets/web-DOmsD4mG.js",
+   "h": "50b2b8c214934ec594ca52025d50a88080104986b85f739682c105d6ab56f355",
    "s": 1245
   },
   {
-   "p": "assets/web-D-4HvmCp.js",
-   "h": "94cb1c21c5651134f8d356ad56eeacdf21c7fc5ca145d23010ab089632d64034",
+   "p": "assets/web-jiapH_nc.js",
+   "h": "aa52b1eaaa8f89375051e8b2a2313d7dbeb78a914885cb8ed24dec4e83fecbfa",
    "s": 842
   },
   {
-   "p": "assets/WebGLRenderer-9QjBwFif.js",
-   "h": "61636a0d72b73b897f4f774dc8764645213aa6ba7749630219f8e19dad6699ad",
+   "p": "assets/WebGLRenderer-C2tRZ45x.js",
+   "h": "c94320fcba8479cc6e4c8afdcedebd9c62671830ce1a3800ca781f6274c6a342",
    "s": 76867
   },
   {
-   "p": "assets/WebGPURenderer-DuPNXl6S.js",
-   "h": "8dd5dcd66dcb02ebbaf16a580f28f6459290a37f29f03fd1fa9f44f828a786a2",
+   "p": "assets/WebGPURenderer-D-8jrUDl.js",
+   "h": "be1a10ee5306d2d7194a1d5af78a6e4f3fa61bfabd8f8edb8932f1ec688c391e",
    "s": 61512
   },
   {
-   "p": "assets/webworkerAll-8qHv-OYm.js",
-   "h": "7a6e488aeb80cbc5fc06abee2bec0e01cd4953f1006f0be00e84b6ad4b797317",
+   "p": "assets/webworkerAll-DOhpuID6.js",
+   "h": "3bd47469af99f92f21b9e6aad0c0fb25a0588a6109e24fec839af8028482d64f",
    "s": 15364
   },
   {
@@ -3411,7 +3411,7 @@
   },
   {
    "p": "index.html",
-   "h": "18ec2f855771d66db89cf0563742a0803c3d54271d78aa3a657d6165a24d7629",
+   "h": "b7915f7f8ccfcce4a0ad743647c3af1f86cc837ccc4b21c782904d858fa09856",
    "s": 493
   }
  ]
