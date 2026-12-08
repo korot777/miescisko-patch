@@ -1,8 +1,8 @@
 {
- "version": "0.12.142",
+ "version": "0.12.143",
  "shell": 1,
- "notes": "0.12.142 — ujednolicone stroje Adama, Patrycji, Agnieszki, Matiego i Meziego.",
- "date": "2026-12-08T14:02:36.383Z",
+ "notes": "0.12.143 — przybliżenie kamery, większy portret i strzałki HUD-u dopasowane do kadru.",
+ "date": "2026-12-08T15:54:10.052Z",
  "files": [
   {
    "p": "assets/adam_bark_boss1-DbVFpaHd.ogg",
@@ -465,8 +465,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-_5aNe4vW.js",
-   "h": "209cfee52de445814b40e9ca780f2fa95890ba5c2b4ef1d4383c7a4afe9c4a8f",
+   "p": "assets/browserAll-psjPrvZV.js",
+   "h": "2d29b210393e8e2f4152d3fbbbc33a44c2321cdce46b28d350b250d6339a0409",
    "s": 44024
   },
   {
@@ -475,8 +475,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-Cjb3I_AO.js",
-   "h": "b4fdf9fbd849ad618f8d43509c050184e5882968952ae6a8a0ff68436c1a849c",
+   "p": "assets/CanvasRenderer-CWpt4zZW.js",
+   "h": "f53d753bcf29ff7ba75277a753bf23f033522e218329e08b866fc9993c2287f6",
    "s": 17893
   },
   {
@@ -1130,8 +1130,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-CvrDNyU1.js",
-   "h": "ef616dbdc11b6a1ec6456f5f881ee436658c1f39a4787a4b3a3ebff43d5186de",
+   "p": "assets/getTexelRangeRects-CvFCFVtP.js",
+   "h": "d28434abff374ac728d4e8667aeca610d9dbc5e365fbf2d8eb19288a1612ab3f",
    "s": 11495
   },
   {
@@ -1310,9 +1310,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-C1u7R1Tk.js",
-   "h": "f690400340cf7c196c98b2a81784bab54d4458c4681419889e6806503d626768",
-   "s": 1296898
+   "p": "assets/index-C3Pp8ndN.js",
+   "h": "fa47554db9dbd44b4ec672c9a0eecc30600a1eb4a9cb1f8a0b56fcbbfccc4d2a",
+   "s": 1297538
   },
   {
    "p": "assets/index-CQJe_KYr.css",
@@ -2505,9 +2505,9 @@
    "s": 62863
   },
   {
-   "p": "assets/PixiRenderer-DLMbAUzF.js",
-   "h": "ca476f4cdb7dcfaeb6e312c396ec547a93b95321e296bab30cff44437589202e",
-   "s": 359633
+   "p": "assets/PixiRenderer-Bbn4kk_g.js",
+   "h": "a331e1f03f4417e026ab5adb6695e543e6ff0375be46079268f6ec14201e3a6c",
+   "s": 359740
   },
   {
    "p": "assets/portrait_adam-CAEKXde_.jpg",
@@ -2760,8 +2760,8 @@
    "s": 57669
   },
   {
-   "p": "assets/RenderTargetSystem-CniqzHQW.js",
-   "h": "ef141d6737f1adfa7837970653da23b93262abaec9867e597a0304474ce3227f",
+   "p": "assets/RenderTargetSystem-P3V92Ohx.js",
+   "h": "09467c73ffb45964179b3042cda1721d747f0ced09b5c4c35ec8eb2d5e33f952",
    "s": 54736
   },
   {
@@ -3265,33 +3265,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-CnyqXWmn.js",
-   "h": "35543cb81346fadcd984bcec9099e14c956760f6f83ebc1ff3033276a9dd740a",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DlwmsQtG.js",
-   "h": "16aef21986f4ed9dbffed62f18b8effff5f0e7669649ebe2bc00cc4949df528e",
+   "p": "assets/web-Ch_qWxG7.js",
+   "h": "39d056854173167b7e586feb6eeb26cd39e80725f9de9c6a3a1e4af10542ca1a",
    "s": 8672
   },
   {
-   "p": "assets/web-TaSKFzT6.js",
-   "h": "5692500bb74bd828a7125318d3a2e973e986d5200e8b1a43354ac4ffa595f37d",
+   "p": "assets/web-DOJVIdTT.js",
+   "h": "6f43b70964078c24d1f07f7fecd78f7593f407bc2cacfb34894c6e0e8c3efa2c",
+   "s": 842
+  },
+  {
+   "p": "assets/web-DX97taB7.js",
+   "h": "df2022669f97d8b33365051c0ede406966673666e1ba3f10920e797ffa70d0c0",
    "s": 1245
   },
   {
-   "p": "assets/WebGLRenderer-BXHQeYMZ.js",
-   "h": "4e232d750607c7bf69eeaee5af80080d18103d259dd5bb011c8aa33f49eaaf4e",
+   "p": "assets/WebGLRenderer-Cm-LwXu7.js",
+   "h": "9f2fb975a211141fa5e20bc690f230b25278c4ee4fafcf3c43728762f4d9ef74",
    "s": 76867
   },
   {
-   "p": "assets/WebGPURenderer-DKgT8vbl.js",
-   "h": "1976253057196e3c5095c960cc8191e2e8f43179236299cf09fb8ecd489fea4a",
+   "p": "assets/WebGPURenderer-DYvDrWb7.js",
+   "h": "d41798894a5c70a680162e3a410517feefab2b412dc94bf946ff0732a50837b5",
    "s": 61512
   },
   {
-   "p": "assets/webworkerAll-Bs9vOfPk.js",
-   "h": "c1f79e6a27d05d437ac8415577fe902c0a9f410f9bfe1feedf4f578f75c70de9",
+   "p": "assets/webworkerAll-C3DbyiUK.js",
+   "h": "53b25fa7b5eab95e028ee644a4680bea808bf9b95da05d243acf427934391e17",
    "s": 15364
   },
   {
@@ -3321,7 +3321,7 @@
   },
   {
    "p": "index.html",
-   "h": "0c01699a9631456e868d187a7c05910fd92064a55aa0ef50f534e636d1a2c970",
+   "h": "aa5df6908ad1c8aca8e46f1c3d26db28d0beb6a77cea09adbb15d9d63751eb9c",
    "s": 493
   }
  ]
