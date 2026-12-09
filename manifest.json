@@ -1,32 +1,32 @@
 {
- "version": "0.12.159",
+ "version": "0.12.160",
  "shell": 1,
- "notes": "Żywa postać: tułów na sprężynie, rzucony cień, obrót przez bok; zabici wrogowie pękają, odrzut kamery.",
- "date": "2026-12-09T12:24:47.515Z",
+ "notes": "Własne podłoża miast i UE, rzadsze i większe ozdoby, bez studni; Zakopane, Dolina i Chełm poprawione.",
+ "date": "2026-12-09T12:57:55.834Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-BYnntnUt.js",
-   "h": "04a8804d3e191ef085c4e578c3f3a95f0b540bc32e95cefe61e73ad0c8825051",
+   "p": "assets/CanvasRenderer-DUiv4dAr.js",
+   "h": "344a9c6ce3bf903331d7a64edc4bf91ba664a7829eabb8a5df3a78ac216ba02f",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-wTAq6zS6.js",
-   "h": "32325fcf6f0570200c2cedb36f4966fe5a58dbbcf16504c2477c48ae03db205f",
-   "s": 363690
+   "p": "assets/PixiRenderer-CDlZCaIt.js",
+   "h": "5f0e72f6fe72289a2339694d5bd5922fa9946c1d66965364ecf68fc15a6a0ec1",
+   "s": 363800
   },
   {
-   "p": "assets/RenderTargetSystem-CUqbNjdw.js",
-   "h": "2db34272a8e952d31fcd00d61cf9efcb6defee60e85c2124b2b42cf96036486a",
+   "p": "assets/RenderTargetSystem-DO3LCqLr.js",
+   "h": "53d3bf488af547269fc12e7d7611dc6ceb3d38fa44133ee5643cddbce7b588e3",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-Dv4vOMho.js",
-   "h": "cf584900286137b107dad876cfbc009c97a79da2bf54aa798f8f729bf10a7c32",
+   "p": "assets/WebGLRenderer-C218rRrS.js",
+   "h": "25d0ba1cebedf79393118edcd173b8e1862f7e219efd221603b82f3a3d45a001",
    "s": 76867
   },
   {
-   "p": "assets/WebGPURenderer-D-SymmFm.js",
-   "h": "e34a0cb237da5fbcf62f1c32cc6e5bb384ab08e18f2ec98e5929e5877c1c4525",
+   "p": "assets/WebGPURenderer-CX-3_XC5.js",
+   "h": "b9e309f27e9fa5e5cb3c4dbd99f222ceecc46232b2d45d447728ceb9f0f30752",
    "s": 61512
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-K7Fv5p7e.js",
-   "h": "3dfbfa0e19755a886f7f657995110b8ee02f360e8e68b19e46a614159012d389",
+   "p": "assets/browserAll-BqITiiEH.js",
+   "h": "fee6dac7900fd33baa33d05d02fffbcf3e899bb1ceb47de0500215786be3277e",
    "s": 44024
   },
   {
@@ -1165,8 +1165,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-BNtJID2G.js",
-   "h": "2467f337a1e80fb89630a80bc60d5b8949d17765543b413e721cd8714251286f",
+   "p": "assets/getTexelRangeRects-7tFu7ear.js",
+   "h": "5600a3168c89a74f617bf236e9f58a2e99c64b0389f1b5d7a6d835f65deb1218",
    "s": 11495
   },
   {
@@ -1200,6 +1200,26 @@
    "s": 12684
   },
   {
+   "p": "assets/ground_city_brick-D3DISKLC.png",
+   "h": "b70fa8b13feaed95de45a64ed43dcad50f7d00ab778276781cc919f0cb612246",
+   "s": 511570
+  },
+  {
+   "p": "assets/ground_city_brick_sand-Cw0fTax8.png",
+   "h": "fa57a2de03d638055e2ed13986e689ed5302eac76d84fef724abe03135c5e031",
+   "s": 517966
+  },
+  {
+   "p": "assets/ground_city_rubble-BeHNUhau.png",
+   "h": "16c76c0975966a39acb06ef1c705488b4186d2b163673ca0c7f51df9da8308ec",
+   "s": 540674
+  },
+  {
+   "p": "assets/ground_city_slabs-Bi2Q3W6c.png",
+   "h": "e345f669590e83760da6f2201072b3e3f6da07954e67392265dbc864f3718add",
+   "s": 435484
+  },
+  {
    "p": "assets/ground_cobble-BGmhqiG7.png",
    "h": "d54b2b7cd2fb10dcc919ba0bf3173b1e471be13c2d1a23f2e56605f868f0afc3",
    "s": 494001
@@ -1228,6 +1248,11 @@
    "p": "assets/ground_sanatorium-BgNQtMw6.png",
    "h": "62727a49b11a7c675ee7ea35db3b62d76375083d5f60ccd6d00233cf8af6ff29",
    "s": 541018
+  },
+  {
+   "p": "assets/ground_ue_herringbone-BVgpNrEt.png",
+   "h": "d7a497564427c5ae58c418dad6ff5a27ce8847c85040dbe2f527c1efad25b24b",
+   "s": 423075
   },
   {
    "p": "assets/ground_village-B-f6QV6d.png",
@@ -1345,14 +1370,14 @@
    "s": 94826
   },
   {
+   "p": "assets/index-Bp1L-h0G.js",
+   "h": "17632e8bc1e0d12a6ae6a269dbd3a2585517f58426b826dce5f39469a4a879c0",
+   "s": 1299359
+  },
+  {
    "p": "assets/index-Cmld-5R6.css",
    "h": "fb3e961abb3e2a605612f77cac6eb58c0f903fefcbe6f4b2cd16eb6c4ed89ce3",
    "s": 142006
-  },
-  {
-   "p": "assets/index-DPjUbGxQ.js",
-   "h": "49cf1df3d098635392bd725468865c3aaabfdad2454f826c714f255299dace7f",
-   "s": 1297963
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3360,23 +3385,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BZlHcbvX.js",
-   "h": "bd7e8f0cd9ed241d593927e800baee4e0a347ddfab9145a72f7bb50c76167404",
+   "p": "assets/web-BDlXA-_Z.js",
+   "h": "1f44c9fe355af895cbc5d314c13cca3def27f629a41942dc5a7c92cf9677ef1d",
    "s": 842
   },
   {
-   "p": "assets/web-Bn4YppwG.js",
-   "h": "34808fc276a0227462c40e60b39d45654563a881c464c562f0c176a748772269",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-CEEV29zm.js",
-   "h": "551368f108b69a570683830305fda9d72ffd7e9632088a1d76644784fe5be0d2",
+   "p": "assets/web-D7VgaOrQ.js",
+   "h": "5b31fcf3b59d95043596b0a0689977c1c0be53b004ae415193ed314b19a52bdb",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-ntJoFbpX.js",
-   "h": "9a7c104be98b468251eb79c4db7732e1f04a6f3b7c1e8bbbae73ad95f148742c",
+   "p": "assets/web-DrcHBode.js",
+   "h": "36b4c9a0b0ac9c82aa6c7287152288e084e33f4d6779f1ec31bb62d1b4175ff2",
+   "s": 1245
+  },
+  {
+   "p": "assets/webworkerAll-B31WmRGv.js",
+   "h": "4d811cd0a099a0ee08c57daf665ed38826b558408916e9deecd066d32f62fc10",
    "s": 15989
   },
   {
@@ -3406,7 +3431,7 @@
   },
   {
    "p": "index.html",
-   "h": "9138005dac8c0a72fb6896fa22de7ff38bf4801952a8dd3fc9111847be251e7a",
+   "h": "ab5c55332b89289a62598877dc356681df1f69fc00885c857da8a13f8c9973c8",
    "s": 493
   }
  ]
