@@ -1,32 +1,32 @@
 {
- "version": "0.12.158",
+ "version": "0.12.159",
  "shell": 1,
- "notes": "Hitbox postaci dopasowany do sylwetki skórek; bossowie celują w postać, ataki po ziemi w stopy; czytelniejsze ostrzeżenia.",
- "date": "2026-12-09T12:13:08.995Z",
+ "notes": "Żywa postać: tułów na sprężynie, rzucony cień, obrót przez bok; zabici wrogowie pękają, odrzut kamery.",
+ "date": "2026-12-09T12:24:47.515Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-DRP9-BKL.js",
-   "h": "74b90017416072468455e01fead2dd870cef7c3edfbdc3a3cc5d655c2043b15c",
+   "p": "assets/CanvasRenderer-BYnntnUt.js",
+   "h": "04a8804d3e191ef085c4e578c3f3a95f0b540bc32e95cefe61e73ad0c8825051",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-C98AcjjK.js",
-   "h": "cda4182fe2223a9e37d10b26a0c9913aa7de30f38b83586d8afd1efc33f370ca",
-   "s": 361887
+   "p": "assets/PixiRenderer-wTAq6zS6.js",
+   "h": "32325fcf6f0570200c2cedb36f4966fe5a58dbbcf16504c2477c48ae03db205f",
+   "s": 363690
   },
   {
-   "p": "assets/RenderTargetSystem-8_CLxSxw.js",
-   "h": "80264fe55d7279ce826c3b9c1cd4677bf8b7859f8a212915180257b4fb8c9655",
+   "p": "assets/RenderTargetSystem-CUqbNjdw.js",
+   "h": "2db34272a8e952d31fcd00d61cf9efcb6defee60e85c2124b2b42cf96036486a",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-BBo_GhWf.js",
-   "h": "22522a212555e6f8ec890869f1e52e2bcdc0f3aa5a36b25713082e8fc3ce8713",
+   "p": "assets/WebGLRenderer-Dv4vOMho.js",
+   "h": "cf584900286137b107dad876cfbc009c97a79da2bf54aa798f8f729bf10a7c32",
    "s": 76867
   },
   {
-   "p": "assets/WebGPURenderer-BSwiC08I.js",
-   "h": "8302c7ad1abd82fb2a940703f66190ed3dd8ed1bd6509d179acc6214310789ae",
+   "p": "assets/WebGPURenderer-D-SymmFm.js",
+   "h": "e34a0cb237da5fbcf62f1c32cc6e5bb384ab08e18f2ec98e5929e5877c1c4525",
    "s": 61512
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-CigV3smm.js",
-   "h": "e39e028fc86d49fee83d2caa14758d4bc90fa37ab1a1ed955c5906ff583d14ca",
+   "p": "assets/browserAll-K7Fv5p7e.js",
+   "h": "3dfbfa0e19755a886f7f657995110b8ee02f360e8e68b19e46a614159012d389",
    "s": 44024
   },
   {
@@ -1165,8 +1165,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-B0l8MNVb.js",
-   "h": "9620bf9babc7a4679799b6cb13ea875adcdbf94bf6219f752afdd2258afb514e",
+   "p": "assets/getTexelRangeRects-BNtJID2G.js",
+   "h": "2467f337a1e80fb89630a80bc60d5b8949d17765543b413e721cd8714251286f",
    "s": 11495
   },
   {
@@ -1345,14 +1345,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BThdikjp.js",
-   "h": "602271f00ef13606f18d99f37a3d0f97a6b786cb0950b1adf0e113b9a25b2d17",
-   "s": 1291837
-  },
-  {
    "p": "assets/index-Cmld-5R6.css",
    "h": "fb3e961abb3e2a605612f77cac6eb58c0f903fefcbe6f4b2cd16eb6c4ed89ce3",
    "s": 142006
+  },
+  {
+   "p": "assets/index-DPjUbGxQ.js",
+   "h": "49cf1df3d098635392bd725468865c3aaabfdad2454f826c714f255299dace7f",
+   "s": 1297963
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3360,23 +3360,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BH_6Wfcc.js",
-   "h": "37278945f4c06a5eab6b2719b669fa8a54442aa6ea72c635df688c331d56e177",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-aNww-wn6.js",
-   "h": "f40a56da6699e3fefa8d820c24daeac9e0e873f25a29b8316de1edb32711160b",
+   "p": "assets/web-BZlHcbvX.js",
+   "h": "bd7e8f0cd9ed241d593927e800baee4e0a347ddfab9145a72f7bb50c76167404",
    "s": 842
   },
   {
-   "p": "assets/web-hRA8jxqc.js",
-   "h": "8897b07e7fe8f11cd0a8f32ff1ff9bf6599f540347161e65f4d1e9009402fc1e",
+   "p": "assets/web-Bn4YppwG.js",
+   "h": "34808fc276a0227462c40e60b39d45654563a881c464c562f0c176a748772269",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-CEEV29zm.js",
+   "h": "551368f108b69a570683830305fda9d72ffd7e9632088a1d76644784fe5be0d2",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-BWu2gENu.js",
-   "h": "7dbb6b74fcd02cb1f8cd4e5f991a1a37fd3d62d081f778fc6b769c4f9578ae8b",
+   "p": "assets/webworkerAll-ntJoFbpX.js",
+   "h": "9a7c104be98b468251eb79c4db7732e1f04a6f3b7c1e8bbbae73ad95f148742c",
    "s": 15989
   },
   {
@@ -3406,7 +3406,7 @@
   },
   {
    "p": "index.html",
-   "h": "e9dfa517f52a7dbea409144b99c1d3d165801c0764ee06e1fe33f6c71fe754e2",
+   "h": "9138005dac8c0a72fb6896fa22de7ff38bf4801952a8dd3fc9111847be251e7a",
    "s": 493
   }
  ]
