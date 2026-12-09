@@ -1,9 +1,39 @@
 {
- "version": "0.12.155",
+ "version": "0.12.156",
  "shell": 1,
- "notes": "Nowa grafika skorki Agnieszka na Gali.",
- "date": "2026-12-08T23:53:25.971Z",
+ "notes": "Usunięto tryb Zejście (beta).",
+ "date": "2026-12-09T12:09:04.819Z",
  "files": [
+  {
+   "p": "assets/CanvasRenderer-BjqzxrHm.js",
+   "h": "303a111471800d53e063d98b688613c4d802aacec9c909ad4547db1dc1b1ebd3",
+   "s": 17893
+  },
+  {
+   "p": "assets/PixiRenderer-7bf8EnG1.js",
+   "h": "68fbbc8659974af4f10dab81ab477aa76ab8c81d2f861e2172a18d8efb300c01",
+   "s": 361854
+  },
+  {
+   "p": "assets/RenderTargetSystem-C5r9svDb.js",
+   "h": "089e13442a901b6298b36689e1fb723f1d034413296f2c2961cb879779272c72",
+   "s": 54736
+  },
+  {
+   "p": "assets/WebGLRenderer-DA_fnLjO.js",
+   "h": "69936718f3eb2862e4b2506024ce9d4edd2c9d98364a9ce0f6d52fa9db357f41",
+   "s": 76867
+  },
+  {
+   "p": "assets/WebGPURenderer-D40Cgkyx.js",
+   "h": "528370e9b9293c3a203d478e61c966bd8dc9392cdd2a2a9f857ea3994cd174fe",
+   "s": 61512
+  },
+  {
+   "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
+   "h": "8b1ea412679c6f827eaad5f20fad7a52fb86ccd577e23e4b3a36754f1b9e4c27",
+   "s": 2895665
+  },
   {
    "p": "assets/adam_bark_boss1-DbVFpaHd.ogg",
    "h": "9d6b8a1ceb4d7fd3de52cffe090a9865100eb3bb0d98bafe77e445b26a868bfe",
@@ -138,11 +168,6 @@
    "p": "assets/ambient_pigeon_fly-BPlGDGST.png",
    "h": "fcf1bf4dcd0e018462cd031dc974f15b4b2e91646f0d18578426ec3fc53fb21d",
    "s": 14080
-  },
-  {
-   "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
-   "h": "8b1ea412679c6f827eaad5f20fad7a52fb86ccd577e23e4b3a36754f1b9e4c27",
-   "s": 2895665
   },
   {
    "p": "assets/ball_fire-xOr_N68K.ogg",
@@ -470,19 +495,14 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-JHcv7i4q.js",
-   "h": "5cbac377d3e0c01d7a3d58ec1987508cbdc9b6603661d024fa4e99a317e27863",
+   "p": "assets/browserAll-B1927G2U.js",
+   "h": "d4ae4ce98afb7ace0c25f1186652dd6333cd75e37522dc6f75856d966e192a33",
    "s": 44024
   },
   {
    "p": "assets/bubble_hit-COOnqoAP.ogg",
    "h": "0c5c0a31b360c87703916deee9b8b0b928267090b7951f412645da6533947f01",
    "s": 4887
-  },
-  {
-   "p": "assets/CanvasRenderer-oLGQ-Bg1.js",
-   "h": "c3ef86300172df9fd0615e63074c16cf06daac2f8a6d655f8328d156ed0f8acd",
-   "s": 17893
   },
   {
    "p": "assets/char_adam-BsvbVi1c.png",
@@ -1145,8 +1165,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-DiOvVrQo.js",
-   "h": "072d2cbd2e43253580e84a9763e5d6d2f8cf5a9d14e4acc58e0d2fdebc0ec992",
+   "p": "assets/getTexelRangeRects-BZGh7PdE.js",
+   "h": "13484667158c1004bea9bf31421863139e06d20dd8803c0a8045633de8cf50ef",
    "s": 11495
   },
   {
@@ -1325,14 +1345,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-C6rIXrRd.js",
-   "h": "44b4ce35c3fbd1bbc0848199657fb68bb015d37edd66f8ea0d113484b07c032b",
-   "s": 1315800
+   "p": "assets/index-CLeBlqfV.js",
+   "h": "79941923f7919f3e9c4e637349cc8b2481eb1c54ce73b978d8d695fdab365f17",
+   "s": 1288422
   },
   {
-   "p": "assets/index-CPNXZ3SG.css",
-   "h": "696d46e9c66266af90333b080b0c1a63132bdbe3af8f54905e09065011a193da",
-   "s": 142487
+   "p": "assets/index-Cmld-5R6.css",
+   "h": "fb3e961abb3e2a605612f77cac6eb58c0f903fefcbe6f4b2cd16eb6c4ed89ce3",
+   "s": 142006
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -2525,11 +2545,6 @@
    "s": 62863
   },
   {
-   "p": "assets/PixiRenderer-D-lOlNqo.js",
-   "h": "a4019a45d44b998a81ec57e20d544b52bfabb58cdac06ade0e38b1f49841f1dd",
-   "s": 361854
-  },
-  {
    "p": "assets/portrait_adam-CAEKXde_.jpg",
    "h": "ad41ee4b3372b04163557827f2dc4e0d2bb9a2e67e7f2e4bbff432474d6866c7",
    "s": 89139
@@ -2700,14 +2715,14 @@
    "s": 37967
   },
   {
-   "p": "assets/prop_bush-CtOn_Qy8.png",
-   "h": "8b0b066b0be6109b1e794b8d90d8311b1bc43afa7b344baaff1e641756d59745",
-   "s": 19675
-  },
-  {
    "p": "assets/prop_bus_stop-CE-_PeqG.png",
    "h": "e06136ecbd5f0bbd2cde232ce53fd1e08b68dc82f4c8cfdadfda4e83430cc4c2",
    "s": 133446
+  },
+  {
+   "p": "assets/prop_bush-CtOn_Qy8.png",
+   "h": "8b0b066b0be6109b1e794b8d90d8311b1bc43afa7b344baaff1e641756d59745",
+   "s": 19675
   },
   {
    "p": "assets/prop_car-D8UiFrqU.png",
@@ -2848,11 +2863,6 @@
    "p": "assets/prop_zakopane_snowman-BcTkrFhh.png",
    "h": "b0262051db74648483c96a523fd108a09c6fd8d0a697bf6651dfc73ef92619c9",
    "s": 29248
-  },
-  {
-   "p": "assets/RenderTargetSystem-pX55kw5Y.js",
-   "h": "13fddf34dfeed5b8cec43267147f6bdf67d2896e767a6e88880ef6e78a9299cb",
-   "s": 54736
   },
   {
    "p": "assets/robert_bark_boss1-BOR6FfXi.ogg",
@@ -3355,33 +3365,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-Bg5Ddhe4.js",
-   "h": "53492e61acf5e471c3b4c81a2909c85a4d90ec66fd8228254d7076b1569efc6e",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DHeB-nOx.js",
-   "h": "2fccdbcadc9ac79aabe2897f7d4168b216c114ffb602f9fb228e1792dede10f7",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DjcOKlNd.js",
-   "h": "0d874e28ec4e4f5266d0ed1330e4903c9c08233819d0dde1cebfda98f3a08558",
+   "p": "assets/web-C2Bq6O-L.js",
+   "h": "28c50f662f8363367aa48d279c390d5738f1130f105d68e075811a7c8b43500c",
    "s": 1245
   },
   {
-   "p": "assets/WebGLRenderer-Bb5V1hkT.js",
-   "h": "fdb5d1208f69fa6abee99917ad614bd59b7d9d1e8d74787bd6934933fdeab2ec",
-   "s": 76867
+   "p": "assets/web-DGgniRyH.js",
+   "h": "5f1a25336a09518a01d4ac90701ee093bed405d4ef2f177c2f78d8599c944684",
+   "s": 842
   },
   {
-   "p": "assets/WebGPURenderer-BjVy5wrJ.js",
-   "h": "5946f675e453a006673b972f64e5711fad4a4522f0c3a378cad97678643bc3e1",
-   "s": 61512
+   "p": "assets/web-DfbaP1Wp.js",
+   "h": "ba2e19439d6055709f4e188305d101f1c50431f114adc6050816615277cb877a",
+   "s": 8672
   },
   {
-   "p": "assets/webworkerAll-BscZ_HzS.js",
-   "h": "1e7d5faf8ad27f72f030b43b2ea290aa4f06008967c7dd5b7b5181bf4bf37c27",
+   "p": "assets/webworkerAll-wPfyrxAK.js",
+   "h": "377a8cbc75fe96f78b1de3afe72da8184b60ed4ec8362fee6e691c8ff4c29829",
    "s": 15989
   },
   {
@@ -3411,7 +3411,7 @@
   },
   {
    "p": "index.html",
-   "h": "c703958c6bd0bcc83fc9a7fabd4afbc40f2bcd4073966adbe2fd9cedd9308b07",
+   "h": "5c22d78dd40b138d58c9c46b5434c372f591c4184ff2e41d21fdb99e3e3749c1",
    "s": 493
   }
  ]
