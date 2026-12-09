@@ -1,32 +1,32 @@
 {
- "version": "0.12.160",
+ "version": "0.12.161",
  "shell": 1,
- "notes": "Własne podłoża miast i UE, rzadsze i większe ozdoby, bez studni; Zakopane, Dolina i Chełm poprawione.",
- "date": "2026-12-09T12:57:55.834Z",
+ "notes": "Płynniejsza pogoda, tańsze oświetlenie nocy i mniej pracy procesora przy tłumie.",
+ "date": "2026-12-09T13:01:58.731Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-DUiv4dAr.js",
-   "h": "344a9c6ce3bf903331d7a64edc4bf91ba664a7829eabb8a5df3a78ac216ba02f",
+   "p": "assets/CanvasRenderer-DoctilEX.js",
+   "h": "7b97d9cde4eccdbcf3b73c112110039a312a168b81faf48a5ca24e4fc2d09752",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-CDlZCaIt.js",
-   "h": "5f0e72f6fe72289a2339694d5bd5922fa9946c1d66965364ecf68fc15a6a0ec1",
-   "s": 363800
+   "p": "assets/PixiRenderer-CUslXWmd.js",
+   "h": "3e7e126d765c912d47d4568bedaad1df107f2ca8b6406e6fc52ad8297a8894fa",
+   "s": 367987
   },
   {
-   "p": "assets/RenderTargetSystem-DO3LCqLr.js",
-   "h": "53d3bf488af547269fc12e7d7611dc6ceb3d38fa44133ee5643cddbce7b588e3",
+   "p": "assets/RenderTargetSystem-DO8eg2N7.js",
+   "h": "1cb02715f8fc17f1fdf4dc5c05dfb5cafe3e9fd70390be4fb5db1e822c5f2761",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-C218rRrS.js",
-   "h": "25d0ba1cebedf79393118edcd173b8e1862f7e219efd221603b82f3a3d45a001",
+   "p": "assets/WebGLRenderer-Bnf7aWCh.js",
+   "h": "c8326ed01f36087ec6783cedb01859e0a87235c38a1fa00f52cf3642081a9649",
    "s": 76867
   },
   {
-   "p": "assets/WebGPURenderer-CX-3_XC5.js",
-   "h": "b9e309f27e9fa5e5cb3c4dbd99f222ceecc46232b2d45d447728ceb9f0f30752",
+   "p": "assets/WebGPURenderer-CFuhRVbO.js",
+   "h": "8cc604e091e8fe563d566d89ca03952e106bb4311a888691912b6ba69596a491",
    "s": 61512
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-BqITiiEH.js",
-   "h": "fee6dac7900fd33baa33d05d02fffbcf3e899bb1ceb47de0500215786be3277e",
+   "p": "assets/browserAll-ByYsOgy5.js",
+   "h": "bca0b75d7140017e43dac6db27c9cf4e99897d5addcdd609f6b71a903cbc2a07",
    "s": 44024
   },
   {
@@ -1165,8 +1165,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-7tFu7ear.js",
-   "h": "5600a3168c89a74f617bf236e9f58a2e99c64b0389f1b5d7a6d835f65deb1218",
+   "p": "assets/getTexelRangeRects-DbtFP_TW.js",
+   "h": "ee2e2ae639de7865065e5b08f7f2c5f010fa9403daf11d8429bc78ee097a420c",
    "s": 11495
   },
   {
@@ -1370,9 +1370,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-Bp1L-h0G.js",
-   "h": "17632e8bc1e0d12a6ae6a269dbd3a2585517f58426b826dce5f39469a4a879c0",
-   "s": 1299359
+   "p": "assets/index-CUwUHgwr.js",
+   "h": "52faf28369d907787a9c32f7602c521e2342525ad1d7629555e4a43ab2aa2905",
+   "s": 1299260
   },
   {
    "p": "assets/index-Cmld-5R6.css",
@@ -3385,23 +3385,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BDlXA-_Z.js",
-   "h": "1f44c9fe355af895cbc5d314c13cca3def27f629a41942dc5a7c92cf9677ef1d",
+   "p": "assets/web-5H8_aFi1.js",
+   "h": "3887aca248cbfec397ff2500d510b0bf01ff9278ff9fa747f4f53662acdbdc60",
    "s": 842
   },
   {
-   "p": "assets/web-D7VgaOrQ.js",
-   "h": "5b31fcf3b59d95043596b0a0689977c1c0be53b004ae415193ed314b19a52bdb",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DrcHBode.js",
-   "h": "36b4c9a0b0ac9c82aa6c7287152288e084e33f4d6779f1ec31bb62d1b4175ff2",
+   "p": "assets/web-CwqE1aFt.js",
+   "h": "1800891e12847dbaa81d1973087eeb2b5cad14ac8ae26fa19f5eaa9125033f72",
    "s": 1245
   },
   {
-   "p": "assets/webworkerAll-B31WmRGv.js",
-   "h": "4d811cd0a099a0ee08c57daf665ed38826b558408916e9deecd066d32f62fc10",
+   "p": "assets/web-DHrpXeDl.js",
+   "h": "fe004227d0e309a9dc0a49e7d21448df2b48becd9e0693c0429adc417fa87f79",
+   "s": 8672
+  },
+  {
+   "p": "assets/webworkerAll-wDvDD9UG.js",
+   "h": "2d7c339524d1568b0fc2c81c754ba0dbf705602ef0469e4e422a10c0faae486f",
    "s": 15989
   },
   {
@@ -3431,7 +3431,7 @@
   },
   {
    "p": "index.html",
-   "h": "ab5c55332b89289a62598877dc356681df1f69fc00885c857da8a13f8c9973c8",
+   "h": "57fa11f5c5ecf35e929a5c5290ff4447feb582104446d702a4402c2fd1291bb5",
    "s": 493
   }
  ]
