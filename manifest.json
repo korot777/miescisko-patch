@@ -1,32 +1,32 @@
 {
- "version": "0.12.171",
+ "version": "0.12.172",
  "shell": 1,
- "notes": "Nowe kępki trawy, place bez granatowych kwadratów",
- "date": "2026-12-09T22:40:21.310Z",
+ "notes": "Ręcznie rysowane kępki trawy i kwiatki, place bez granatowych kwadratów",
+ "date": "2026-12-09T22:44:08.939Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-CI0cb6r-.js",
-   "h": "8c584f508ef74345520b300fe4c599a630daa7c934ba4f7c09f0adf836840198",
+   "p": "assets/CanvasRenderer-kha2jHvB.js",
+   "h": "e4989d498e86f44efe9798872c01dd4eb30c4dae6852039e0961a335b9d44ec0",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-C9J22Rjh.js",
-   "h": "b84b12c56a2542b05a2b556b0d8f7d3aadb2e6e05171a22d764c9cd90549acb7",
+   "p": "assets/PixiRenderer-DHrL6_7_.js",
+   "h": "1de5ac84d5d527d3defe07bee6ea86505ed34eda43906ef27fa1041dba65a28e",
    "s": 431095
   },
   {
-   "p": "assets/RenderTargetSystem-WdIdRNpu.js",
-   "h": "36b6366fcb52e62b6f3de8ee2e868fe59bfe3d034ad7138d610b1ed0e04f5290",
+   "p": "assets/RenderTargetSystem-C0pBW3e9.js",
+   "h": "bc2c99e011223a72dd968ac79d33b37f4f65790830691ed7974b499a4bbec8ce",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-CbHOQvcG.js",
-   "h": "d6efc82414fa1712743bb96e3624b4543902b942cde3ce31d957f891dbe5b75f",
+   "p": "assets/WebGLRenderer-BbhGU1fY.js",
+   "h": "bb8237f49562525655339d0ff9cece8b594e4edf90eab78e0a1215b721c84946",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-0zyMBR9t.js",
-   "h": "4e9e7821762a87d4340f2f2784fb6eb261bf85312820c0f6d6d66cec2304ece7",
+   "p": "assets/WebGPURenderer-Dv8WfJPM.js",
+   "h": "3529e71f4b1aed24a8aa87296a626032d1c6bdcdb94a7adef076a255684113c6",
    "s": 61514
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-B-Sl5V12.js",
-   "h": "074b31d2dbb7987e22c8ad4339c20de6e4ebdbb6434dbd841988bdf79d9abdae",
+   "p": "assets/browserAll-WKaf6nv1.js",
+   "h": "467583b657b47277c461edf458110f6f0ba93828335fb4b4469d18aaf041bd00",
    "s": 44024
   },
   {
@@ -633,6 +633,21 @@
    "p": "assets/decal_crater-BsjqKwBF.png",
    "h": "372681f6f1c0033c1c0fae3afb693b27d470dc3e4f0f1e600c4feba4a7b9bdd2",
    "s": 86245
+  },
+  {
+   "p": "assets/decal_flowers-rVlNw_MI.png",
+   "h": "5d3ec1d3ba906a0a64f9c66b79497ac95f65bcda22dfcd13b33e31146af26033",
+   "s": 8236
+  },
+  {
+   "p": "assets/decal_flowers_b-boaWOIVE.png",
+   "h": "b9427c4a714a59281690038a4a3bbfc5f38487588d189d6a39e842f7d684b5d4",
+   "s": 8079
+  },
+  {
+   "p": "assets/decal_flowers_c-DiHgmGpa.png",
+   "h": "e59bf5fe86d896fbcb1ec209712b20e38d0d480d99288f1d255572263e44b5c1",
+   "s": 8109
   },
   {
    "p": "assets/decal_puddle-BHIPvvph.png",
@@ -1310,8 +1325,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-D8Bjq_ih.js",
-   "h": "3df059b795a32ebafd343d064ea33f2489c2eccb25387f1b582ad8467947e87b",
+   "p": "assets/getTexelRangeRects-CA4wivK6.js",
+   "h": "35881bce8c3f9a416c48d3b346b8d23b2783ace58bb5d8ce82b0bdc8c2a982d6",
    "s": 10380
   },
   {
@@ -1515,14 +1530,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CbraSi6P.js",
-   "h": "fef09bc205445e7888cf1b65bc70a81604d888f866647fdffba2f73b6eb9ccb0",
-   "s": 1332304
-  },
-  {
    "p": "assets/index-D7JXnkuX.css",
    "h": "2e402f60cf7e248cf2a9d7390a454b913d4692d2b9abfd3bff682cb8e8f1b2cd",
    "s": 143632
+  },
+  {
+   "p": "assets/index-DrljCMHe.js",
+   "h": "e711c42f0664d22d58d902107312ce2ff22dfacf3d7d1289c62ac467e32a1249",
+   "s": 1332921
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -2915,6 +2930,11 @@
    "s": 75261
   },
   {
+   "p": "assets/prop_flowers-CDVP1qD5.png",
+   "h": "1796af7c3bc34a7274a4dd52c0f221b0e18b9705ed8e46bc263cccf54629f49e",
+   "s": 16942
+  },
+  {
    "p": "assets/prop_forest_campfire-Dlu1_Lzl.png",
    "h": "9a8364a604f4edee90b834c4e213634ae661ea5014e010070f09350d2ad2abd0",
    "s": 45514
@@ -3590,23 +3610,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-B7j5ELhc.js",
-   "h": "6ba75c076e61b07307ecc42a63d4bbf7ba3a7112930e18e05dfd65256d365030",
+   "p": "assets/web-BTuE9VU1.js",
+   "h": "f57a1682a0a8073f9f962fcfb829829ee668c3b3b29b48e964df4be847ce7897",
    "s": 8672
   },
   {
-   "p": "assets/web-CuiORnOD.js",
-   "h": "146fa9e8de709267bd7398f3ac6a8b5482d2f8cb6df2f5f30f34cfb238ae3e50",
+   "p": "assets/web-CBa58jLk.js",
+   "h": "5715cbbf272eb938b71f79e93a0a16797349b78e712093dc6510206ea61b1e88",
    "s": 1245
   },
   {
-   "p": "assets/web-DTSNpG0g.js",
-   "h": "ab2567f277858bb57998a77d195b81691fe4a87a1a10ecae430be8839ebd0da7",
+   "p": "assets/web-vPi2bo1I.js",
+   "h": "bf006ab3cfd95b18dca490363f790518cdfff63acde991326d72a613c5fbaaf7",
    "s": 842
   },
   {
-   "p": "assets/webworkerAll-BYGQlZ9d.js",
-   "h": "3f43664bdda4312e48517356444878fe04eb308d27a8d9b89522933fd9e74492",
+   "p": "assets/webworkerAll-LWkkZ0J8.js",
+   "h": "4eb28475a268b3a3c2856465bf56d8fbec68cb15fb8e538df234823b4820e97a",
    "s": 15989
   },
   {
@@ -3636,7 +3656,7 @@
   },
   {
    "p": "index.html",
-   "h": "dc63ce7c9494d66fb24bf4a26a2be88da90840fc351bd93d6175be39c9648bde",
+   "h": "25a7ef0297b6504e5fd36fdd7810589c0dae395dad10cc6026709ac953862e18",
    "s": 493
   }
  ]
