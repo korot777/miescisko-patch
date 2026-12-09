@@ -1,32 +1,32 @@
 {
- "version": "0.12.156",
+ "version": "0.12.157",
  "shell": 1,
- "notes": "Usunięto tryb Zejście (beta).",
- "date": "2026-12-09T12:09:04.819Z",
+ "notes": "Stare grafiki kupca, kapliczek i automatu; postać nie zapada się w skarbiec; dekoracje pasują do map.",
+ "date": "2026-12-09T12:11:32.918Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-BjqzxrHm.js",
-   "h": "303a111471800d53e063d98b688613c4d802aacec9c909ad4547db1dc1b1ebd3",
+   "p": "assets/CanvasRenderer-CLjftCqG.js",
+   "h": "5299495446c31f07e7e5441f2c8765d4262df584ac3f4b7cd73219ae79e49495",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-7bf8EnG1.js",
-   "h": "68fbbc8659974af4f10dab81ab477aa76ab8c81d2f861e2172a18d8efb300c01",
-   "s": 361854
+   "p": "assets/PixiRenderer-kKzROuK4.js",
+   "h": "2533f98142f1b19cb32acef834fd1071a0b18241a89aeff01ab9456d57792ada",
+   "s": 361887
   },
   {
-   "p": "assets/RenderTargetSystem-C5r9svDb.js",
-   "h": "089e13442a901b6298b36689e1fb723f1d034413296f2c2961cb879779272c72",
+   "p": "assets/RenderTargetSystem-CgPSGCln.js",
+   "h": "c04f822dde1604e2949275296afba1c8fd4f4e9c8165da192815cbacf9df7fa8",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-DA_fnLjO.js",
-   "h": "69936718f3eb2862e4b2506024ce9d4edd2c9d98364a9ce0f6d52fa9db357f41",
+   "p": "assets/WebGLRenderer-v35T7d2A.js",
+   "h": "3e9da88382f2d54ce96589c48ae559d8a33068b06e78d32919856ff5e47d4210",
    "s": 76867
   },
   {
-   "p": "assets/WebGPURenderer-D40Cgkyx.js",
-   "h": "528370e9b9293c3a203d478e61c966bd8dc9392cdd2a2a9f857ea3994cd174fe",
+   "p": "assets/WebGPURenderer-BRnCufhp.js",
+   "h": "c59382c6c0a8c145c0e7e25cc9d08b64d6e496fb7fc26b9094e591d5efde0f13",
    "s": 61512
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-B1927G2U.js",
-   "h": "d4ae4ce98afb7ace0c25f1186652dd6333cd75e37522dc6f75856d966e192a33",
+   "p": "assets/browserAll-D-WIveao.js",
+   "h": "59449977a1c3dba28e052c78d768f73a234af43cfd2734e949cce8a42565c7ff",
    "s": 44024
   },
   {
@@ -1165,8 +1165,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-BZGh7PdE.js",
-   "h": "13484667158c1004bea9bf31421863139e06d20dd8803c0a8045633de8cf50ef",
+   "p": "assets/getTexelRangeRects-DcQUInzv.js",
+   "h": "a43782f8b28fe516339d789d5e19e7f324f3a4b5958fdc8b6a02e24b9cf2d705",
    "s": 11495
   },
   {
@@ -1345,9 +1345,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CLeBlqfV.js",
-   "h": "79941923f7919f3e9c4e637349cc8b2481eb1c54ce73b978d8d695fdab365f17",
-   "s": 1288422
+   "p": "assets/index-C4Q4byb5.js",
+   "h": "9e61995dce4d41bfe1df3cd539e1548173e95aae007f66f0232b50f20395f400",
+   "s": 1289215
   },
   {
    "p": "assets/index-Cmld-5R6.css",
@@ -1740,9 +1740,9 @@
    "s": 16274
   },
   {
-   "p": "assets/lm_automat-BZ5Jixy3.png",
-   "h": "baf68ab107b9aa0c72fefcbe78bfbedae212597330af22eb93e00345e3ed1d3e",
-   "s": 51246
+   "p": "assets/lm_automat-BVust7oc.png",
+   "h": "3a17250cfee86b6851efd61a70cae48370ba52695bfd88d2fe88601450336afd",
+   "s": 54992
   },
   {
    "p": "assets/lm_challenge-Ba7JYPX_.png",
@@ -1750,9 +1750,9 @@
    "s": 81825
   },
   {
-   "p": "assets/lm_kapliczka-BdWJQG5J.png",
-   "h": "24ee7fab5c8d31f9d0cc113553434c0880f881db3954fe9a179a330e028befef",
-   "s": 75090
+   "p": "assets/lm_kapliczka-DIgD6zJX.png",
+   "h": "6ace21d94d2d67bf9ac6a4fa5c818e1091cd786c03bd5fa127f079caef81df1e",
+   "s": 49929
   },
   {
    "p": "assets/lm_klatwa-BIxLX6vF.png",
@@ -1808,11 +1808,6 @@
    "p": "assets/lm_studnia-Cp_YmEth.png",
    "h": "b950c587336c504af56c84d0fbd031b3fd3c78b06ba703c92d015ec4ea3e638a",
    "s": 85464
-  },
-  {
-   "p": "assets/lm_woz_kupca-DV7OLlOB.png",
-   "h": "a93aee4370077ca2515f9d61241e82aeefac07bbba057faba513583922dbe150",
-   "s": 147766
   },
   {
    "p": "assets/madzia_bark_boss1-BNHjqjGL.ogg",
@@ -3365,23 +3360,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-C2Bq6O-L.js",
-   "h": "28c50f662f8363367aa48d279c390d5738f1130f105d68e075811a7c8b43500c",
+   "p": "assets/web-DO3oPbN1.js",
+   "h": "4a5168503bac82703dd5c3cc6fd164a5aece9f6ce5c5d81bfcee2c90450c9906",
    "s": 1245
   },
   {
-   "p": "assets/web-DGgniRyH.js",
-   "h": "5f1a25336a09518a01d4ac90701ee093bed405d4ef2f177c2f78d8599c944684",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DfbaP1Wp.js",
-   "h": "ba2e19439d6055709f4e188305d101f1c50431f114adc6050816615277cb877a",
+   "p": "assets/web-Dnj0xDQ5.js",
+   "h": "7fb582e32341cd9d97ee18e934a890311c2f8d974d4ddbe97324728fb8c30adc",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-wPfyrxAK.js",
-   "h": "377a8cbc75fe96f78b1de3afe72da8184b60ed4ec8362fee6e691c8ff4c29829",
+   "p": "assets/web-y6eUVgx0.js",
+   "h": "d5e825abc7f36d3321be4b8162b4953620d945fc696644341ffce0b04553d07d",
+   "s": 842
+  },
+  {
+   "p": "assets/webworkerAll-CChX3I2i.js",
+   "h": "6f0fdd816f5bc2a1c92d1dc535dbaead21e54964ceaf125ef5ca319059af185d",
    "s": 15989
   },
   {
@@ -3411,7 +3406,7 @@
   },
   {
    "p": "index.html",
-   "h": "5c22d78dd40b138d58c9c46b5434c372f591c4184ff2e41d21fdb99e3e3749c1",
+   "h": "fb3b6f6166fb2d6c8a1cf65c6b5707a49d46bf55999c30db52d0c3544eb0aa0f",
    "s": 493
   }
  ]
