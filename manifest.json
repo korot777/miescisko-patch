@@ -1,33 +1,33 @@
 {
- "version": "0.12.161",
+ "version": "0.12.162",
  "shell": 1,
- "notes": "Płynniejsza pogoda, tańsze oświetlenie nocy i mniej pracy procesora przy tłumie.",
- "date": "2026-12-09T13:01:58.731Z",
+ "notes": "Klimat jak w Hadesie: nastrój dnia, cienie, chmury, smaczki miast, żywe obiekty mapy, szkwały wiatru",
+ "date": "2026-12-09T17:20:26.195Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-DoctilEX.js",
-   "h": "7b97d9cde4eccdbcf3b73c112110039a312a168b81faf48a5ca24e4fc2d09752",
+   "p": "assets/CanvasRenderer-BQAD3QxB.js",
+   "h": "f73effc3ae72aa94bfb98480655da33380d0dec0a1277fcfb7aca4fcf4c5370e",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-CUslXWmd.js",
-   "h": "3e7e126d765c912d47d4568bedaad1df107f2ca8b6406e6fc52ad8297a8894fa",
-   "s": 367987
+   "p": "assets/PixiRenderer-DeXkCx6J.js",
+   "h": "fb3ff3e96bf5bd7bb19bef32e0fdf9d699bb2e65b061e4c49e27605060843eb4",
+   "s": 437378
   },
   {
-   "p": "assets/RenderTargetSystem-DO8eg2N7.js",
-   "h": "1cb02715f8fc17f1fdf4dc5c05dfb5cafe3e9fd70390be4fb5db1e822c5f2761",
+   "p": "assets/RenderTargetSystem-C8lDEIYn.js",
+   "h": "e3e2b4d12d1588579b3c5b20f346664020413d9deb4dda0c38e1e35a213032c8",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-Bnf7aWCh.js",
-   "h": "c8326ed01f36087ec6783cedb01859e0a87235c38a1fa00f52cf3642081a9649",
-   "s": 76867
+   "p": "assets/WebGLRenderer-Wx6OiNpn.js",
+   "h": "650ac6f97092bee9ea9123b218e351cacbc9037f3934dbcf53c1c8511004bf23",
+   "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-CFuhRVbO.js",
-   "h": "8cc604e091e8fe563d566d89ca03952e106bb4311a888691912b6ba69596a491",
-   "s": 61512
+   "p": "assets/WebGPURenderer-j3LJk-mG.js",
+   "h": "9f632d79ad79c5de6d4a5e2b994261bd231f657ff48fa45e7be556968399caaa",
+   "s": 61514
   },
   {
    "p": "assets/a_dangerous_quest-TAK3fgx4.mp3",
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-ByYsOgy5.js",
-   "h": "bca0b75d7140017e43dac6db27c9cf4e99897d5addcdd609f6b71a903cbc2a07",
+   "p": "assets/browserAll-Or3cJY8K.js",
+   "h": "6a8e7b20083bad6a05cd8f4e5e99d5a0daac070eba7eda49afb189dc3ada3e76",
    "s": 44024
   },
   {
@@ -1160,14 +1160,64 @@
    "s": 10829
   },
   {
+   "p": "assets/fx_cloud_shadows_seamless-HIVzof55.png",
+   "h": "e37b96a3494d4476f7b67146e326504e2784591715ef620f8001e89491deebc7",
+   "s": 58013
+  },
+  {
+   "p": "assets/fx_coastal_mist_seamless-riO9sWnF.png",
+   "h": "9c2fc6414c2910e2acea257798fc89dbff929c8a78eb6b3b70d4731388b33294",
+   "s": 54279
+  },
+  {
+   "p": "assets/fx_gdansk_seagull-HuccgUNU.png",
+   "h": "cc2790e76668ca8b1e7c15d040af8cbb8e7c378df0d90b13479e88b3d3ffa920",
+   "s": 4847
+  },
+  {
+   "p": "assets/fx_god_rays-9o_s54A7.png",
+   "h": "eb10398033e48f9a8041cb2c6bfaa3f597f27db8d780031dd4a98d1bde085df7",
+   "s": 18572
+  },
+  {
+   "p": "assets/fx_interact_ring-B8bsaasG.png",
+   "h": "70bb6b745f042f5909c398b4dfb15d24a139e752a3ec365c71a5cba77b2d01d9",
+   "s": 7806
+  },
+  {
+   "p": "assets/fx_light_glow_cool-CikSBqZi.png",
+   "h": "d57a36339e890dbfc49fb72236ebc7a9e282a56cd887f5cb34c60b743c47d6e4",
+   "s": 15004
+  },
+  {
+   "p": "assets/fx_light_glow_warm-DpuCF9yl.png",
+   "h": "6e9ae37fb3da7e10d0b494c6664318a98cc0711c401454f08a52bb915aca2723",
+   "s": 14573
+  },
+  {
+   "p": "assets/fx_steam_puff-e59dZaFY.png",
+   "h": "b3650124d5522ac6f1cc3a3b2dd904d33e98780b595551fb29484557e481d93e",
+   "s": 5068
+  },
+  {
+   "p": "assets/fx_vignette-CvOFw_qs.png",
+   "h": "8acf8a8785c5d8e645a4ca8e7a4c341a12d80aaa9af2c7a88a370166b4964e79",
+   "s": 16476
+  },
+  {
+   "p": "assets/fx_water_ripple-DA3ILLz4.png",
+   "h": "96c43a81a22202fb327a3b9594bd90c852d97a0201619da4cd476b78a4b8c525",
+   "s": 5239
+  },
+  {
    "p": "assets/gas-Be4J2nZX.ogg",
    "h": "f0ac6419e54d898c4c995fff92827d33a6b0f4522b303c0bf1c022153d6cd1a7",
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-DbtFP_TW.js",
-   "h": "ee2e2ae639de7865065e5b08f7f2c5f010fa9403daf11d8429bc78ee097a420c",
-   "s": 11495
+   "p": "assets/getTexelRangeRects-Dux1X8VX.js",
+   "h": "9d849e9b5bbf7eadbc1886a716fa45b4d3c0f3823531675f8d2dd1454c253239",
+   "s": 10380
   },
   {
    "p": "assets/grenze-gotisch-latin-ext-wght-normal-HmOq8Fgg.woff2",
@@ -1370,9 +1420,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CUwUHgwr.js",
-   "h": "52faf28369d907787a9c32f7602c521e2342525ad1d7629555e4a43ab2aa2905",
-   "s": 1299260
+   "p": "assets/index-C5TFRDzp.js",
+   "h": "c60dd0f6e446ca13c7aad90eab2a806684eccc5ee02719f1061e63e7dcc5286a",
+   "s": 1307524
   },
   {
    "p": "assets/index-Cmld-5R6.css",
@@ -3385,23 +3435,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-5H8_aFi1.js",
-   "h": "3887aca248cbfec397ff2500d510b0bf01ff9278ff9fa747f4f53662acdbdc60",
-   "s": 842
-  },
-  {
-   "p": "assets/web-CwqE1aFt.js",
-   "h": "1800891e12847dbaa81d1973087eeb2b5cad14ac8ae26fa19f5eaa9125033f72",
+   "p": "assets/web-CgQEFakx.js",
+   "h": "38002aa8624586019f8411f3c3c50dff8e444712172073133c79da2bf5b72cb8",
    "s": 1245
   },
   {
-   "p": "assets/web-DHrpXeDl.js",
-   "h": "fe004227d0e309a9dc0a49e7d21448df2b48becd9e0693c0429adc417fa87f79",
+   "p": "assets/web-DtXHyO8B.js",
+   "h": "0f2e89eed0fbed2445e11fd6a6fcfbe2fdd055dd800502754aa25b87e2c4668c",
+   "s": 842
+  },
+  {
+   "p": "assets/web-Ysq_kShO.js",
+   "h": "3c2d625b065973a62e42db59fe617e2e6823e248450a83dc7ee3c21c059fcb9a",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-wDvDD9UG.js",
-   "h": "2d7c339524d1568b0fc2c81c754ba0dbf705602ef0469e4e422a10c0faae486f",
+   "p": "assets/webworkerAll-BnJLmf5e.js",
+   "h": "5329ea51b76a7112bdc4ba4db2977fd3f2039d10f0f1b3ce2fba18971c789a06",
    "s": 15989
   },
   {
@@ -3431,7 +3481,7 @@
   },
   {
    "p": "index.html",
-   "h": "57fa11f5c5ecf35e929a5c5290ff4447feb582104446d702a4402c2fd1291bb5",
+   "h": "5e2718ca74f462e7d37b5583f87c944645ceb8f46becec78ad641fb6af7e6ad1",
    "s": 493
   }
  ]
