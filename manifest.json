@@ -1,32 +1,32 @@
 {
- "version": "0.12.167",
+ "version": "0.12.168",
  "shell": 1,
- "notes": "Portrety animowane także przy wyłączonych animacjach Windows, karta postaci bez podświetlenia",
- "date": "2026-12-09T19:21:00.307Z",
+ "notes": "Zoom kamery kółkiem myszy (85–160%)",
+ "date": "2026-12-09T19:24:09.319Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-Dn1WlUtT.js",
-   "h": "02c31b5a2e412b4926161057838bd48b0380803a64851c385756bf47c3a0ee3d",
+   "p": "assets/CanvasRenderer-8NNo902F.js",
+   "h": "b231a43edb3409603da0ac89bd6e6430625c55ac19d4526de4aa4c7d5df097d5",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-BZu844Sr.js",
-   "h": "4319893b41a744ce2c0f3c4d592ca04c3adc7f3887dbec6513e746ce864ff767",
+   "p": "assets/PixiRenderer-DKUtJafy.js",
+   "h": "f324409fdd0d26058da6f12b8a89f52422f563de1c1d5d0cff89aeb60ed4ec43",
    "s": 438698
   },
   {
-   "p": "assets/RenderTargetSystem-BiX6ky7-.js",
-   "h": "135a958a46687f083c4d937ee5e7166bca50558bcf3393d613e2a320e415417c",
+   "p": "assets/RenderTargetSystem-DarTlAdP.js",
+   "h": "97a35f8187d6c4e1826716f3af4c8d47486805aca9855ae87d7244a4760e5199",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-Cf3Ef3v7.js",
-   "h": "c22914c8ef1836edc4f9f99209a6064513122710e9e5f335c29901942f7c30ef",
+   "p": "assets/WebGLRenderer-DLNJO3vc.js",
+   "h": "b893f7811be312054a96eda94b594baf13059bb8eea83667b57488844688aeb3",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-DjZYUKGp.js",
-   "h": "fc861bb3fc940162bc844bb3e79d22ea725a1dee86d54114c85a537653bdf320",
+   "p": "assets/WebGPURenderer-BAYvoUKZ.js",
+   "h": "6065a2b2908872ebc99066b04151885d76795dddbb4dba142c88338cc546d960",
    "s": 61514
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-BcvkQmbS.js",
-   "h": "dc3396698a25b251ce4668588acf8c31f879182e13a88bec497cfb815714ae60",
+   "p": "assets/browserAll-Bz67lVMR.js",
+   "h": "0c9c50ef0248bc45eca166aeecd6cf67dd1e24b34ce95127c7de5c4b01d11260",
    "s": 44024
   },
   {
@@ -1215,8 +1215,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-Bwxdudpq.js",
-   "h": "9d8935f5c75eb504504a94fb08ff3e491bf8f89396108d0a2f59566ce3b9eb7e",
+   "p": "assets/getTexelRangeRects-CsE6gpDg.js",
+   "h": "964dc162ffdae1e4085c490f4640bc70cd9b659ba3b35a52d8d4595c9725a723",
    "s": 10380
   },
   {
@@ -1420,14 +1420,14 @@
    "s": 94826
   },
   {
+   "p": "assets/index-CW7wr7Jt.js",
+   "h": "e569f3f2a54821f039aecdd11d9a266d94a2bb18c6946369fe71094a781a0cff",
+   "s": 1329931
+  },
+  {
    "p": "assets/index-D7JXnkuX.css",
    "h": "2e402f60cf7e248cf2a9d7390a454b913d4692d2b9abfd3bff682cb8e8f1b2cd",
    "s": 143632
-  },
-  {
-   "p": "assets/index-WWsPWZf3.js",
-   "h": "fa7da79a562a87dcad610a820046c2c640d0be7e2c66c44bb88b5c9419ff2c90",
-   "s": 1328621
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3435,23 +3435,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-CEk9FwVI.js",
-   "h": "138ce5d735f2b625f9c12bfb0da56b5a19f602b2367a33e091a4999a24b2d260",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-CgY6C-sL.js",
-   "h": "eb45b168855752df4178379f40cd1fd846a0b227c5c55fe4d08d77a8f8ebaddc",
+   "p": "assets/web-1BW9VcDB.js",
+   "h": "eefabee800d109b717e00fcacbdb47dba13a7ce904a3888dfef1f9c3fb5e924d",
    "s": 842
   },
   {
-   "p": "assets/web-DYy4TfgZ.js",
-   "h": "60a28e7992031df8837e2c1a7ba16f77dc757d9bde6f5cb9ee429b4a8c21c57c",
+   "p": "assets/web-CyKrw4BC.js",
+   "h": "705ab26b57a3d3ef47ae17d3963772334793a99df17480e4c33f785b92c04046",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-DeuFFXBM.js",
+   "h": "dec8a404505f5bcc4557beba84acc8cbcdd07c1f2af31d151c5aebb79ed7d61f",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-BSRB8Qzd.js",
-   "h": "4d899af320e584600305192d47c83fe6049d535c5215afe66b01a87ad182049e",
+   "p": "assets/webworkerAll-Br7Aq1JZ.js",
+   "h": "eb1c9b97d98eb4092210d7736e4f087455f7fa74d53306e840759635525ebfeb",
    "s": 15989
   },
   {
@@ -3481,7 +3481,7 @@
   },
   {
    "p": "index.html",
-   "h": "b3fde4d526592932250a60ac24cb8da85448c17b90e7805fadec0fbbfdebcd85",
+   "h": "c1c693861d3e5c26f59b0b29afaf3e2db845fa60b882207ad7a044084bf77a50",
    "s": 493
   }
  ]
