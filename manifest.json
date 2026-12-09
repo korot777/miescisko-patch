@@ -1,32 +1,32 @@
 {
- "version": "0.12.157",
+ "version": "0.12.158",
  "shell": 1,
- "notes": "Stare grafiki kupca, kapliczek i automatu; postać nie zapada się w skarbiec; dekoracje pasują do map.",
- "date": "2026-12-09T12:11:32.918Z",
+ "notes": "Hitbox postaci dopasowany do sylwetki skórek; bossowie celują w postać, ataki po ziemi w stopy; czytelniejsze ostrzeżenia.",
+ "date": "2026-12-09T12:13:08.995Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-CLjftCqG.js",
-   "h": "5299495446c31f07e7e5441f2c8765d4262df584ac3f4b7cd73219ae79e49495",
+   "p": "assets/CanvasRenderer-DRP9-BKL.js",
+   "h": "74b90017416072468455e01fead2dd870cef7c3edfbdc3a3cc5d655c2043b15c",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-kKzROuK4.js",
-   "h": "2533f98142f1b19cb32acef834fd1071a0b18241a89aeff01ab9456d57792ada",
+   "p": "assets/PixiRenderer-C98AcjjK.js",
+   "h": "cda4182fe2223a9e37d10b26a0c9913aa7de30f38b83586d8afd1efc33f370ca",
    "s": 361887
   },
   {
-   "p": "assets/RenderTargetSystem-CgPSGCln.js",
-   "h": "c04f822dde1604e2949275296afba1c8fd4f4e9c8165da192815cbacf9df7fa8",
+   "p": "assets/RenderTargetSystem-8_CLxSxw.js",
+   "h": "80264fe55d7279ce826c3b9c1cd4677bf8b7859f8a212915180257b4fb8c9655",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-v35T7d2A.js",
-   "h": "3e9da88382f2d54ce96589c48ae559d8a33068b06e78d32919856ff5e47d4210",
+   "p": "assets/WebGLRenderer-BBo_GhWf.js",
+   "h": "22522a212555e6f8ec890869f1e52e2bcdc0f3aa5a36b25713082e8fc3ce8713",
    "s": 76867
   },
   {
-   "p": "assets/WebGPURenderer-BRnCufhp.js",
-   "h": "c59382c6c0a8c145c0e7e25cc9d08b64d6e496fb7fc26b9094e591d5efde0f13",
+   "p": "assets/WebGPURenderer-BSwiC08I.js",
+   "h": "8302c7ad1abd82fb2a940703f66190ed3dd8ed1bd6509d179acc6214310789ae",
    "s": 61512
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-D-WIveao.js",
-   "h": "59449977a1c3dba28e052c78d768f73a234af43cfd2734e949cce8a42565c7ff",
+   "p": "assets/browserAll-CigV3smm.js",
+   "h": "e39e028fc86d49fee83d2caa14758d4bc90fa37ab1a1ed955c5906ff583d14ca",
    "s": 44024
   },
   {
@@ -1165,8 +1165,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-DcQUInzv.js",
-   "h": "a43782f8b28fe516339d789d5e19e7f324f3a4b5958fdc8b6a02e24b9cf2d705",
+   "p": "assets/getTexelRangeRects-B0l8MNVb.js",
+   "h": "9620bf9babc7a4679799b6cb13ea875adcdbf94bf6219f752afdd2258afb514e",
    "s": 11495
   },
   {
@@ -1345,9 +1345,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-C4Q4byb5.js",
-   "h": "9e61995dce4d41bfe1df3cd539e1548173e95aae007f66f0232b50f20395f400",
-   "s": 1289215
+   "p": "assets/index-BThdikjp.js",
+   "h": "602271f00ef13606f18d99f37a3d0f97a6b786cb0950b1adf0e113b9a25b2d17",
+   "s": 1291837
   },
   {
    "p": "assets/index-Cmld-5R6.css",
@@ -3360,23 +3360,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-DO3oPbN1.js",
-   "h": "4a5168503bac82703dd5c3cc6fd164a5aece9f6ce5c5d81bfcee2c90450c9906",
+   "p": "assets/web-BH_6Wfcc.js",
+   "h": "37278945f4c06a5eab6b2719b669fa8a54442aa6ea72c635df688c331d56e177",
    "s": 1245
   },
   {
-   "p": "assets/web-Dnj0xDQ5.js",
-   "h": "7fb582e32341cd9d97ee18e934a890311c2f8d974d4ddbe97324728fb8c30adc",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-y6eUVgx0.js",
-   "h": "d5e825abc7f36d3321be4b8162b4953620d945fc696644341ffce0b04553d07d",
+   "p": "assets/web-aNww-wn6.js",
+   "h": "f40a56da6699e3fefa8d820c24daeac9e0e873f25a29b8316de1edb32711160b",
    "s": 842
   },
   {
-   "p": "assets/webworkerAll-CChX3I2i.js",
-   "h": "6f0fdd816f5bc2a1c92d1dc535dbaead21e54964ceaf125ef5ca319059af185d",
+   "p": "assets/web-hRA8jxqc.js",
+   "h": "8897b07e7fe8f11cd0a8f32ff1ff9bf6599f540347161e65f4d1e9009402fc1e",
+   "s": 8672
+  },
+  {
+   "p": "assets/webworkerAll-BWu2gENu.js",
+   "h": "7dbb6b74fcd02cb1f8cd4e5f991a1a37fd3d62d081f778fc6b769c4f9578ae8b",
    "s": 15989
   },
   {
@@ -3406,7 +3406,7 @@
   },
   {
    "p": "index.html",
-   "h": "fb3b6f6166fb2d6c8a1cf65c6b5707a49d46bf55999c30db52d0c3544eb0aa0f",
+   "h": "e9dfa517f52a7dbea409144b99c1d3d165801c0764ee06e1fe33f6c71fe754e2",
    "s": 493
   }
  ]
