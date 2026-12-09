@@ -1,32 +1,32 @@
 {
- "version": "0.12.170",
+ "version": "0.12.171",
  "shell": 1,
- "notes": "Efekty żywiołów (ogień, leczenie, mróz, krąg runiczny bossa) i nowe grafiki atmosfery",
- "date": "2026-12-09T22:21:28.381Z",
+ "notes": "Nowe kępki trawy, place bez granatowych kwadratów",
+ "date": "2026-12-09T22:40:21.310Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-Xisq9QnZ.js",
-   "h": "d56bfd301745d4e88e1e15ef786fc7345b68b486f698e53a7792e01bb1cd1c52",
+   "p": "assets/CanvasRenderer-CI0cb6r-.js",
+   "h": "8c584f508ef74345520b300fe4c599a630daa7c934ba4f7c09f0adf836840198",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-CJtSL4wH.js",
-   "h": "a628324b173882a7d2d39b77be2256b7c14fa1b127287615f359357a2805aaa9",
+   "p": "assets/PixiRenderer-C9J22Rjh.js",
+   "h": "b84b12c56a2542b05a2b556b0d8f7d3aadb2e6e05171a22d764c9cd90549acb7",
    "s": 431095
   },
   {
-   "p": "assets/RenderTargetSystem-D1isC_gp.js",
-   "h": "94b490734034e73634ac01b3409b59209df25732a7037d343075d44106d9316c",
+   "p": "assets/RenderTargetSystem-WdIdRNpu.js",
+   "h": "36b6366fcb52e62b6f3de8ee2e868fe59bfe3d034ad7138d610b1ed0e04f5290",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-yZry_lsT.js",
-   "h": "5b4cc9817b1dffa3b53ec82dd8d400d9ce66c1b513bbe7b6f9e3a1e375ddc06c",
+   "p": "assets/WebGLRenderer-CbHOQvcG.js",
+   "h": "d6efc82414fa1712743bb96e3624b4543902b942cde3ce31d957f891dbe5b75f",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-CrwJuys6.js",
-   "h": "778177b114cd5c3133082717b93bb4d8e2c9a03191968f4ad20aab6207ccc994",
+   "p": "assets/WebGPURenderer-0zyMBR9t.js",
+   "h": "4e9e7821762a87d4340f2f2784fb6eb261bf85312820c0f6d6d66cec2304ece7",
    "s": 61514
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-CLRBi5F1.js",
-   "h": "7f399af470a625fdc00e654b2fbf074542c06be1c28631e6ea99b5c87bb91b6a",
+   "p": "assets/browserAll-B-Sl5V12.js",
+   "h": "074b31d2dbb7987e22c8ad4339c20de6e4ebdbb6434dbd841988bdf79d9abdae",
    "s": 44024
   },
   {
@@ -638,6 +638,11 @@
    "p": "assets/decal_puddle-BHIPvvph.png",
    "h": "265642d49526a50936c05b7d62b3aa51ab48c8465ca2a91792144c8884044672",
    "s": 39340
+  },
+  {
+   "p": "assets/decal_tuft-B1G-JvcN.png",
+   "h": "a115203896a1a33cde23b994c218fbff0746b421d8b1cf2a9e736fed62976dce",
+   "s": 8347
   },
   {
    "p": "assets/decor_port_rope-CmwY-i_n.png",
@@ -1305,8 +1310,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-DzxKlsVE.js",
-   "h": "edbe59d2ee4a243d9b1ce4db9a6c50d4d08877d25b87192e7b0c9f0ce34188fc",
+   "p": "assets/getTexelRangeRects-D8Bjq_ih.js",
+   "h": "3df059b795a32ebafd343d064ea33f2489c2eccb25387f1b582ad8467947e87b",
    "s": 10380
   },
   {
@@ -1510,14 +1515,14 @@
    "s": 94826
   },
   {
+   "p": "assets/index-CbraSi6P.js",
+   "h": "fef09bc205445e7888cf1b65bc70a81604d888f866647fdffba2f73b6eb9ccb0",
+   "s": 1332304
+  },
+  {
    "p": "assets/index-D7JXnkuX.css",
    "h": "2e402f60cf7e248cf2a9d7390a454b913d4692d2b9abfd3bff682cb8e8f1b2cd",
    "s": 143632
-  },
-  {
-   "p": "assets/index-vobSSe0z.js",
-   "h": "a27737f751331f05b8f74c7ef6bc8908f1f1150727cf35ac6d2a25f26804338c",
-   "s": 1332158
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3585,23 +3590,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BhVp0eAo.js",
-   "h": "facefa86109478e6e5504805b2291e8ab28b6967d1bee81f735b4f01cc917947",
+   "p": "assets/web-B7j5ELhc.js",
+   "h": "6ba75c076e61b07307ecc42a63d4bbf7ba3a7112930e18e05dfd65256d365030",
    "s": 8672
   },
   {
-   "p": "assets/web-D5w9CIwN.js",
-   "h": "4b3be2a9334e0aa8af34dc939df94598f5bd1a46eb09e0d6145902b8daaf7717",
+   "p": "assets/web-CuiORnOD.js",
+   "h": "146fa9e8de709267bd7398f3ac6a8b5482d2f8cb6df2f5f30f34cfb238ae3e50",
    "s": 1245
   },
   {
-   "p": "assets/web-Dj6lNkjG.js",
-   "h": "24d65a7a390505bdd831229e5953673cd34bcc86eb3dd226e08d9dccfed7d8fc",
+   "p": "assets/web-DTSNpG0g.js",
+   "h": "ab2567f277858bb57998a77d195b81691fe4a87a1a10ecae430be8839ebd0da7",
    "s": 842
   },
   {
-   "p": "assets/webworkerAll-DSxnm_0e.js",
-   "h": "c3ea72c788e7a403f5142a2e3ed14a53cc15dab9ba13f56c9a700bd62ad789eb",
+   "p": "assets/webworkerAll-BYGQlZ9d.js",
+   "h": "3f43664bdda4312e48517356444878fe04eb308d27a8d9b89522933fd9e74492",
    "s": 15989
   },
   {
@@ -3631,7 +3636,7 @@
   },
   {
    "p": "index.html",
-   "h": "1aff7be7b575d7cdc7a899f747fb7adb0fef35536a1f9eb73d6ca267e496bd82",
+   "h": "dc63ce7c9494d66fb24bf4a26a2be88da90840fc351bd93d6175be39c9648bde",
    "s": 493
   }
  ]
