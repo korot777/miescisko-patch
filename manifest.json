@@ -1,32 +1,32 @@
 {
- "version": "0.12.163",
+ "version": "0.12.164",
  "shell": 1,
- "notes": "Ikonki Pamiątek po Bossach, portrety przy Runie Dnia i Tygodnia",
- "date": "2026-12-09T17:47:16.976Z",
+ "notes": "Ożywione portrety postaci w menu",
+ "date": "2026-12-09T18:24:41.381Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-D1uDc6iO.js",
-   "h": "85f73f118a7c1fdd117cfdf695ebff31dad1d09f4e75558cb514444369861506",
+   "p": "assets/CanvasRenderer-ByQ_nX1-.js",
+   "h": "e8d1e2884557a3831908289aee9f796bdd4b5400dd112fd0edcecda448fa634a",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-Dry53tqC.js",
-   "h": "73d9901596af4ca3d17505558453fec22cc92875d6e6c64d4fe8ef1131991e19",
+   "p": "assets/PixiRenderer-Bi7Vnxnz.js",
+   "h": "97010ba5c93c1c442cb6c00ef1f37a7d532cf9e576bfd35634e55cc63c6f222f",
    "s": 437378
   },
   {
-   "p": "assets/RenderTargetSystem-YzmegdSt.js",
-   "h": "00ed8f484fd2f8432717f9ed69f86a26385fa734547691f9ff96d378c5d5164c",
+   "p": "assets/RenderTargetSystem-6hZ6Uj7q.js",
+   "h": "a40f0aa39249f10d9931b369b4f1e109f35a3ff102be0f7dbdb5182c5c1c9516",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-DRFVuB69.js",
-   "h": "c5fe1238da589a305af3152f3e2933ddfab3bd3a2ae03dc1e9cc2192be82b67f",
+   "p": "assets/WebGLRenderer-JNlxLRfP.js",
+   "h": "3996ebf52b97ffc031991ca666afa2680d1aa2616d39831946b2628b7902b91e",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-6Ra_pjf6.js",
-   "h": "b2f32183112f9dc6f596ce5215f6a5e964d4d1667c94d9627f16fa54b912cc9e",
+   "p": "assets/WebGPURenderer-DrxUtFG1.js",
+   "h": "acc4909834a089fef5918efbb5c741a03101e08544159dae6bc288622d5c3255",
    "s": 61514
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-C9Dvafmq.js",
-   "h": "25bbd6591143d26927b38fb1f6795344e96c2d1b6826531085442faac6970b46",
+   "p": "assets/browserAll-bCyOsw91.js",
+   "h": "b3d3279a4512e701ddb3ff65ac2240372fd727eac6857d7f7502d9a0f10d1320",
    "s": 44024
   },
   {
@@ -1215,8 +1215,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-D1r_Q_zM.js",
-   "h": "16c31c6e4881a858af3df6d5d184078ee006be2e622343938c79ea16520576bf",
+   "p": "assets/getTexelRangeRects-DpLKAjok.js",
+   "h": "6fed26311c4d99a8a34add2c576749986db2ccdaddce62a90fcd151a0c4e2bc5",
    "s": 10380
   },
   {
@@ -1420,14 +1420,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-C4meniIV.css",
-   "h": "b1fa7dd60c0aec2225a71869e350ffb674cde4253e6b4f180985221de6d7656c",
-   "s": 143142
+   "p": "assets/index-CtFj0t7Q.css",
+   "h": "cd2fac0547d3f381623f19a49b79790a334145efd046683a59c026d94cab5b54",
+   "s": 143458
   },
   {
-   "p": "assets/index-PIPDYlQS.js",
-   "h": "5e2b90af2d872d8800d8d2e56da4c3b3482ed1950ca46983d89cd185cd349e00",
-   "s": 1310717
+   "p": "assets/index-fYPJnN-0.js",
+   "h": "ae6180902811b29297d0f497e57fba260991a0e781e7da3a3cb833070c401e79",
+   "s": 1323083
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3435,23 +3435,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-B6hk5x9m.js",
-   "h": "80ab215e06b41add87c51e7b89b64798b6f33a48d3976f553e1e73e66d6e2693",
-   "s": 842
-  },
-  {
-   "p": "assets/web-C_QOIwdR.js",
-   "h": "c452f502038c8c28e432dc8627d64555af01900c67d41d279cc10493838e6aca",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-K-Vz6sPG.js",
-   "h": "b7930010367937d10f0c51d3ccd6ef595651d06d41e1638adf7f00113a56d607",
+   "p": "assets/web-Bldotc5u.js",
+   "h": "68f022f0a8f9e8aa2b59a8a6d951c408e7f89bd48c9963e78150f85fce3f61d7",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-CohDR_Yn.js",
-   "h": "d6c4a2abf90c235d6d827e93e336be3efd023647b2725242d9474822d54bfc14",
+   "p": "assets/web-Bmc9cN4v.js",
+   "h": "161a1f727ecab664ba7c92a11556b6be65d2ba6385b595dcdaca4d5753dd69b4",
+   "s": 842
+  },
+  {
+   "p": "assets/web-HqZ55km3.js",
+   "h": "07cee94390cf27a2327d6c7a1c6b152207a3b80032409b27b1367e32422a21bc",
+   "s": 1245
+  },
+  {
+   "p": "assets/webworkerAll-CeWQ9e12.js",
+   "h": "6f68574bed6192db946fc1b775067e75b8ed3c9974f86550fc764ed0778d32d4",
    "s": 15989
   },
   {
@@ -3481,7 +3481,7 @@
   },
   {
    "p": "index.html",
-   "h": "7dd7bd7f5692b959cc510cfd93db35ab5d8c36f7e581f7e6ce44a92da32ff78c",
+   "h": "dd37fe6208127d5626f36486e21ef5f5258c443057ce8d6cfd696ceb9b31efd1",
    "s": 493
   }
  ]
