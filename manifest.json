@@ -1,32 +1,32 @@
 {
- "version": "0.12.164",
+ "version": "0.12.165",
  "shell": 1,
- "notes": "Ożywione portrety postaci w menu",
- "date": "2026-12-09T18:24:41.381Z",
+ "notes": "Błysk bossa, zbierane liczby obrażeń, smugi XP, powidoki i kurz, ubite drogi, 13 osiągnięć",
+ "date": "2026-12-09T18:55:25.965Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-ByQ_nX1-.js",
-   "h": "e8d1e2884557a3831908289aee9f796bdd4b5400dd112fd0edcecda448fa634a",
+   "p": "assets/CanvasRenderer-ilZttk6-.js",
+   "h": "f6089ab840299ee79fb167234f52ca3cd00f66b1464f1c27b10e83f1cf8f84f7",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-Bi7Vnxnz.js",
-   "h": "97010ba5c93c1c442cb6c00ef1f37a7d532cf9e576bfd35634e55cc63c6f222f",
-   "s": 437378
+   "p": "assets/PixiRenderer-DDOxSXhF.js",
+   "h": "eced425e789682f433ad1442fb8ab20e95d7661c114c584790891deae5362209",
+   "s": 438698
   },
   {
-   "p": "assets/RenderTargetSystem-6hZ6Uj7q.js",
-   "h": "a40f0aa39249f10d9931b369b4f1e109f35a3ff102be0f7dbdb5182c5c1c9516",
+   "p": "assets/RenderTargetSystem-D1Q-TLO8.js",
+   "h": "f828d0d3d759856d6532adf1b303fc9139d037dd1acda6318c829c62b333fc93",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-JNlxLRfP.js",
-   "h": "3996ebf52b97ffc031991ca666afa2680d1aa2616d39831946b2628b7902b91e",
+   "p": "assets/WebGLRenderer-Cl8N8Bxn.js",
+   "h": "faa89228946dd668bc940a827a480b7ae08965a5eabffa878a0b4543a59df093",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-DrxUtFG1.js",
-   "h": "acc4909834a089fef5918efbb5c741a03101e08544159dae6bc288622d5c3255",
+   "p": "assets/WebGPURenderer-UMgoGGEG.js",
+   "h": "917dabb52bbb64bb759015e6e7c3ddeb33137d6b9ed6b544cb7214781a51a173",
    "s": 61514
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-bCyOsw91.js",
-   "h": "b3d3279a4512e701ddb3ff65ac2240372fd727eac6857d7f7502d9a0f10d1320",
+   "p": "assets/browserAll-XJ9AUBKm.js",
+   "h": "d9b60e85391f485478c68603de4896ddd23f2ff6d790d0cacfc917ddf862a4ef",
    "s": 44024
   },
   {
@@ -1215,8 +1215,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-DpLKAjok.js",
-   "h": "6fed26311c4d99a8a34add2c576749986db2ccdaddce62a90fcd151a0c4e2bc5",
+   "p": "assets/getTexelRangeRects-BL66bLWr.js",
+   "h": "dcd9f14a5383a6f90240c48d2d45524787a515f118256ba3d9e76134e8b99c58",
    "s": 10380
   },
   {
@@ -1425,9 +1425,9 @@
    "s": 143458
   },
   {
-   "p": "assets/index-fYPJnN-0.js",
-   "h": "ae6180902811b29297d0f497e57fba260991a0e781e7da3a3cb833070c401e79",
-   "s": 1323083
+   "p": "assets/index-Dc_C0ghU.js",
+   "h": "788cf550d70191fad3159c7d81779c4b887e040574bdb6e116437abc55a3a953",
+   "s": 1328639
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3435,23 +3435,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-Bldotc5u.js",
-   "h": "68f022f0a8f9e8aa2b59a8a6d951c408e7f89bd48c9963e78150f85fce3f61d7",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-Bmc9cN4v.js",
-   "h": "161a1f727ecab664ba7c92a11556b6be65d2ba6385b595dcdaca4d5753dd69b4",
+   "p": "assets/web-Cjg90p1T.js",
+   "h": "3ba8ac03fcb9451b76634c83f3b77771aa181c28017fac0d3c783421f678a15a",
    "s": 842
   },
   {
-   "p": "assets/web-HqZ55km3.js",
-   "h": "07cee94390cf27a2327d6c7a1c6b152207a3b80032409b27b1367e32422a21bc",
+   "p": "assets/web-D_iJ1Swb.js",
+   "h": "9b4199ac443955d4277104ef6f9d4782fd70e33406f482ff91aa2cc42356a0b4",
    "s": 1245
   },
   {
-   "p": "assets/webworkerAll-CeWQ9e12.js",
-   "h": "6f68574bed6192db946fc1b775067e75b8ed3c9974f86550fc764ed0778d32d4",
+   "p": "assets/web-I7kFgCXe.js",
+   "h": "2fca57ff16bd44a8b511526fce4b28de61b0698047666c59d102b87090a08047",
+   "s": 8672
+  },
+  {
+   "p": "assets/webworkerAll-BrPVqiLt.js",
+   "h": "fcd951774d1122ec7f2e72c02d837fbcab88d12a896c38b3add1be11d08577ba",
    "s": 15989
   },
   {
@@ -3481,7 +3481,7 @@
   },
   {
    "p": "index.html",
-   "h": "dd37fe6208127d5626f36486e21ef5f5258c443057ce8d6cfd696ceb9b31efd1",
+   "h": "f2e9f05ea42955559061068c0b6e31f9c0d07bd132fb066fa0129673430bed9b",
    "s": 493
   }
  ]
