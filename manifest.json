@@ -1,32 +1,32 @@
 {
- "version": "0.12.165",
+ "version": "0.12.166",
  "shell": 1,
- "notes": "Błysk bossa, zbierane liczby obrażeń, smugi XP, powidoki i kurz, ubite drogi, 13 osiągnięć",
- "date": "2026-12-09T18:55:25.965Z",
+ "notes": "Madzia: nowy tytuł Władczyni Warkocza",
+ "date": "2026-12-09T19:09:52.464Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-ilZttk6-.js",
-   "h": "f6089ab840299ee79fb167234f52ca3cd00f66b1464f1c27b10e83f1cf8f84f7",
+   "p": "assets/CanvasRenderer-BuQpPJvj.js",
+   "h": "d751811ff8790bdf8316f6a2508b5c9a4b6be513ffbccc1456ec6bab784aa4eb",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-DDOxSXhF.js",
-   "h": "eced425e789682f433ad1442fb8ab20e95d7661c114c584790891deae5362209",
+   "p": "assets/PixiRenderer-qvbNe5nf.js",
+   "h": "90a3a352d765be45fa075cb611a71552f25adcc05cfaabb7073db2d0fb242bef",
    "s": 438698
   },
   {
-   "p": "assets/RenderTargetSystem-D1Q-TLO8.js",
-   "h": "f828d0d3d759856d6532adf1b303fc9139d037dd1acda6318c829c62b333fc93",
+   "p": "assets/RenderTargetSystem-CLO88Fd1.js",
+   "h": "b36ce50437063ee72f37c602a36ca701f3308cef79a78095787c7c96b23057e9",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-Cl8N8Bxn.js",
-   "h": "faa89228946dd668bc940a827a480b7ae08965a5eabffa878a0b4543a59df093",
+   "p": "assets/WebGLRenderer-DcDa-ttP.js",
+   "h": "4b6cae9177eb731038daa08cbc43ba0a38896ad066cc36b675da22f032c9d537",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-UMgoGGEG.js",
-   "h": "917dabb52bbb64bb759015e6e7c3ddeb33137d6b9ed6b544cb7214781a51a173",
+   "p": "assets/WebGPURenderer-BzflAVC7.js",
+   "h": "311d55f92aae34da49efc923fc2b0b611427f6776ba583e553eeb21bd8ca93c6",
    "s": 61514
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-XJ9AUBKm.js",
-   "h": "d9b60e85391f485478c68603de4896ddd23f2ff6d790d0cacfc917ddf862a4ef",
+   "p": "assets/browserAll-fI0G6ijC.js",
+   "h": "3e1dd0eea12c1b97fa9eb58bb1285c910468b9e559e616e6cc3559ecf240b477",
    "s": 44024
   },
   {
@@ -1215,8 +1215,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-BL66bLWr.js",
-   "h": "dcd9f14a5383a6f90240c48d2d45524787a515f118256ba3d9e76134e8b99c58",
+   "p": "assets/getTexelRangeRects-CoOP49E-.js",
+   "h": "9fb8e1ca1f70623bfcaa661b52a9bb00c0537f4be53bc07831d7b2739627f7d0",
    "s": 10380
   },
   {
@@ -1425,9 +1425,9 @@
    "s": 143458
   },
   {
-   "p": "assets/index-Dc_C0ghU.js",
-   "h": "788cf550d70191fad3159c7d81779c4b887e040574bdb6e116437abc55a3a953",
-   "s": 1328639
+   "p": "assets/index-DuYq2Vyl.js",
+   "h": "3fc8ea9b102825c82e94a7e7a00b133c11896fea8a1e2479348568d6b80e6790",
+   "s": 1328686
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3435,23 +3435,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-Cjg90p1T.js",
-   "h": "3ba8ac03fcb9451b76634c83f3b77771aa181c28017fac0d3c783421f678a15a",
-   "s": 842
-  },
-  {
-   "p": "assets/web-D_iJ1Swb.js",
-   "h": "9b4199ac443955d4277104ef6f9d4782fd70e33406f482ff91aa2cc42356a0b4",
+   "p": "assets/web-BnrvbXkw.js",
+   "h": "c7760ead4179f5287016b64709d4f0e0c2512de6a03258b213c2551da8d3cdce",
    "s": 1245
   },
   {
-   "p": "assets/web-I7kFgCXe.js",
-   "h": "2fca57ff16bd44a8b511526fce4b28de61b0698047666c59d102b87090a08047",
+   "p": "assets/web-C-Tx1M9U.js",
+   "h": "45ed330420ee8cd33c776a34eef7104e60ff658d441b4192bff06dfd7b966b07",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-BrPVqiLt.js",
-   "h": "fcd951774d1122ec7f2e72c02d837fbcab88d12a896c38b3add1be11d08577ba",
+   "p": "assets/web-CgVWuB8Q.js",
+   "h": "d380f8d7241870dafffe9f85ffc14995b78c88eb980581776745a7933a286d75",
+   "s": 842
+  },
+  {
+   "p": "assets/webworkerAll-BBuwPC4x.js",
+   "h": "23e5f868b0a7351340d685546405474380a6a2bede22d69c81671876c2dbb8c9",
    "s": 15989
   },
   {
@@ -3481,7 +3481,7 @@
   },
   {
    "p": "index.html",
-   "h": "f2e9f05ea42955559061068c0b6e31f9c0d07bd132fb066fa0129673430bed9b",
+   "h": "4cfe82fbc8f339984c73ef42dceeae3d5956c826c09e7890c25400773350a931",
    "s": 493
   }
  ]
