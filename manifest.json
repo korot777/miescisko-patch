@@ -1,32 +1,32 @@
 {
- "version": "0.12.169",
+ "version": "0.12.170",
  "shell": 1,
- "notes": "Ozdoby w skali postaci, nowe ozdoby miast i map gotyckich, efekty walki z paczki v2",
- "date": "2026-12-09T22:10:08.579Z",
+ "notes": "Efekty żywiołów (ogień, leczenie, mróz, krąg runiczny bossa) i nowe grafiki atmosfery",
+ "date": "2026-12-09T22:21:28.381Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-lzZcdBXJ.js",
-   "h": "fb1bb9a13b8da8e596adc2685710cfd37a767fbc9ced3fd9d3889e1378f5ded3",
+   "p": "assets/CanvasRenderer-Xisq9QnZ.js",
+   "h": "d56bfd301745d4e88e1e15ef786fc7345b68b486f698e53a7792e01bb1cd1c52",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-6P675RL-.js",
-   "h": "82f46d3b283acbd42949deb776208a7fabb5fb53a5d9318e24ab3a324567ac36",
-   "s": 446702
+   "p": "assets/PixiRenderer-CJtSL4wH.js",
+   "h": "a628324b173882a7d2d39b77be2256b7c14fa1b127287615f359357a2805aaa9",
+   "s": 431095
   },
   {
-   "p": "assets/RenderTargetSystem-N2s6HNxf.js",
-   "h": "bb1a8bf76a102cebdfb5cc06f32071e7596a91362fa940b0a40bdd5276801be6",
+   "p": "assets/RenderTargetSystem-D1isC_gp.js",
+   "h": "94b490734034e73634ac01b3409b59209df25732a7037d343075d44106d9316c",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-DGCUNZdq.js",
-   "h": "2c55506e7862145339c81611aa5949a4f46cf3fc9ce3302bf7e78a0d26f8bbc0",
+   "p": "assets/WebGLRenderer-yZry_lsT.js",
+   "h": "5b4cc9817b1dffa3b53ec82dd8d400d9ce66c1b513bbe7b6f9e3a1e375ddc06c",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-CY4tYy0t.js",
-   "h": "a172ad12d303c571304fc4f7fe6fe8d5a4d3137128b5d4ee8a8ad5d07eef68a5",
+   "p": "assets/WebGPURenderer-CrwJuys6.js",
+   "h": "778177b114cd5c3133082717b93bb4d8e2c9a03191968f4ad20aab6207ccc994",
    "s": 61514
   },
   {
@@ -495,8 +495,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-BVy6YbFe.js",
-   "h": "09162f0da10a31572970ff5d9764baa8040764282099909c5f9e6004fde89a0e",
+   "p": "assets/browserAll-CLRBi5F1.js",
+   "h": "7f399af470a625fdc00e654b2fbf074542c06be1c28631e6ea99b5c87bb91b6a",
    "s": 44024
   },
   {
@@ -1160,6 +1160,11 @@
    "s": 10829
   },
   {
+   "p": "assets/fx_arcane_sigil-C2XE530u.png",
+   "h": "cff8d2be207ec076843d376b303254be857cf0a0379e95630dad7193f4792f87",
+   "s": 110506
+  },
+  {
    "p": "assets/fx_cloud_shadows_seamless-HIVzof55.png",
    "h": "e37b96a3494d4476f7b67146e326504e2784591715ef620f8001e89491deebc7",
    "s": 58013
@@ -1180,14 +1185,34 @@
    "s": 53708
   },
   {
-   "p": "assets/fx_gdansk_seagull-HuccgUNU.png",
-   "h": "cc2790e76668ca8b1e7c15d040af8cbb8e7c378df0d90b13479e88b3d3ffa920",
-   "s": 4847
+   "p": "assets/fx_ember_spark-QPuesK4L.png",
+   "h": "5cf3090fbef9832bce5d8f7c2ef33bedebdecf4e4deb0058f98078a91e4e0dd8",
+   "s": 4318
+  },
+  {
+   "p": "assets/fx_fire_burst-CyBXCzkP.png",
+   "h": "7988b2afdfd411e31574578d7a681ebcba5cfd6be52b45d45fab7ff5f83859ef",
+   "s": 74207
+  },
+  {
+   "p": "assets/fx_frost_nova-DmvLYQmf.png",
+   "h": "fdde77f9acc23c99cffdd106b531ed0a90bda7e2f4789cb74b411103bfa33655",
+   "s": 97168
+  },
+  {
+   "p": "assets/fx_gdansk_seagull-C7I5s8Fd.png",
+   "h": "6f0ae3121160a99f111482ce70261e38f29ddfc8f2beb37747d69f1369ae6afe",
+   "s": 19993
   },
   {
    "p": "assets/fx_god_rays-9o_s54A7.png",
    "h": "eb10398033e48f9a8041cb2c6bfaa3f597f27db8d780031dd4a98d1bde085df7",
    "s": 18572
+  },
+  {
+   "p": "assets/fx_heal_burst-B_GjnnqX.png",
+   "h": "6cddcfd0acedd918757c589863f44541d0bc41aec3e79c2c9a1233eed19977ac",
+   "s": 86641
   },
   {
    "p": "assets/fx_ink_burst-CIgr1Go6.png",
@@ -1225,6 +1250,11 @@
    "s": 29973
   },
   {
+   "p": "assets/fx_pointer_arrow-DvARkN2E.png",
+   "h": "1def664506874102143274c8b6b9403ccef7e0da6da78b1cbd22a86fc9f2e5d2",
+   "s": 12398
+  },
+  {
    "p": "assets/fx_poison_cloud-DnomL5Qm.png",
    "h": "d2f8a11e9dcb872def9a8d8b8cd01034bb619efb45b5e43e673b06f6c57c1b0c",
    "s": 87655
@@ -1235,9 +1265,14 @@
    "s": 21949
   },
   {
-   "p": "assets/fx_steam_puff-e59dZaFY.png",
-   "h": "b3650124d5522ac6f1cc3a3b2dd904d33e98780b595551fb29484557e481d93e",
-   "s": 5068
+   "p": "assets/fx_steam_puff-hse6QQ5u.png",
+   "h": "1f13fa2b2fb5b8d66e7f703c28f149f021049f78efe0dbab2f55207c75d73673",
+   "s": 20760
+  },
+  {
+   "p": "assets/fx_ue_paper-WHFdYPv_.png",
+   "h": "84146e98703fde742788a0ae2e4e40a3d09be3f68e77f6def7e1389abfb0f7b5",
+   "s": 13470
   },
   {
    "p": "assets/fx_vignette-CvOFw_qs.png",
@@ -1245,9 +1280,24 @@
    "s": 16476
   },
   {
+   "p": "assets/fx_warszawa_leaf_maple-Bi6t1X_s.png",
+   "h": "f5449bd19e21f4b7f1dfbff9b20599b73361540551eaa8be9f91d5dcb84477d8",
+   "s": 9765
+  },
+  {
+   "p": "assets/fx_warszawa_leaf_oak-CTWk0IfV.png",
+   "h": "cda06995745835ae7397cbd243d6c9e758aaf77a6b3dc3542c7a667f8806fe1b",
+   "s": 8821
+  },
+  {
    "p": "assets/fx_water_ripple-DA3ILLz4.png",
    "h": "96c43a81a22202fb327a3b9594bd90c852d97a0201619da4cd476b78a4b8c525",
    "s": 5239
+  },
+  {
+   "p": "assets/fx_wind_streak-Car-eGpi.png",
+   "h": "1561e029bad99631f2fd41a21f32136a35bd7d1370b3090a946ccc46c4c8c946",
+   "s": 31475
   },
   {
    "p": "assets/gas-Be4J2nZX.ogg",
@@ -1255,8 +1305,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-WAbaVPAf.js",
-   "h": "ae536ad767045cc1961e75b04412254b4d11c47e0229f0831eeaec21c2185a1c",
+   "p": "assets/getTexelRangeRects-DzxKlsVE.js",
+   "h": "edbe59d2ee4a243d9b1ce4db9a6c50d4d08877d25b87192e7b0c9f0ce34188fc",
    "s": 10380
   },
   {
@@ -1465,9 +1515,9 @@
    "s": 143632
   },
   {
-   "p": "assets/index-DWgDDd-R.js",
-   "h": "c389f92952100ea3bc73b27d71156149e4994220539bae940596b345182a09ca",
-   "s": 1334943
+   "p": "assets/index-vobSSe0z.js",
+   "h": "a27737f751331f05b8f74c7ef6bc8908f1f1150727cf35ac6d2a25f26804338c",
+   "s": 1332158
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -3535,23 +3585,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-Bzp6-hun.js",
-   "h": "a8ecfa21f28cfd32b723ee20a9c13bccf85d5967a9c9b03196d44cd043af2032",
-   "s": 842
-  },
-  {
-   "p": "assets/web-CQAiH_l4.js",
-   "h": "1cf2b0a4f014d6130f7bd5d14f599aedba9e326fdfeb217c4755fa63deeb2043",
+   "p": "assets/web-BhVp0eAo.js",
+   "h": "facefa86109478e6e5504805b2291e8ab28b6967d1bee81f735b4f01cc917947",
    "s": 8672
   },
   {
-   "p": "assets/web-CwqjIRqJ.js",
-   "h": "a27dfd4b853e5d3462c9e2a5514dc3d28bd283bd5076a82a6377247fce3b25e7",
+   "p": "assets/web-D5w9CIwN.js",
+   "h": "4b3be2a9334e0aa8af34dc939df94598f5bd1a46eb09e0d6145902b8daaf7717",
    "s": 1245
   },
   {
-   "p": "assets/webworkerAll-N0Yneq6E.js",
-   "h": "d9b7228122ef6419f9d794d51851dfb2c5e9e4d0e903d0229e692e04fe6d7f4c",
+   "p": "assets/web-Dj6lNkjG.js",
+   "h": "24d65a7a390505bdd831229e5953673cd34bcc86eb3dd226e08d9dccfed7d8fc",
+   "s": 842
+  },
+  {
+   "p": "assets/webworkerAll-DSxnm_0e.js",
+   "h": "c3ea72c788e7a403f5142a2e3ed14a53cc15dab9ba13f56c9a700bd62ad789eb",
    "s": 15989
   },
   {
@@ -3581,7 +3631,7 @@
   },
   {
    "p": "index.html",
-   "h": "5078bb19c5ec74365923da682ca2c0fba30e10e0a020dda7cd395dd20a4631e8",
+   "h": "1aff7be7b575d7cdc7a899f747fb7adb0fef35536a1f9eb73d6ca267e496bd82",
    "s": 493
   }
  ]
