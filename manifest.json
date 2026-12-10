@@ -1,32 +1,32 @@
 {
- "version": "0.12.179",
+ "version": "0.12.180",
  "shell": 1,
- "notes": "Żywsze portrety w wyborze postaci",
- "date": "2026-12-10T02:23:18.534Z",
+ "notes": "Widoczne efekty przedmiotów ze skarbca i wskrzeszeń",
+ "date": "2026-12-10T03:14:14.549Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-CxRlL5Ra.js",
-   "h": "43f00609ed1e3da481c700959c1ab9be8ae3ad8f8bd8de8863d3b16a803bbe93",
+   "p": "assets/CanvasRenderer-SKMVBI-2.js",
+   "h": "1fff8d5e69b6af9080c78752c771dcd393056e9104d4f649e20cd83959c5636d",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-BqWsjzLQ.js",
-   "h": "3c7800d7ba7d521ebf74bbd7939d54e2e5a2906b53dba7ba32cd50bba42aaa60",
-   "s": 431245
+   "p": "assets/PixiRenderer-nYKcfLeU.js",
+   "h": "c5f8b84be5b56b4270522fa00d4a52a55ed587f1ef11c5782a2ee83f68df74ce",
+   "s": 435234
   },
   {
-   "p": "assets/RenderTargetSystem-PeWsiP82.js",
-   "h": "91dd31be7b1269e68ba3aab73713dda21511f1023ccdcd4ae1b91f1f37320b8c",
+   "p": "assets/RenderTargetSystem-qhyLYQgp.js",
+   "h": "9ac4906e8222ed86ce2684f23f257952970c86713814e1b8262492bc773129c9",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-tKIWmfH9.js",
-   "h": "3afcc1cc1ec7ff27fa98a2179124ab9818ccb6398e7197930be3910cc75d57a1",
+   "p": "assets/WebGLRenderer-C_ijakNC.js",
+   "h": "aed3e79783d835066f8668e3da8647608fb38a267c2ac4f671ae9e100dd6fc11",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-DpEtA7lv.js",
-   "h": "3196c679e65b2b77e73c494e9820cbcc567646a1b6c483c6cc8d1544d609887c",
+   "p": "assets/WebGPURenderer-C4gme1Ee.js",
+   "h": "6706d9789adb62e5ee1edadda02927818bc9f365162f6f1229ed65472650582f",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-CrZ-6VON.js",
-   "h": "1e3c8b4ae6344056f303dfdd48904eff983121d1b3122a7f3b5e7010154907d7",
+   "p": "assets/browserAll-T2y7FOXO.js",
+   "h": "32296429c41523ecfaf712acb0033f580254856a7b420753d4c37248150388ae",
    "s": 44024
   },
   {
@@ -1960,6 +1960,11 @@
    "s": 278539
   },
   {
+   "p": "assets/fx_chalk_sigil-DXU169PO.png",
+   "h": "96fbc7aa43c2bcf3ad17b53ce50711d9d766821370a14ea2ef0cdbce3e3c0b76",
+   "s": 106958
+  },
+  {
    "p": "assets/fx_cloud_shadows_seamless-HIVzof55.png",
    "h": "e37b96a3494d4476f7b67146e326504e2784591715ef620f8001e89491deebc7",
    "s": 58013
@@ -2050,6 +2055,11 @@
    "s": 29973
   },
   {
+   "p": "assets/fx_lightning_white-DrRkYoqo.png",
+   "h": "ec0dbc8eb1a965d2d7eeceb8ff2317fbf78c6442f8c39542aec2cad4182a0275",
+   "s": 27075
+  },
+  {
    "p": "assets/fx_mantra-D6fqj-OG.png",
    "h": "8143c251e39182cd5431724633485444152200bbb858c0d9f35c877670fa07df",
    "s": 319720
@@ -2130,8 +2140,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-C5russud.js",
-   "h": "f08c4c0d669d8674a0ab7ac5d67758a16087a8b71a4d8104d63755457beef9c0",
+   "p": "assets/getTexelRangeRects-CEbr169T.js",
+   "h": "d23bc500bf59a450124731b59e17c1de0c12ff7d5dd6817ebb810a638464b6e0",
    "s": 10380
   },
   {
@@ -2985,9 +2995,9 @@
    "s": 148860
   },
   {
-   "p": "assets/index-fUmU7q4r.js",
-   "h": "acfc663338e5f2a5fa798f87b5d6713f5a98a083bd33a799a7db18b052776598",
-   "s": 1617723
+   "p": "assets/index-fT3S_zPz.js",
+   "h": "3aae420c0af328e8d197b55039d036d24279bceb4700f2ed2d01345824d69c19",
+   "s": 1621389
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -6615,23 +6625,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BXlXsQPR.js",
-   "h": "2f77e59e36ba307d7e5af8057aae6cd65c0def06608ba461d719a815a3d8f3e3",
+   "p": "assets/web-CpH3YKFI.js",
+   "h": "36ee265c06b0521d734c9d598444958d1f53e42f9badbe239b32b7d58ccb478e",
    "s": 8672
   },
   {
-   "p": "assets/web-CT9-TzAc.js",
-   "h": "4e72a0f679a1456b2cc46495d7d00f93de1a922069844bf4d0d7df6e05c63eeb",
-   "s": 842
-  },
-  {
-   "p": "assets/web-KokivfS5.js",
-   "h": "9f61892f0792fefce1c8393db8423a3f2e5d4f0ccd3e29a867f0aaed6fcd027e",
+   "p": "assets/web-CtJGK8t_.js",
+   "h": "9b0bcf0aa4c632c7d9152e802e76415641f62a611cfae7262a2f0ada33124b7f",
    "s": 1245
   },
   {
-   "p": "assets/webworkerAll-BfZKTUFn.js",
-   "h": "5117d4e65d181434614b843dfa8995565ee030996fece63dcbb911306bfc0aeb",
+   "p": "assets/web-wXx3taog.js",
+   "h": "3e00581553e30f79a835874afb6879d01bb742b1b4d0c098900af17d7c02902e",
+   "s": 842
+  },
+  {
+   "p": "assets/webworkerAll-CnVdmKEZ.js",
+   "h": "a3cb5c27f42fe12f59bb7360a422ed414798ce1d9cf5d379e189d8cd0905d517",
    "s": 15989
   },
   {
@@ -6691,7 +6701,7 @@
   },
   {
    "p": "index.html",
-   "h": "7f3d798cb8f87f9d0f599009abde01ca64149fc23163d189f20dfd5189702b36",
+   "h": "47d977a41d4e1b737006865f4b77049348ba7d56f1b390f57662be22858c95b6",
    "s": 493
   }
  ]
