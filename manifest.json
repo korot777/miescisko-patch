@@ -1,32 +1,32 @@
 {
- "version": "0.12.184",
+ "version": "0.12.185",
  "shell": 1,
- "notes": "Skrzynka i nagroda z areny obok siebie",
- "date": "2026-12-10T10:12:29.660Z",
+ "notes": "Malowane kryształy XP, ikony modów i broni Kaspera, podłoża Krakowa/Irdorath/Archolos/Wierzchowa, okrągły bicz, symbole menu",
+ "date": "2026-12-10T12:33:25.493Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-BRsRhq6U.js",
-   "h": "d8fa4ef4b7f7f37d75ba50e56cf740b4eb017614ab7c0d9bb1b34b44729a73f0",
+   "p": "assets/CanvasRenderer-D-bDgofW.js",
+   "h": "a6ecb5522fbf7ccc738cec17b59742a4901565537f20d425b944737da5486047",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-Cdx4DVX7.js",
-   "h": "7aaa8a3f01bb02d8e59ca9937b274c9ebcde388f57449d93d30dcd07ece2158c",
-   "s": 438665
+   "p": "assets/PixiRenderer-D0RXL1QD.js",
+   "h": "24630bab5d86f5871282a905a5134e5890a11d8ba43f8116c9561f656f547784",
+   "s": 438737
   },
   {
-   "p": "assets/RenderTargetSystem-Bp__MQ3L.js",
-   "h": "5721ab7679fd2f6eb6104edbfae74a69e417f35e7ad85bea490f2d39e16392d6",
+   "p": "assets/RenderTargetSystem-B5En_i_E.js",
+   "h": "fc0c115e9e6f684871c29526d3b6090c3c0b0bad46dcc4e761eb00b9816c439a",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-tmILarat.js",
-   "h": "37497ac21acf336fc52409694bcb9e75aba0d6647abb02680413d8a871c775f7",
+   "p": "assets/WebGLRenderer-Bo9M0AOp.js",
+   "h": "b1d204dc1adfcfa209bfc28a386fab7d41f290b9be5a90e0ee5dbfc1e9163550",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-B8bP7Yp6.js",
-   "h": "727fd99a1728599ca75dc673f5cee498e7bbe06f4b7758321e30872d956c7239",
+   "p": "assets/WebGPURenderer-CoDCrFga.js",
+   "h": "bb46857ac1f3edb87867439912dc91805d68392691ffdc7331d8252f5fbf41d3",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-lXFJkAEl.js",
-   "h": "f01770e8cdc06df3a14a269f6ec66ca3dfd3903cb595d0cf4da1b32484c52a7b",
+   "p": "assets/browserAll-BAEYqkFp.js",
+   "h": "e4f687a410f572ff8d1f35cd8e1abd24f838eda1a7ebc532a5741ce8a081d766",
    "s": 44024
   },
   {
@@ -2240,8 +2240,23 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-BNHAmxLm.js",
-   "h": "a66bf0eb36a4bb40ef1c683cff5e2191b2191744d7cda4a82b947b8dadcf5fa8",
+   "p": "assets/gem_big-CSgiEZSb.png",
+   "h": "6146d2fe7f94c23f9e3408aa523adf9677dd4ab79f1ae3e783ecdc30551be8c7",
+   "s": 31382
+  },
+  {
+   "p": "assets/gem_medium-DWhxm0Jj.png",
+   "h": "6818000d451a7fdb8e229805d1afec4b0422884ee309581f0e254c94da55e9eb",
+   "s": 22923
+  },
+  {
+   "p": "assets/gem_small-Mimiy0lv.png",
+   "h": "7789f7e2a287af49b1fa0ea2f90893256d22f3595040fd7f2fda14f70074a9ae",
+   "s": 18591
+  },
+  {
+   "p": "assets/getTexelRangeRects-CZ-OwmM2.js",
+   "h": "ee80dab092bf357974c923b064e49be233142cda408ccd68915f3e6ab13e3273",
    "s": 10380
   },
   {
@@ -2273,6 +2288,11 @@
    "p": "assets/grenze-latin-ext-700-normal-BRtgImw1.woff2",
    "h": "988af48a87aeec01bb55790c851906d6664cb0b75175b385fbae6fae719b3bdb",
    "s": 12684
+  },
+  {
+   "p": "assets/ground_archolos-BhW9ZOpz.png",
+   "h": "112e7f087cfa47ecb9c7905875bd6433c6434fcf1bfffb9647692e1f26770a8f",
+   "s": 458155
   },
   {
    "p": "assets/ground_city_brick-D3DISKLC.png",
@@ -2315,6 +2335,16 @@
    "s": 414664
   },
   {
+   "p": "assets/ground_irdorath-tziylu0x.png",
+   "h": "4ff816ccc90d08aa5789d1726f87895d306deb603742f0fc84a400f8519d7d7f",
+   "s": 468738
+  },
+  {
+   "p": "assets/ground_krakow-B0ivJMgf.png",
+   "h": "ab026b913b836d6c53b6acbab1fa5b507fff2de0735d69137a5dc1eb9ae7ac62",
+   "s": 528937
+  },
+  {
    "p": "assets/ground_port-b-luYn66.png",
    "h": "1979094de5ae0ab0229d69119c87c277f3a157497689462279e63be841c680ba",
    "s": 426025
@@ -2333,6 +2363,11 @@
    "p": "assets/ground_village-B-f6QV6d.png",
    "h": "33e31de9a0a28ce770898d17b3c825eb9355afb03c1bdc3689e489d5e3f92f9e",
    "s": 511800
+  },
+  {
+   "p": "assets/ground_wierzchowo-DX_EGJgm.png",
+   "h": "dffa06c46c66ca59005b031ba281a26db1db957e826b7a2e96feae68f7af1218",
+   "s": 574466
   },
   {
    "p": "assets/ground_zakopane-DgT7Y0sg.png",
@@ -2573,6 +2608,101 @@
    "p": "assets/icon_karton-DvFZJYDo.png",
    "h": "5ef4d0224b67f3918b3f6891b9cfe5a9c847da4ad2586f20241d78e813e254a6",
    "s": 21192
+  },
+  {
+   "p": "assets/icon_kasper_adam-BF5nxqCT.png",
+   "h": "86c1a6bbdbba4f44e3bfaa14f8583d99f9a0514c8468321de0ad74894f1c8391",
+   "s": 33502
+  },
+  {
+   "p": "assets/icon_kasper_agnieszka-Bs89R6Fn.png",
+   "h": "460958544fa8b4716e9d8dc4dd88940d6810d181c1c675025d7fdf80b53082cb",
+   "s": 27026
+  },
+  {
+   "p": "assets/icon_kasper_eryk-lBtuBykE.png",
+   "h": "ccf84f4466230461fd27bd2e08104adf39d0e427cd9eec3c880b9586cd73b6fa",
+   "s": 29944
+  },
+  {
+   "p": "assets/icon_kasper_igor-Blr_T-Ep.png",
+   "h": "cc5c815f5534961c1ece33a24e29638ccfbcad02f2d91866bc267eae204f2e5e",
+   "s": 30718
+  },
+  {
+   "p": "assets/icon_kasper_juras-BRh_Apdl.png",
+   "h": "f644e0f980ddaff083afb18a760470024110d9a2c3ff26278b4e3f3ff4f8a4f4",
+   "s": 21175
+  },
+  {
+   "p": "assets/icon_kasper_kanek-BcXEey56.png",
+   "h": "ce4c56f48f78ffe0d5b9373392a52bdc6073476dc4a5375e69515e2ebae2d1a6",
+   "s": 35248
+  },
+  {
+   "p": "assets/icon_kasper_karol-CbXdPtAI.png",
+   "h": "43d012dff14142dc26d85214bf8388f4027c184d1a6950bee35204c44b51a578",
+   "s": 30725
+  },
+  {
+   "p": "assets/icon_kasper_klekotek-CRgrSRuI.png",
+   "h": "443669217fcda8245d412af7908df72e9ddcc925748dbc0a7e7c8c4d74ed741d",
+   "s": 33370
+  },
+  {
+   "p": "assets/icon_kasper_korot-fr1It1j6.png",
+   "h": "08a757848ade51dddf37c31d76b6a8ff45691885c3ab8484b115b7af69511818",
+   "s": 25093
+  },
+  {
+   "p": "assets/icon_kasper_kristov-bDY2lClV.png",
+   "h": "ae5086f53ef67fede74a0cfe2e1b38bdd36904af67f51c3ae0d6c37539b5b540",
+   "s": 32769
+  },
+  {
+   "p": "assets/icon_kasper_madzia-KScBoV7N.png",
+   "h": "1b663c6a139cf77af550fb94f832c7b8e3e8570aaa5723a391711462d43591f7",
+   "s": 22530
+  },
+  {
+   "p": "assets/icon_kasper_mati-BEnhgVfA.png",
+   "h": "0e929549a63a1440eb76cad7613a5fe607eed9acca7afa68dcb52a8f920dd8f2",
+   "s": 27945
+  },
+  {
+   "p": "assets/icon_kasper_mezi-CmTnSYOb.png",
+   "h": "6a49988d4732330562e7be5288e4958b86d7abcb75f61edc8026ed1a57d46fa3",
+   "s": 34374
+  },
+  {
+   "p": "assets/icon_kasper_miazga-DQFbD7O4.png",
+   "h": "e148f6b520ecb5616acfe4d9633c9d1b0a3b0bb6a55a78d52d1bb8065b7ceb94",
+   "s": 31867
+  },
+  {
+   "p": "assets/icon_kasper_natalia-B66hI6k4.png",
+   "h": "573d7fc0dc5af9eb622718472beb2cf993fe3f7e9dccde9fe00d22649c40bc68",
+   "s": 24633
+  },
+  {
+   "p": "assets/icon_kasper_patrycja-BZMeIVYl.png",
+   "h": "640c3dbf38c88f6a6a723e4fd3711e54ee516a45ad1468b18187c64c9226c285",
+   "s": 36776
+  },
+  {
+   "p": "assets/icon_kasper_pawel-DUZN8CSE.png",
+   "h": "6851f3cb0f465f9c58a57ff3ccdee4e725b3b86e92bca3c16e9c31134c00fdc9",
+   "s": 32963
+  },
+  {
+   "p": "assets/icon_kasper_potas-O__KcCKK.png",
+   "h": "a31e93da64f35a9b6fb28a03f07fe49d11b67898807ee05685940f1214e01a0f",
+   "s": 33194
+  },
+  {
+   "p": "assets/icon_kasper_robert-7JG32lzd.png",
+   "h": "60f15c120d047d84e8dd82055b565e506d9a91f5606f1eca15644e3f5d02ffc0",
+   "s": 31668
   },
   {
    "p": "assets/icon_kawa-BE34NFBX.png",
@@ -3090,14 +3220,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BnnjhlEb.js",
-   "h": "ccb994cbe605e242173846d85ab017b19561e226491c532c828e5a58083561a3",
-   "s": 1632879
+   "p": "assets/index-DczgHzmi.js",
+   "h": "186282817d417cff90c5829a285c0a3cb11c6961eeaddef3585f1b8b0860986a",
+   "s": 1662726
   },
   {
-   "p": "assets/index-kSaCc2C1.css",
-   "h": "527f5f4cd0ebaf9b7b20f55ea0170eebb80f92e8c0d3511216d3ae20ff49e552",
-   "s": 149892
+   "p": "assets/index-IH-6FsrS.css",
+   "h": "b4d8304f30781053b1d5280287f7dfb856017a7989084090033e210f17bd84bd",
+   "s": 150374
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -3615,9 +3745,144 @@
    "s": 25427
   },
   {
+   "p": "assets/item_mod_a_mroz-D4kRWNwG.png",
+   "h": "7f9e0a6ecfaaac6342e17b50aa9b588f63ffa85fa188d592113edf1e45af7826",
+   "s": 27900
+  },
+  {
+   "p": "assets/item_mod_a_pijawka-C80S6GRs.png",
+   "h": "c1eb2b02eba8350185f3433005d103805306682c637214d3d64e18dbb2d5d6e6",
+   "s": 18453
+  },
+  {
+   "p": "assets/item_mod_a_pole-Bb_2S_OQ.png",
+   "h": "6e8a201ccad4797333364e9103c18cbb356eaae40aa6b20cca89dca5ae455ea0",
+   "s": 31897
+  },
+  {
+   "p": "assets/item_mod_a_puls-BH5deyKs.png",
+   "h": "a58a2d27bc8f47ed3bd1a9bc7f060fc2b3aa8b5541dd61349367523973d6081e",
+   "s": 25096
+  },
+  {
    "p": "assets/item_mod_bateria-CBiuKqxF.png",
    "h": "651c40f844930ca9d2264455dcdb296f70a66ed387d68bc55842345b98afe729",
    "s": 18392
+  },
+  {
+   "p": "assets/item_mod_c_dlugi-Dr3zoEgN.png",
+   "h": "cef5c7c88203185ea81693bed88d868a6446807aa0ce171ba8ee6c3d6d54629d",
+   "s": 21885
+  },
+  {
+   "p": "assets/item_mod_c_paraliz-C7RzaHtE.png",
+   "h": "2ea87bf447cf952c3e1261a7ee33cc54a297734c5625bac40bcc214c9764b0e1",
+   "s": 18377
+  },
+  {
+   "p": "assets/item_mod_c_rozwidlenie-Bmma7dJn.png",
+   "h": "69cc52b1abf2146050ecbd4d4b21658004f25a74ba86307d8b60bee84e6d6cef",
+   "s": 33431
+  },
+  {
+   "p": "assets/item_mod_c_zwarcie-B8o3k177.png",
+   "h": "f28ffc313dfcebb3259eeaa0af652ce774561e3a928d988c19d0084c87abe40f",
+   "s": 22813
+  },
+  {
+   "p": "assets/item_mod_n_echo-B15yYI7Y.png",
+   "h": "3811d06043f94fd67a5a3f64b350fe41915c32d7b73e3dbd442f383597cc957c",
+   "s": 27019
+  },
+  {
+   "p": "assets/item_mod_n_implozja-DbhPn3Ln.png",
+   "h": "a6bf1de44ea99891fe37c2fed4b817999edcc2a36567677c89d391c739ec8f49",
+   "s": 24617
+  },
+  {
+   "p": "assets/item_mod_n_mroz-EVJ_Djlp.png",
+   "h": "7678808a76124296078a1d6d8bfb5607a87dfb5307180ad5eb1673ff331d8e7f",
+   "s": 27481
+  },
+  {
+   "p": "assets/item_mod_n_turbo-M2CqsrPq.png",
+   "h": "81fd46d6757327bd142388a1733a8a7ceda37b6f55e5bcb4892d2d310fb61227",
+   "s": 27239
+  },
+  {
+   "p": "assets/item_mod_o_podwojna-BaYYTH0U.png",
+   "h": "2de4fa20a6edb7bcf13b0a5fabbb85386907c4a47fea6ba47130652680718841",
+   "s": 31986
+  },
+  {
+   "p": "assets/item_mod_o_proca-B8Aky2Vy.png",
+   "h": "d5ed27e6a03a3354ebf2d8be454b4d6c427dcab9a5550db55549145d63b37453",
+   "s": 14955
+  },
+  {
+   "p": "assets/item_mod_o_puls-VL5ZxFsB.png",
+   "h": "9ead2d8b9a8184f981d97a2e463aafaf29e64a722510ebda3d3ad1b8440792ef",
+   "s": 32118
+  },
+  {
+   "p": "assets/item_mod_o_spuchniete-Bzpvj2ry.png",
+   "h": "24b7a1834e00593464989890517cc36ddf7b479476d97e64bc90c4210028c520",
+   "s": 20011
+  },
+  {
+   "p": "assets/item_mod_p_bumerang-CWPmf7aw.png",
+   "h": "7823b0ce7e1d5746dca4de19034052c26829982be979fb1a661f1675cdcf6dfd",
+   "s": 18088
+  },
+  {
+   "p": "assets/item_mod_p_ciezkie-DCerdlhF.png",
+   "h": "be0c89daf49cd56d400fbb0103eaca9782b57f280fc06253117aec0dc2f8c959",
+   "s": 19889
+  },
+  {
+   "p": "assets/item_mod_p_dookola-TGtcc5Zn.png",
+   "h": "e6ebcf901a5a608445b16ec2c9f9acf10773f4a524c33f204b8f0f82115070d2",
+   "s": 24146
+  },
+  {
+   "p": "assets/item_mod_p_namierzanie-CMKfaymy.png",
+   "h": "b6032ab60893ee7ba3244ac5136cb70990f283fca930eb088730ebf1f6b965cd",
+   "s": 23371
+  },
+  {
+   "p": "assets/item_mod_p_rykoszet-eK8tVFCv.png",
+   "h": "6190fbee7b045a90ec5faa022c877d83a6ce8d79976339720b4303283f46ed16",
+   "s": 18691
+  },
+  {
+   "p": "assets/item_mod_p_wachlarz-B5zDLeI5.png",
+   "h": "8956d4f570b929169acd1c55ac709585cae96e3c3bcb04afc8367e498fe4c354",
+   "s": 24801
+  },
+  {
+   "p": "assets/item_mod_p_wybuch-B979mvfB.png",
+   "h": "04d038059b464b70d42fcf84fefccfab7ac355c621e8306c2f51be07bf45063a",
+   "s": 34454
+  },
+  {
+   "p": "assets/item_mod_s_ogien-D6O05nJP.png",
+   "h": "67b17c7a3ff89f903dff7a6dc8d810722e04b96376fad2eb02605fb6bf2156d9",
+   "s": 28779
+  },
+  {
+   "p": "assets/item_mod_s_przebicie-FqgFHNKW.png",
+   "h": "2974ab4137d9dd6901570fde9d3f5d80e90eb6723122849ffce59ea97ef931d7",
+   "s": 22908
+  },
+  {
+   "p": "assets/item_mod_s_wachlarz-CTTkRGoK.png",
+   "h": "5f707444178cdb8d74c0185dc2d5bc53b587cd0c8b339b6191c52de04c2955bb",
+   "s": 21499
+  },
+  {
+   "p": "assets/item_mod_s_wir-aEbIP-uc.png",
+   "h": "e30108aa484dc041193dbe1b3f147282056868c31e93edf7e63ce6bfe8843dd5",
+   "s": 27773
   },
   {
    "p": "assets/item_mod_sopel-YZaoCh-b.png",
@@ -3630,9 +3895,54 @@
    "s": 25183
   },
   {
+   "p": "assets/item_mod_w_cel-D8vaKtX2.png",
+   "h": "68a6ab94327624f3f14adf32ac4445a5b391bc390b947aa777676a4ef3ec862a",
+   "s": 19835
+  },
+  {
+   "p": "assets/item_mod_w_dookola-BYenqR-0.png",
+   "h": "6f3b324ae804e007ade30f14b329e98c4a35ee8ae1323b7b9713ea994662c7cd",
+   "s": 23122
+  },
+  {
+   "p": "assets/item_mod_w_lasso-BqZDnXWJ.png",
+   "h": "b51ac88daa079d9bc2ec0f19d091442af4f6b156b86719297eced6fc9b5899e4",
+   "s": 25737
+  },
+  {
+   "p": "assets/item_mod_w_obie-Cogh8qib.png",
+   "h": "513a99efcad29bd9999bc3871dbea5f56a8d4aa679132b802484a2df3c71a7c0",
+   "s": 20022
+  },
+  {
+   "p": "assets/item_mod_w_ogien-B7DC5Gix.png",
+   "h": "b7d0c730233978f808563a558e408138f71c8273aa492feff38718672e333a6a",
+   "s": 21775
+  },
+  {
    "p": "assets/item_mod_wegiel-Cc00tmdE.png",
    "h": "fc4d33dc741918778e3f7de72fa924a131deba2535e4f9bb7124b739d3672b56",
    "s": 21426
+  },
+  {
+   "p": "assets/item_mod_z_cel-9HQRah3r.png",
+   "h": "66254ce713a5927bedd1f7e8065efc2922f26a61539a46ed6976af32e5f9838a",
+   "s": 21315
+  },
+  {
+   "p": "assets/item_mod_z_dlugie-DCw-nGSn.png",
+   "h": "06bdbc60fdf9beabea3e9aac3f3eaff3217050812a1395a92106f47e2b88013c",
+   "s": 18718
+  },
+  {
+   "p": "assets/item_mod_z_odlamki-DChjiaSc.png",
+   "h": "66933b7898b6483768046a1e127e1f3f8746a6c5b34bd86c4360f916122ba3f3",
+   "s": 30158
+  },
+  {
+   "p": "assets/item_mod_z_slad-CRL1GsQK.png",
+   "h": "b314587f4600f2f7ca2c6825642d601cf1180bc7f7b9c6610ff9600299eb28f6",
+   "s": 18988
   },
   {
    "p": "assets/item_mundur-BIxo_TZR.png",
@@ -4103,6 +4413,11 @@
    "p": "assets/item_zdrapka-D0bXJ5H9.png",
    "h": "67537ce966ca09c850a8894594140615b1bc4627d6f915272aea021c31f0c9b1",
    "s": 24735
+  },
+  {
+   "p": "assets/item_zegarek-Bpv51z9Q.png",
+   "h": "a6558a59ebb47af7f7d03b8a9ae37d2f2cf99088240ddc5b114bb44c366d0526",
+   "s": 21706
   },
   {
    "p": "assets/item_zeszyt-CKjIwzpw.png",
@@ -7105,28 +7420,53 @@
    "s": 3102555
   },
   {
+   "p": "assets/ui_bolt-DXGBriDV.png",
+   "h": "86934834a1bf22ed9e06bd140af686b7f8a5793e59ea4901c97efd2999829875",
+   "s": 4512
+  },
+  {
+   "p": "assets/ui_boss-cfNjvird.png",
+   "h": "10c83b52b45dc2ea494b681e3c74e3161351b9f97d9d0efb674d73e3fac7bbbf",
+   "s": 6326
+  },
+  {
+   "p": "assets/ui_infinity-DchK69OZ.png",
+   "h": "ee448506dcc670fbc1c448fd29f0c7270a4580804859218d95829bea1beeadf3",
+   "s": 4822
+  },
+  {
+   "p": "assets/ui_lock-DNuwXEwe.png",
+   "h": "86c4d19178a394ade0af05b1d9b961565215763ec6249f7a7faba167573a86c0",
+   "s": 4237
+  },
+  {
+   "p": "assets/ui_skull-Z-Umu5M4.png",
+   "h": "a9295d06a58e82a082171f557cf94ba6639a3189c10f396156444f6d3d5e2749",
+   "s": 4713
+  },
+  {
    "p": "assets/victory-DARy13yh.ogg",
    "h": "6a3544cb77d84fc43d81308f216e5d9bbdef01e1501755764e1096d534ce0dce",
    "s": 32989
   },
   {
-   "p": "assets/web-B2w33SuG.js",
-   "h": "924c692dd37c5e720d4b66dc1aefbc2ec928a166edbe33a0fc160d44cda21f44",
-   "s": 842
-  },
-  {
-   "p": "assets/web-C_Npwegd.js",
-   "h": "2f003b7ce91fd4f74e592ca5accc2d53356a48594969363fafed6ec1e05cad5f",
+   "p": "assets/web-DijZtlrd.js",
+   "h": "74ffe661c685806d397c3b02763fa43e07caeb1f6ec9d44d8f8fa04fad1f0b6b",
    "s": 1245
   },
   {
-   "p": "assets/web-MOZDE5fi.js",
-   "h": "44e92797458c5d9ed64cd6d0cca533129d17a388e14d71c28b675d25a1089695",
+   "p": "assets/web-DxQH2j84.js",
+   "h": "fae736c325d1238f3b10f5369237de71647bf3690d610db3aff542d98a5e0e48",
+   "s": 842
+  },
+  {
+   "p": "assets/web-HhDU0MAC.js",
+   "h": "e6a1cc6889bbf4c9df74e6772e61eabbb4fa93583a3eb3c1bfad6be26f66f83b",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-CtZxIByx.js",
-   "h": "b90caf1cf9a3bdcc66c33a99c8bfd0fd1cfbf199cf1ec870a319395dea88f448",
+   "p": "assets/webworkerAll-Dx_Jr6-y.js",
+   "h": "62bd7b4a243af021f6ca9cbdd8e80d4c3a20b9a27b7de6ec8880e4b3dfe16100",
    "s": 15989
   },
   {
@@ -7175,6 +7515,36 @@
    "s": 58381
   },
   {
+   "p": "assets/whip_ring_belt-Ctir0DQq.png",
+   "h": "89e7d52f544b3c7fd044823dec43933181603cc2443c98a886d653c6d2e5ff29",
+   "s": 243718
+  },
+  {
+   "p": "assets/whip_ring_belt_evo-CBgAx2Zs.png",
+   "h": "e63c32cd3471fe2a2baf4c75c46e946f8e761a56d3ee4ec23501b69d72a41c8c",
+   "s": 260812
+  },
+  {
+   "p": "assets/whip_ring_hair-oOZm_LGN.png",
+   "h": "b4d32c427d5ada3bda345149c6736d135cdf5d038b8fe3b6e4a23a8b2902a19a",
+   "s": 202091
+  },
+  {
+   "p": "assets/whip_ring_hair_evo-BBue4aXv.png",
+   "h": "56d113df21140b81ce895c7151cdf6d1edef61df902d5d52c086748205514220",
+   "s": 296206
+  },
+  {
+   "p": "assets/whip_ring_line-DLGTRW5Q.png",
+   "h": "7dcaeb4bca2c453ef0e66f842874eeb999829400fd3134b624849bc67e7e11dc",
+   "s": 167445
+  },
+  {
+   "p": "assets/whip_ring_line_evo-B7MCjYy4.png",
+   "h": "a9a5a45731613d34bc63e7ca061dbd1bcaed9fc0762c71315226b9c93fbbad51",
+   "s": 300866
+  },
+  {
    "p": "assets/zap1-Bbkso1Xo.ogg",
    "h": "7fe3b0b28f269b1da934f6beb138005d3f6706321b5bdd9c1e16a23e2e1c7910",
    "s": 5830
@@ -7186,7 +7556,7 @@
   },
   {
    "p": "index.html",
-   "h": "e700cbb5f882d222de28d010fb25a98720f1d665d667c0e977c17443e91d43f6",
+   "h": "b3705529b853266724d19415afe2df5beecddbe31ae99151fa28049f9cefc9a9",
    "s": 493
   }
  ]
