@@ -1,32 +1,32 @@
 {
- "version": "0.12.176",
+ "version": "0.12.177",
  "shell": 1,
- "notes": "0.12.176 — przedmioty questów w skarbcach, malowane bicze, aury i sztandar",
- "date": "2026-12-10T01:32:56.342Z",
+ "notes": "0.12.177 — pocztówki map, kartoteka, malowane augmenty, karty, klątwy, efekty augmentów",
+ "date": "2026-12-10T02:02:26.395Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-BWYQquoY.js",
-   "h": "9b2da4a382b5af9ed29346e970beefe86c85fefe61427f5d5eb21df7f5035ad0",
+   "p": "assets/CanvasRenderer-C9A_1tzr.js",
+   "h": "73052a7f1744e82e91082fea89d94565ef3f5f570a41c2b9bb04d724727c39cd",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-COIXbSBT.js",
-   "h": "d2ffa0554663864c5713a3a60e10c409338c5713b00acefad7197c8ac1ffabd7",
+   "p": "assets/PixiRenderer-BdH7_o3q.js",
+   "h": "ef88f9808f5d00874cc1703005e9e4995d0fa1bc479642a97bbb101f326c14b6",
    "s": 431245
   },
   {
-   "p": "assets/RenderTargetSystem-C49J7HZs.js",
-   "h": "965b0c16e0f8c554357f833d39d77c40d74de4d215f20d69307324bba8b18f06",
+   "p": "assets/RenderTargetSystem-D_z2auhA.js",
+   "h": "9eed96707970436191ccbd29876db1c3c4f94ba5b31efd2812834db648f54db7",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-BpgRLkpO.js",
-   "h": "27b2b06c875376af2c3d7ba84945b092657731ad2eb874b90f4555c337a243bb",
+   "p": "assets/WebGLRenderer-B49ywNht.js",
+   "h": "ae24355c4b79bc58c65fa758e5482f684f9106ff1840a343e9846efc93490a01",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-ECIU4eFg.js",
-   "h": "92cd5327c71bd428a3451e082e9fd1c345412116b5e04361df89d001eafc1336",
+   "p": "assets/WebGPURenderer-C7_FKjid.js",
+   "h": "a33713f7c7665c5dceabaeede65025aa1f26962c2e8bbcf4f8488f773b5cce9e",
    "s": 61514
   },
   {
@@ -228,6 +228,301 @@
    "p": "assets/ambient_pigeon_fly-BPlGDGST.png",
    "h": "fcf1bf4dcd0e018462cd031dc974f15b4b2e91646f0d18578426ec3fc53fb21d",
    "s": 14080
+  },
+  {
+   "p": "assets/aug_adrenalina-ByERViNX.png",
+   "h": "c27aa1de0d6a501dbd0792dde3052b8144bc03e9fb5167c5756aa555148858e0",
+   "s": 22217
+  },
+  {
+   "p": "assets/aug_aura-Dbb5Ilga.png",
+   "h": "c0725de1ad4b04d67086fd8d853c791488a5ff039992b76ca39f09cc94c04b9a",
+   "s": 26593
+  },
+  {
+   "p": "assets/aug_bastion-15mc8OMH.png",
+   "h": "007d00057edd46d36311630f20d33e42e39c80b83237101e2fd9b22b6e1dcbe1",
+   "s": 18803
+  },
+  {
+   "p": "assets/aug_berserk-CLB9i6hk.png",
+   "h": "f647b2deccba8e68ebcedbb537ad62e29194d2f6329d2c6d5282d7f30f8db9b8",
+   "s": 24437
+  },
+  {
+   "p": "assets/aug_bliski_teren-C3rI4WxC.png",
+   "h": "1950cdaaa966f6758a4f76704a95f06de35964b3f4983a57983d3ecbd5dc4d82",
+   "s": 21596
+  },
+  {
+   "p": "assets/aug_buty_na_zmiane-z9Bi_pbB.png",
+   "h": "7f2b3084780ce5c55e7fffb9c327b321688881e8903d0510bff986291f9cf647",
+   "s": 22771
+  },
+  {
+   "p": "assets/aug_cien-Bm9vM2TO.png",
+   "h": "4714d3ff8b52ea8c75580e13fa6bccea9c532f1538f5c7ce5dc49eba45912b73",
+   "s": 19381
+  },
+  {
+   "p": "assets/aug_dlugi_zaplon-ChxlL3Mj.png",
+   "h": "0de5e38098e95afb5ee0f0b269661a051b8e926aa4fdd2ebdb5bfff205511205",
+   "s": 14200
+  },
+  {
+   "p": "assets/aug_druga_szansa-D0F90EBf.png",
+   "h": "046ad6b3cc598905453e4318a4800f39554f9f5cf2e504d1c74af9718f34a91d",
+   "s": 19442
+  },
+  {
+   "p": "assets/aug_drugi_oddech-C_t0EAXC.png",
+   "h": "bb3309b587c110f1cae313794c2fcd229eb3b3a7128eb59e5c27c6f6cae5b73b",
+   "s": 20747
+  },
+  {
+   "p": "assets/aug_duzy_format-D5yTqv7t.png",
+   "h": "fcbe809f67bafb87b1ebb305921c25f777ad82a81e1a40a21294980a8e79fee6",
+   "s": 17120
+  },
+  {
+   "p": "assets/aug_echo-N_WuLib6.png",
+   "h": "0adea05644db8d6b1e02b496a7fd6a314d1b892a8e4e631e8fba42281a23c40b",
+   "s": 22008
+  },
+  {
+   "p": "assets/aug_egzekutor-DrWhC-C2.png",
+   "h": "8b4a58d6321f32f526201282ab2eb1f1c46660dbd5fe8f376382f182e5f31466",
+   "s": 20274
+  },
+  {
+   "p": "assets/aug_feniks-B3xH82YO.png",
+   "h": "49b8da586ef8cf944b2258d3807f65b34fb95553425164db39edbc653c106b20",
+   "s": 27212
+  },
+  {
+   "p": "assets/aug_glod-C5xWXcWV.png",
+   "h": "6a23fb4715c9f86e5f9c9d199cd6091098f2fc090af06a166b01be80eb64c4d9",
+   "s": 20075
+  },
+  {
+   "p": "assets/aug_grawitacja-1hXQiw6y.png",
+   "h": "6d08e9b3f1303878c9040d02b2f23cda9fab0dd38abbea6cec10f6996f420f87",
+   "s": 24551
+  },
+  {
+   "p": "assets/aug_gruba_skora-Bfq-3FDn.png",
+   "h": "48e4f2ea6c8c726ca070435fdd9573b9de4f1c5a57e4b95bdfd8efb605d17359",
+   "s": 23225
+  },
+  {
+   "p": "assets/aug_kaliber-DB3npLLJ.png",
+   "h": "32a5ece5546d8d6dce14c3a864cf5873e2b9b32ecf71dd40bfbc875bf3499183",
+   "s": 20619
+  },
+  {
+   "p": "assets/aug_kolce-DHzPrlEM.png",
+   "h": "0c019b80c61d2a500f81807eb06237fa7b2cb26b2a8924baacd90c193a9e7945",
+   "s": 24846
+  },
+  {
+   "p": "assets/aug_kometa-Dt07cJ2X.png",
+   "h": "37c82e1e6b8f644e8f4452b650103a54835ab1c6ec181d28e9150ab04e1fe721",
+   "s": 18263
+  },
+  {
+   "p": "assets/aug_kontra-DMaWRaBc.png",
+   "h": "9f629144f0ee1980a913a5ef6ea85c12fa6a08c4b50803ae0775da44fea8798e",
+   "s": 21156
+  },
+  {
+   "p": "assets/aug_krytyczna-CPJgKIYa.png",
+   "h": "7799669a32c12ffaec06339ff757b8fc4a07e53d0b04e361306720ccfb34e8f1",
+   "s": 20162
+  },
+  {
+   "p": "assets/aug_lancuch-B0LkLopy.png",
+   "h": "4bbd04c49e58bf7082e0656fb67054ff01cedc76a53f512d95f41fc41cda0d19",
+   "s": 19189
+  },
+  {
+   "p": "assets/aug_lodowe_serce-lpHvloWB.png",
+   "h": "8281f0cc56a3387dbc52443011ae05c70458a144226522df5ca845a6d6dd0370",
+   "s": 23596
+  },
+  {
+   "p": "assets/aug_lowca_aug-DbB2IU3A.png",
+   "h": "5389f1b0481a18cc871d3b5a35036a9685f5270964f5f5655f6883d251194216",
+   "s": 18985
+  },
+  {
+   "p": "assets/aug_magnes_dusz-Be-c0nT0.png",
+   "h": "06f5b94fc388de950ef4686f39c3d5223ceb9bada45c0ec510f1066076597e0a",
+   "s": 15434
+  },
+  {
+   "p": "assets/aug_midas-DYkaS-KQ.png",
+   "h": "ff0557a72c86a183ba8d5afbf1f4b145d78c65ba494b159d436695f27866c2ec",
+   "s": 25865
+  },
+  {
+   "p": "assets/aug_miotacz-CWuIjA6l.png",
+   "h": "92b107def6e213b353be34321e4b41dec9711ae9b87950e5ada7644c60cfd3c1",
+   "s": 15757
+  },
+  {
+   "p": "assets/aug_mistrz_czasu-DybCAGXs.png",
+   "h": "db9de85aac1f2ddc44a5130bc96e325fccd7a6767740080e6cb1245fb202ff3f",
+   "s": 25828
+  },
+  {
+   "p": "assets/aug_mroz-jTHvbLNo.png",
+   "h": "b50bf534f81fa0bb46e3d4146bca55e1e5077e040ecd086c53d5ffa5859be585",
+   "s": 18264
+  },
+  {
+   "p": "assets/aug_nawalnica-Bwq94bfI.png",
+   "h": "4e7d04c13c8db508feb1c02068a8e99f67e694d81dc94213b624aebef183cb7d",
+   "s": 20225
+  },
+  {
+   "p": "assets/aug_okopy-OkylIdI9.png",
+   "h": "f9e630d9bb6d978b99899c017d836a7ea1ee4a2783ac6bb921af64dce75016e3",
+   "s": 18450
+  },
+  {
+   "p": "assets/aug_olbrzym-DsPvdG0m.png",
+   "h": "f0ab092b6eb711e2f2216ea4a5d70e92c977814b5d4be716f3e8bd0cf2ab7f19",
+   "s": 23464
+  },
+  {
+   "p": "assets/aug_ostatnie_okrazenie-DeSX1rDJ.png",
+   "h": "a47264bb7eb653c80daddd1f8139ff0dfcd4c32c7db494c50469753746ad87ac",
+   "s": 18423
+  },
+  {
+   "p": "assets/aug_otwarty_teren-DTByRqvx.png",
+   "h": "b634e4fdb12f350d820e3eac817b1b08cd5fdbd166d1f5010b645684458242b5",
+   "s": 17488
+  },
+  {
+   "p": "assets/aug_pelne_obroty-CssP5_hh.png",
+   "h": "aaec05a5b96e4c0ea86df3670e720c40b2d6d7d54e4d243d5c510ee47b985b42",
+   "s": 21780
+  },
+  {
+   "p": "assets/aug_petla-4jCDUaEN.png",
+   "h": "2294e4bd65761ec4a3c5f31fceb16541b78ac86f9dc0f1c0af3cfafb60ca8a7b",
+   "s": 24080
+  },
+  {
+   "p": "assets/aug_podwojne_dno-BZuYz7Gi.png",
+   "h": "c0b177ff74cc22896c21a1c370e9562d2801da24858e3cd741889ddce915c9f4",
+   "s": 22976
+  },
+  {
+   "p": "assets/aug_precyzja-BwRSvvS1.png",
+   "h": "6a25af0c98084cc675622a7f931db3bbb1504e33bcec69e0a9eb3ce79745d7ee",
+   "s": 22059
+  },
+  {
+   "p": "assets/aug_premia_po_bossie-B4l9DANG.png",
+   "h": "cf89d2188efaf7d3b2b61d7d55462f67a2661e150fe21c67c76bf29b1521df33",
+   "s": 17672
+  },
+  {
+   "p": "assets/aug_regeneracja-BZ-WAKS6.png",
+   "h": "5d75ff0a7bfa96a32edfcf8302c45eb209838646c6a2c07031c204c013fb068a",
+   "s": 24326
+  },
+  {
+   "p": "assets/aug_ruch-D233XGqm.png",
+   "h": "37a8a89701916e598a3165a1090bc1b4d2cde413dde003bb527bf727ebe80f6e",
+   "s": 15251
+  },
+  {
+   "p": "assets/aug_rykoszet-Co3FtEWr.png",
+   "h": "8ae1e481765fdfc45c99bdd0d3cdbc13e238d9b521ce8b262c00e4e66f6be77f",
+   "s": 10835
+  },
+  {
+   "p": "assets/aug_seria-DkJFDczG.png",
+   "h": "e4cc023b2944d3ec82f5a65d036147573a4ea527982e7da9058a78d0d3eceba9",
+   "s": 16363
+  },
+  {
+   "p": "assets/aug_skrzydla-ij3BUZ7t.png",
+   "h": "6ada3f3cdf077db37ed953036f506cbccdd7d2fe504e1f70d04a1cfe08b7dfff",
+   "s": 17253
+  },
+  {
+   "p": "assets/aug_snajper-DOPxlVRu.png",
+   "h": "5ee36fdf63ff7eb8bff27c000028f421b16e2cb253d8a9ace9a787db85391aff",
+   "s": 15102
+  },
+  {
+   "p": "assets/aug_sprinter-DKvp8hJO.png",
+   "h": "b0aa7dfb0608410a8f8c530e8377715afd5afd077bcbd5b044f91f77d2f83453",
+   "s": 17496
+  },
+  {
+   "p": "assets/aug_stabilny_chwyt-CbhPN-tZ.png",
+   "h": "a00c553eb19656dab50e80b5da0154aa03bdf7ceb03d9917b3340f701ae0def2",
+   "s": 19520
+  },
+  {
+   "p": "assets/aug_stop_klatka-CplxZXtX.png",
+   "h": "183ce26cc6f310b83d86e6e5e99a185ab531915bbbf099b80db6342dd8a70b66",
+   "s": 21285
+  },
+  {
+   "p": "assets/aug_szczelny_kaptur-B36m-0JC.png",
+   "h": "29aa27c6a4fda9090c64a0508dcb7b99543ed959f07deffce939ed967ad8cfe4",
+   "s": 21737
+  },
+  {
+   "p": "assets/aug_szeroka_seria-D0x6e-ig.png",
+   "h": "8ba5aa2b447a3801fe03ac5cecb0994d1f297879b49becd613329cfb32683dd8",
+   "s": 17441
+  },
+  {
+   "p": "assets/aug_szklo-CY49fRMi.png",
+   "h": "7f2caad115a08a66131e33e5ab43741c9dbeb5aedf9150cb04e34be21903e2e4",
+   "s": 21130
+  },
+  {
+   "p": "assets/aug_tarcza-DNVDnBSb.png",
+   "h": "51171959a846c2d088952d6d51cc5644993770b41b25ebbac13e60ac81c75b1f",
+   "s": 23064
+  },
+  {
+   "p": "assets/aug_trucizna-DdS0n-M1.png",
+   "h": "28067b606da19639fc4ad1e0ad66ce86aa99bebebf3aaf69ee0799ed8d7d9965",
+   "s": 17962
+  },
+  {
+   "p": "assets/aug_wampir-EDyApg6o.png",
+   "h": "69f4ac6aeb1d989284e01a2d24842f9c9891adce60ce65e1aef6017171cf7747",
+   "s": 17009
+  },
+  {
+   "p": "assets/aug_wybuch-CMri4WZr.png",
+   "h": "392253126533c49d1cb73f86240160118fa0dee30430a02434463c81e96215cd",
+   "s": 20233
+  },
+  {
+   "p": "assets/aug_wyczucie_rytmu-CKmnw2-e.png",
+   "h": "2b232e1401574b8821d9dbf9000f7df71717c3764456ec886229a7245dda5819",
+   "s": 19973
+  },
+  {
+   "p": "assets/aug_zapasowa_kieszen-Bcjj9P9i.png",
+   "h": "b00f2086be62178279411790a9f52e6d128eed83fc56e4ba37807a32c68ba99f",
+   "s": 21414
+  },
+  {
+   "p": "assets/aug_zniwiarz-Cm4mRuUj.png",
+   "h": "5e9d093cf7713d47c095ebc6b1b8b5883a23fee86785aa31a8ea118531a5a0e0",
+   "s": 11924
   },
   {
    "p": "assets/ball_fire-xOr_N68K.ogg",
@@ -555,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-XfCjR5eB.js",
-   "h": "4a581c88072d0369cd1eafeccd6361d701c98ac020a8135cc809455adea40fa9",
+   "p": "assets/browserAll-7q3Qyknf.js",
+   "h": "fd6116ee42b56c483cf0b65f1777a4b0bd7b9b02bc3ab7c99d833028e2ae9f35",
    "s": 44024
   },
   {
@@ -693,6 +988,116 @@
    "p": "assets/combo_icon-DMTxbUrN.png",
    "h": "5ba919c60f97e64cdaeb35ecab51a2d50663e89410fa495fbfda7bc6303155e4",
    "s": 28002
+  },
+  {
+   "p": "assets/curse_bieda-D62qHzvR.png",
+   "h": "d1901d573e6d856f27409f29db54d94ae86af9e4dce52f3a61fbe43de1498a11",
+   "s": 19378
+  },
+  {
+   "p": "assets/curse_elity-C_TUh3uy.png",
+   "h": "8fe5d832b6c82c7f739a4dfba99be4c90e855f43bd7abe0dc406116c6dbb17fb",
+   "s": 20511
+  },
+  {
+   "p": "assets/curse_kruchosc-3IscbXhM.png",
+   "h": "d58f66219eebef5c53c1286220d6b306cb4dce2a52993f67359caff2d32b0541",
+   "s": 24866
+  },
+  {
+   "p": "assets/curse_mrok-BbbIRIjI.png",
+   "h": "6146a68a883f3e7efd0b7f14a890bf10175064b79d9db3df81832ab84822a3ee",
+   "s": 18292
+  },
+  {
+   "p": "assets/curse_pospiech-DTtdjDen.png",
+   "h": "a6b7133584b9e524d64dae027198a4cd6a16c7f5cb0338f6d49d8a5c3bffb1c6",
+   "s": 21213
+  },
+  {
+   "p": "assets/curse_rany-DFE-PBs0.png",
+   "h": "7625a6095d68821567a453bafbe41d660e438f65f25a7500669851dfb8e206fd",
+   "s": 25361
+  },
+  {
+   "p": "assets/curse_slabosc-BT1F1LlO.png",
+   "h": "a57307f2de846dd77dbd7f7078edc3419eb18bf63bf71801c37950c840011bea",
+   "s": 19759
+  },
+  {
+   "p": "assets/curse_tlum-B9jTuUH8.png",
+   "h": "5583ea542f67727f776626f6b03ad3da052e6d2fbe851d3dea3f36088ea5106e",
+   "s": 24193
+  },
+  {
+   "p": "assets/curse_wybor-B-xaTV9W.png",
+   "h": "1fbadf82c8343eaec5715da59d99c66d6f9d6f14bc9b89f509ca60db3484cbf5",
+   "s": 27033
+  },
+  {
+   "p": "assets/curse_zgubiony-DtZ5tE9S.png",
+   "h": "3c7a358a7713da28d1ad9e78f4f7f1f023eb17e787ad7cb93da9e8f9fd2bb43a",
+   "s": 22929
+  },
+  {
+   "p": "assets/cursed_item_buty-CfFOel6T.png",
+   "h": "81244bba4869bad1b72fc8da064b20007e92e15c39fc1d4d1fb9e391bf4c7cf5",
+   "s": 25990
+  },
+  {
+   "p": "assets/cursed_item_energetyk-BkTotP1a.png",
+   "h": "e05c7a6adeec28cdca26d9ba43c7b67679a981fc5135d435172308a2e451b5b7",
+   "s": 20155
+  },
+  {
+   "p": "assets/cursed_item_kalendarz-BOPU3tmF.png",
+   "h": "5481bf84c2534d773e20f6ecdca58ae911acbcd87f78efd43528a15cf3cd8114",
+   "s": 27266
+  },
+  {
+   "p": "assets/cursed_item_kamien-Di7OHIH6.png",
+   "h": "ea68d3acdbb51bc364e7632b207ac0dd0ca7576fccb338b53e1aec707218b6b9",
+   "s": 26959
+  },
+  {
+   "p": "assets/cursed_item_kielbasa-Bb2yiOzT.png",
+   "h": "78fb120e145cd259fba103c26d50a49fc1a1670c69893f1703ddc0b2ae001cb7",
+   "s": 23543
+  },
+  {
+   "p": "assets/cursed_item_kupon-DcPdAbYV.png",
+   "h": "cb471050ec4cf474f2b45306d7c2f7e2ed17f6c7933bdfbce778a1889092495b",
+   "s": 27669
+  },
+  {
+   "p": "assets/cursed_item_lupa-CG1xsBfW.png",
+   "h": "d772e3f3566a4310d7597b5cdc4a2af14f82e775aac4dd2c572218cbe8cc289a",
+   "s": 19684
+  },
+  {
+   "p": "assets/cursed_item_magnes-Bs2wO2Xg.png",
+   "h": "f4d4c68723c4e342af186bb2f8f8a9570c06ce32400d9af801c220cab3035b2a",
+   "s": 25567
+  },
+  {
+   "p": "assets/cursed_item_proca-BxIB_-Bi.png",
+   "h": "1b23c94d86f4c0b3bb824c252d0fe90909938ac73d28007f0e8a1e8d39c20d0d",
+   "s": 20363
+  },
+  {
+   "p": "assets/cursed_item_sakiewka-BSRSFI3Q.png",
+   "h": "f0518180c9ca0ef1cd9cbfed7c65057a57a0b4516daf075b8f43ca4dfbd40feb",
+   "s": 28221
+  },
+  {
+   "p": "assets/cursed_item_tarcza-_ntcakDe.png",
+   "h": "e1c9725e5db7cac46764669fd9a4a709c00d73dc0a09c842d24e3e5767ce204f",
+   "s": 22160
+  },
+  {
+   "p": "assets/cursed_item_zeszyt-Bf6hBmNG.png",
+   "h": "d88d837be1a89317306419f55c52f6d8f4424faeda4dc87499826bd0f47bf283",
+   "s": 27260
   },
   {
    "p": "assets/death-Bb9OQA-1.ogg",
@@ -1270,6 +1675,271 @@
    "s": 63516
   },
   {
+   "p": "assets/fate_adrenalina-RN-fQQpc.png",
+   "h": "178b993730d2509df48b437e244266108b7e7481bb42fc880c0618b9cabd2910",
+   "s": 21136
+  },
+  {
+   "p": "assets/fate_druga_szansa-D_Tsc0rF.png",
+   "h": "6b34a527fa234876d2348e22f98c22025cfe91c1a635f9767f94e8b49ef8dc5d",
+   "s": 22222
+  },
+  {
+   "p": "assets/fate_echo-DHyJppgq.png",
+   "h": "1d017ce63c7a1290812c81f3d2021f27067b9dce5e9fd6cf8df68e2fdb474d52",
+   "s": 28633
+  },
+  {
+   "p": "assets/fate_furia-DkCwv25U.png",
+   "h": "11ff8634dfdd5129d8e1eb673c0bda324a09f91273492431a3ef8031c80113d5",
+   "s": 22782
+  },
+  {
+   "p": "assets/fate_gest-C4EtgZ8Q.png",
+   "h": "e8297e8fa671d46e534dec5e7896e0c06e7a222f9fdf19585b6de3162a12be5b",
+   "s": 22987
+  },
+  {
+   "p": "assets/fate_grill-CidN94aj.png",
+   "h": "b0b64f21a86fe98591bfe149edbf0d75deec11231572f41c60bda50ab643c943",
+   "s": 17270
+  },
+  {
+   "p": "assets/fate_grom-C_IPg1y2.png",
+   "h": "d09c54ff563e37b207f9393b760fcfaae1ba6af35292e6b8df11721af084e237",
+   "s": 20997
+  },
+  {
+   "p": "assets/fate_hazard-JlBMmV3v.png",
+   "h": "3706cc715f458f30aa5d3e193452a10aeb525e6d2a0bf5099909728045a2728e",
+   "s": 22081
+  },
+  {
+   "p": "assets/fate_jezozwierz-yzRhn14z.png",
+   "h": "912c99b705738b501d50930918d0b33ef2fddbefd99830a174ae983207bb3738",
+   "s": 27348
+  },
+  {
+   "p": "assets/fate_kapliczki-DlgNvsZ2.png",
+   "h": "7c8d6dee7c18fc9d8eebd8a13baa42cbc7b2d4c367f1014dd52ef2a051f00869",
+   "s": 25554
+  },
+  {
+   "p": "assets/fate_kieszonkowe-BXwE4nSF.png",
+   "h": "0d130049eb652a936581d9ee448792ac2e5ebc1d18967a900d0446a87a820181",
+   "s": 21413
+  },
+  {
+   "p": "assets/fate_kofeina-CuDQBG5R.png",
+   "h": "4085fbbf99777313e614e4c3ff95c400b3cffc49d57b7c4bb3d5180c9f9ff103",
+   "s": 19597
+  },
+  {
+   "p": "assets/fate_kolekcjoner-DmvWfUCk.png",
+   "h": "b696b8fbc9c91e6cb7d669def8c8162a7e637fb0bdf8cad7a3bd2e20675e8729",
+   "s": 25335
+  },
+  {
+   "p": "assets/fate_koniczyna-BtTliBa4.png",
+   "h": "a9002d0ec203beddc1fde2fc00b1df5d7d5d1fa17aca4f37e5805c8099e69474",
+   "s": 23819
+  },
+  {
+   "p": "assets/fate_kredyt-BxZqEmMU.png",
+   "h": "5bf9eef1c8978bf8859513a5621034b4f1f6793cdbab8f982c5c1a14d602e2bb",
+   "s": 27130
+  },
+  {
+   "p": "assets/fate_kujon-Da6-9GEu.png",
+   "h": "93ce47419b0581d1b58d07c748bd21dc525001a780b93784453f1fe04ed9e5fd",
+   "s": 29303
+  },
+  {
+   "p": "assets/fate_kurtka-NLRpmV4D.png",
+   "h": "1b491bda0ff0cf218266a22ac9613df3966ac991990ebf94c0830f2383540ea0",
+   "s": 26557
+  },
+  {
+   "p": "assets/fate_leniwiec-Cmxzdqvs.png",
+   "h": "ea2688e637acfe016798d9c3c8a02352a8b07f643cc6771da65deb712ef4669f",
+   "s": 27276
+  },
+  {
+   "p": "assets/fate_lepkie-DSobKoAL.png",
+   "h": "7bfbc6226db99f676f65af8efc8397b076443ca6c6a627c0a23e0ba23222c73b",
+   "s": 31316
+  },
+  {
+   "p": "assets/fate_lowca-Buvig_Mk.png",
+   "h": "208eb2fd5b85339de1bea524ef05197bd07492908e99a338c057fd8179a67ddb",
+   "s": 27791
+  },
+  {
+   "p": "assets/fate_maraton-iysjQcAG.png",
+   "h": "9bbf551abced66bd86c51c75f1cdf13cef5fda67ef25ed534cf9cc0ab5e0f02c",
+   "s": 25063
+  },
+  {
+   "p": "assets/fate_meteory-BY5RWacv.png",
+   "h": "4fea680f3edba686657ae2f95916572efcc9fe8f9b6bc771c9b3a30faa6d9fc8",
+   "s": 25459
+  },
+  {
+   "p": "assets/fate_mroz-BD2SL_O-.png",
+   "h": "a7d41e74516e9d3e79b5897e90d94b59ff8b746228bd12dbd0552481c4630319",
+   "s": 27276
+  },
+  {
+   "p": "assets/fate_nadgodziny-ClfKVbb7.png",
+   "h": "848f3425a6c7fb0b350d4138e1459594b630df5582b52483f2ecfdbbea68ce06",
+   "s": 24203
+  },
+  {
+   "p": "assets/fate_nocny-Cmmg3QS0.png",
+   "h": "c4cf21a3ce4d75015851045a4edf7c7435d473d5f4833f1caa6009c4f937c07d",
+   "s": 25474
+  },
+  {
+   "p": "assets/fate_parasol-C8O1v1hG.png",
+   "h": "7f4855c5e44f7dd62d0724719442a2cc98339129882e9d3f662003a0060903e5",
+   "s": 22254
+  },
+  {
+   "p": "assets/fate_pielgrzym-bzN-lVWj.png",
+   "h": "91c58f551d533e5887edac8289ba034a7179232a9346a2219a5f22980108741a",
+   "s": 25568
+  },
+  {
+   "p": "assets/fate_pieniadz-D9gHCSIE.png",
+   "h": "25478583533be3a9b26a88d8addfdf724c3566bf1fb62d1cb8c7c775f883cbcc",
+   "s": 29331
+  },
+  {
+   "p": "assets/fate_pogromca-NZAe1QaO.png",
+   "h": "f90130870dedf7e8482e2ebb9b14ef5ca14988f457457bffab521518905cbab9",
+   "s": 14796
+  },
+  {
+   "p": "assets/fate_policyjna-CA_DARGO.png",
+   "h": "b9d9655321840c408956a6af27f843a2888546e2de2ca4e8d6f41583c0215872",
+   "s": 23938
+  },
+  {
+   "p": "assets/fate_polowanie-D4CMxfsf.png",
+   "h": "9ed99a0838486d53372ce3b29c198cdd4f517b0a581bff57c0f27d4b46ddbd71",
+   "s": 26561
+  },
+  {
+   "p": "assets/fate_pospiech-YQIUiQud.png",
+   "h": "5602f5b9172f882029188d3262085fd413d1e3a463f73594019c56672ed94efa",
+   "s": 21829
+  },
+  {
+   "p": "assets/fate_post-BSftByqY.png",
+   "h": "8194d4a3362de95bb434e809cbdb9dd4ae4dd1ab73b149c44e1594077dfc1496",
+   "s": 25262
+  },
+  {
+   "p": "assets/fate_rower_miejski-BbS11_NL.png",
+   "h": "e0fc88c3c55810e481344e43d4e42ae8e705f1832abb4f77ae299d7ea1b3dc87",
+   "s": 24528
+  },
+  {
+   "p": "assets/fate_rozgrzewka-CBZ_sR4R.png",
+   "h": "42fd233ed5306a206476f481271cf13e4985f95fafeecd55e6b16874ae5834d2",
+   "s": 24658
+  },
+  {
+   "p": "assets/fate_seria-DjMp-R22.png",
+   "h": "96a4799231e89b5443c5e31d61707393e5794ca4d69df3f0f2f15244d8f686fe",
+   "s": 28076
+  },
+  {
+   "p": "assets/fate_silacz-C8AC6jmQ.png",
+   "h": "7a8737dd463f2113f4f25dc345ef10fe560a7491e74ff3d9469ab7ff4d56a320",
+   "s": 23872
+  },
+  {
+   "p": "assets/fate_skapiec-DsuZqR8H.png",
+   "h": "f80fa979430c83157b288eb9d0d25d49986721074bfdddb03a20c253e5e05b9e",
+   "s": 23111
+  },
+  {
+   "p": "assets/fate_skarbiec-gZeqMUlC.png",
+   "h": "499ab4b20fdcf1c1ce3c6b4245b4df1fb36bcccfe911b851da42cc7155cec084",
+   "s": 28382
+  },
+  {
+   "p": "assets/fate_slepy-BUKsCdFu.png",
+   "h": "351af950329ce91fead369e82fd34c62e742d0547d50cc63bb0777f3323ced77",
+   "s": 17190
+  },
+  {
+   "p": "assets/fate_smietnik-BWpmvpWZ.png",
+   "h": "8828db8ad8d842dbfd007c5a652a8f7393e83799ed8ea4a613d7e8ac70de78f8",
+   "s": 27619
+  },
+  {
+   "p": "assets/fate_sprinter-CfRoFmSg.png",
+   "h": "9267c03a2f3a17c94078d478c8f68703b6af2831efa08706dbc626019b53196c",
+   "s": 20736
+  },
+  {
+   "p": "assets/fate_sterydy-LfVaDXwb.png",
+   "h": "40262086b2017957ca3aa1dcf66789874fda5817c24223792a24d40dd86e9b35",
+   "s": 17539
+  },
+  {
+   "p": "assets/fate_szczesliwa_skrzynia-BUP8CIeb.png",
+   "h": "97eb941c3fa3b22900cc8e90bca66fb667c273a84401ca7e850c155eb7af2b79",
+   "s": 28142
+  },
+  {
+   "p": "assets/fate_szklane-DZ2CS2ML.png",
+   "h": "eb6a2bb31905f129e6225bf7504b7a49d8d3e8bb99af76cb9c34e5c6c2327558",
+   "s": 21037
+  },
+  {
+   "p": "assets/fate_tlusty-BgVGNeLm.png",
+   "h": "933bfd57c1417ef9badb7992466698dc0df7f6417b7809c6e02697f4fa50a448",
+   "s": 23554
+  },
+  {
+   "p": "assets/fate_trening-CyFfUG-I.png",
+   "h": "996644d2c74cee0cee2daaf865d2a854b38688fd40a0d9065181c46d392fbc0a",
+   "s": 22162
+  },
+  {
+   "p": "assets/fate_wampir-xTSS9wAD.png",
+   "h": "faa79bea01cc6b855eee14b2dfec25513af88a6f51ba03770143a33957e87368",
+   "s": 23338
+  },
+  {
+   "p": "assets/fate_weekend-47z6rA2B.png",
+   "h": "09b51d03529c6c1f095383a70e22b90b4d08c8763397a4499e7f4ee789b80bb9",
+   "s": 21441
+  },
+  {
+   "p": "assets/fate_wybuchowy-CcuNZm3o.png",
+   "h": "99228bc2d8da3d3c058742ca6a1dc514e2130d57fd843667b8517a01c727fbcb",
+   "s": 26344
+  },
+  {
+   "p": "assets/fate_zdrowie-CN82ADDs.png",
+   "h": "969e0d6a044235da5604669d7fd5a854ce3eecc0ec3b17ebb4d52202a8fdfec6",
+   "s": 20735
+  },
+  {
+   "p": "assets/fate_zegar-DzVzsmpy.png",
+   "h": "897467ae9189b94d128b72b0a12cf76a8ff34e8228b188b98e1e10b7e9ef66f3",
+   "s": 27450
+  },
+  {
+   "p": "assets/fate_zlota_goraczka-B3Sy6jdX.png",
+   "h": "f68597543f2fcf3af6a4e3efe62bd2349710eee4ccdb04ab3e8de40a7cda2b2c",
+   "s": 19882
+  },
+  {
    "p": "assets/fire_hit-C4YyjYVp.ogg",
    "h": "94fa0f8619a398a2be87f85e8ff20698bad2ae5ec157c901c881a1b7a6d28973",
    "s": 5310
@@ -1460,8 +2130,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-fxrePTj6.js",
-   "h": "d24092f763491fba6c411702fa830cf4c783664f2e4d2559365b87e57e7a7662",
+   "p": "assets/getTexelRangeRects-C3uRNSAO.js",
+   "h": "6f9e9247a69e05d9599bc822d43a9cea5c824cd80b15c725ab2fcf95cf5dea32",
    "s": 10380
   },
   {
@@ -2310,14 +2980,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-D7JXnkuX.css",
-   "h": "2e402f60cf7e248cf2a9d7390a454b913d4692d2b9abfd3bff682cb8e8f1b2cd",
-   "s": 143632
+   "p": "assets/index-D5WNgMUN.css",
+   "h": "39b1ad36dd897acbcb6998549dbf375114763127751bc92541505b0099f6d696",
+   "s": 147919
   },
   {
-   "p": "assets/index-HqeN5ckc.js",
-   "h": "c4c52b620d524e14be78962eb8cb9a027c0d0c55521dda9828d5c2fb4ab4c1c0",
-   "s": 1596426
+   "p": "assets/index-PdX5Sitd.js",
+   "h": "6cf6cfe4f68bab6179d7179895a1513159655558b234041920ff1c3e7d54ab6a",
+   "s": 1614916
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -5810,6 +6480,91 @@
    "s": 7232
   },
   {
+   "p": "assets/stage_archolos-0EH7aCBG.jpg",
+   "h": "02db2168bdac9713d5c74a4603097ef5a76c6613540b387ad97494ac78c9b4f5",
+   "s": 123546
+  },
+  {
+   "p": "assets/stage_chelm-hAtVDj-e.jpg",
+   "h": "8923a5f10f0698d21adec7e4a7bfc8dd4feb7b8d6edd87f7be76124154239c22",
+   "s": 87330
+  },
+  {
+   "p": "assets/stage_ciechocinek-CC3SaSG8.jpg",
+   "h": "a4938320ae93906bae66d640e78021dd5859a40e39cd1d1ab60840c8ec8e20a7",
+   "s": 137853
+  },
+  {
+   "p": "assets/stage_dolina-CfB-Scnf.jpg",
+   "h": "99433666055064c942c306fc33df8d573d2cf4afd02407ef75f7af17b2c02141",
+   "s": 107632
+  },
+  {
+   "p": "assets/stage_gdansk-CUeux-7a.jpg",
+   "h": "bff0ec856fe5b67a7cd7fe0328c57fd7fff8e3153fcf78895ecdc93f844fc668",
+   "s": 122221
+  },
+  {
+   "p": "assets/stage_irdorath-CstdEm_c.jpg",
+   "h": "04a90e719a99dd3123607ee819d71bb315c6c6af8bb1699f421b86cc7b2ae1c1",
+   "s": 82579
+  },
+  {
+   "p": "assets/stage_khorinis-O3MsQpgi.jpg",
+   "h": "a6d365a928d44b4e81addb45c068cf97f315f3da5a41ddd5bd99dbf62690a536",
+   "s": 110085
+  },
+  {
+   "p": "assets/stage_krakow-3ba91Sxn.jpg",
+   "h": "2f146c0b6fdb5b0d714946fccd75f899e5a173fa24192f2ff6c54213bd5b7469",
+   "s": 119754
+  },
+  {
+   "p": "assets/stage_miescisko-CtPc8ZZi.jpg",
+   "h": "1407ec9bc3667db5ad3038c79f40f162c06fc3416e2e1b5ef0813d14fe03c435",
+   "s": 138268
+  },
+  {
+   "p": "assets/stage_poznan-CNL1glFz.jpg",
+   "h": "f5a7ebbf320f92819dfec2a2ceb8d367f5c6071424b61e849e211e0acef135ec",
+   "s": 126099
+  },
+  {
+   "p": "assets/stage_rzeszow-CGfEmSAT.jpg",
+   "h": "c557ef7f513edff98b93008d479b186ede006e5d374c1ddba1d87af75c69f978",
+   "s": 131851
+  },
+  {
+   "p": "assets/stage_ue-DXcUmr3K.jpg",
+   "h": "beecd1f5230a06592dd0e12631b083eb290b915d2aaf2eb6b667708f698e0837",
+   "s": 103866
+  },
+  {
+   "p": "assets/stage_wagrowiec-BTazzGjb.jpg",
+   "h": "5890b6917f5e4af48eeb9e517d89c9781b52c9a49b140698f21bc98235a9b3c2",
+   "s": 106606
+  },
+  {
+   "p": "assets/stage_warszawa-BMWHc_Jm.jpg",
+   "h": "16a895a815f2fa7a2fe9b14fb61e1940caee23f35ef86d384381841c9a00ef7d",
+   "s": 114382
+  },
+  {
+   "p": "assets/stage_wierzchowo--rPuH3dB.jpg",
+   "h": "300337bb4e96ffec03e281ab5651aa5317adbc36fe8b34ed8e088907e08230cb",
+   "s": 101543
+  },
+  {
+   "p": "assets/stage_wroclaw-BKBH2fNb.jpg",
+   "h": "c48115306888344adb544825464d62a8620c4818b60f9bfbe77073a083c18f0c",
+   "s": 127945
+  },
+  {
+   "p": "assets/stage_zakopane-CXTNahpT.jpg",
+   "h": "4e2f7876b319eca0b0af41000f83d7a3e65680a6847e8771e96bcb9a468c28a5",
+   "s": 118269
+  },
+  {
    "p": "assets/the_next_level-COKyulvi.mp3",
    "h": "38966fa814ca719ec0a9fd32600ce00f6e5e8828f662bf1eeb9b96a7609dd368",
    "s": 2947910
@@ -5860,23 +6615,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BwbcnG9c.js",
-   "h": "1a0493ac2173b3753cdcf246f22b14735eadd5a075867efa633314599e8856bb",
+   "p": "assets/web-0kaxn1BZ.js",
+   "h": "85b4145f862c6f60b424b36e289bcadd08e2283ce46f378b6c4724ec114fbbbf",
    "s": 842
   },
   {
-   "p": "assets/web-Dqk8ER60.js",
-   "h": "333b4b51a216b768ee996de4dd03bc5f716fed2071c05d95f1d6ec73dea5bba4",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-yNy9leu3.js",
-   "h": "072498f082601707824a1a5bb304a26f36a013b1e358a755cd091aad64cf544f",
+   "p": "assets/web-CbdlcTKv.js",
+   "h": "add31a4eff3dfe8b30142fa179277c32a53819f5584c1df34b2cc54d5050c6f9",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-DuLBf0tQ.js",
-   "h": "c24695ccc0e60f6b764c21a6981676e19d41f9c24e325b62e36a82de100b0dc6",
+   "p": "assets/web-Cde5BTA2.js",
+   "h": "577a8c5621c2502d34212463c9f598e98784d2cc999ff6b2a04f3d2a6ee62b73",
+   "s": 1245
+  },
+  {
+   "p": "assets/webworkerAll-DqO167Hh.js",
+   "h": "c7d0ec7b27754833558f0bd15d1d3bb498fbb4fb0f2c720348de24cd6e8c8d61",
    "s": 15989
   },
   {
@@ -5936,7 +6691,7 @@
   },
   {
    "p": "index.html",
-   "h": "87ad42a6cb9be2ab6c1e703d100b2b5c2aa2463014ef3dd2c3182d988489a8d7",
+   "h": "01d47f715d7fbc3bf02094287b26b7fc0821431d220ff50d88c18f8bfe4fe31c",
    "s": 493
   }
  ]
