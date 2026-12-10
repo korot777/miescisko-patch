@@ -1,32 +1,32 @@
 {
- "version": "0.12.177",
+ "version": "0.12.178",
  "shell": 1,
- "notes": "0.12.177 — pocztówki map, kartoteka, malowane augmenty, karty, klątwy, efekty augmentów",
- "date": "2026-12-10T02:02:26.395Z",
+ "notes": "0.12.178 — bicze bez starego cięcia, presety Arsenału per postać",
+ "date": "2026-12-10T02:14:24.752Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-C9A_1tzr.js",
-   "h": "73052a7f1744e82e91082fea89d94565ef3f5f570a41c2b9bb04d724727c39cd",
+   "p": "assets/CanvasRenderer-DXRKd_rz.js",
+   "h": "112077c596a9395bda31896f550032c14c793977010347c01493759159e8e9c7",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-BdH7_o3q.js",
-   "h": "ef88f9808f5d00874cc1703005e9e4995d0fa1bc479642a97bbb101f326c14b6",
+   "p": "assets/PixiRenderer-BRHM6tkk.js",
+   "h": "056f7140c3d5c5f84c919f612e69dc69d7121f790aa1b63020f1aecca2cae4ea",
    "s": 431245
   },
   {
-   "p": "assets/RenderTargetSystem-D_z2auhA.js",
-   "h": "9eed96707970436191ccbd29876db1c3c4f94ba5b31efd2812834db648f54db7",
+   "p": "assets/RenderTargetSystem-sKymxWos.js",
+   "h": "cb46e75573942395c470bfe63b0a2847a9607c332f2b84a51eb6dbc63fc72512",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-B49ywNht.js",
-   "h": "ae24355c4b79bc58c65fa758e5482f684f9106ff1840a343e9846efc93490a01",
+   "p": "assets/WebGLRenderer-Bzyfkh_3.js",
+   "h": "342d4564b48247d98db25e9baa30042bb0efbe14209ab66398005cce30a78a7b",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-C7_FKjid.js",
-   "h": "a33713f7c7665c5dceabaeede65025aa1f26962c2e8bbcf4f8488f773b5cce9e",
+   "p": "assets/WebGPURenderer-CYtufI2D.js",
+   "h": "9e64ede1f36bd8c11fae34ab3a81479e4d6cf1a538fc6cbf6bcef390fed5bc48",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-7q3Qyknf.js",
-   "h": "fd6116ee42b56c483cf0b65f1777a4b0bd7b9b02bc3ab7c99d833028e2ae9f35",
+   "p": "assets/browserAll-8FZP3iR4.js",
+   "h": "8acb8d2c63cc316b5ea93ba08e194ef8902be710d4508d63ce01cc51e804d4c0",
    "s": 44024
   },
   {
@@ -2130,8 +2130,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-C3uRNSAO.js",
-   "h": "6f9e9247a69e05d9599bc822d43a9cea5c824cd80b15c725ab2fcf95cf5dea32",
+   "p": "assets/getTexelRangeRects-fjCZJfaz.js",
+   "h": "12b4c78c821d7cc7d430b0e4eade14831cb3c34408953cefa5f948e3550f6754",
    "s": 10380
   },
   {
@@ -2980,14 +2980,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-D5WNgMUN.css",
-   "h": "39b1ad36dd897acbcb6998549dbf375114763127751bc92541505b0099f6d696",
-   "s": 147919
+   "p": "assets/index-B6vuP-Er.js",
+   "h": "1bbe7e56bee03713c1e6dd98267325b3c6f9d6167de0ed28e0893746926a2fd8",
+   "s": 1617439
   },
   {
-   "p": "assets/index-PdX5Sitd.js",
-   "h": "6cf6cfe4f68bab6179d7179895a1513159655558b234041920ff1c3e7d54ab6a",
-   "s": 1614916
+   "p": "assets/index-FnPFYczP.css",
+   "h": "863471e646df5403cb256f139acdf64cba7e9b2e3a7c71630c2a0f5630cc8593",
+   "s": 148860
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -6615,23 +6615,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-0kaxn1BZ.js",
-   "h": "85b4145f862c6f60b424b36e289bcadd08e2283ce46f378b6c4724ec114fbbbf",
-   "s": 842
-  },
-  {
-   "p": "assets/web-CbdlcTKv.js",
-   "h": "add31a4eff3dfe8b30142fa179277c32a53819f5584c1df34b2cc54d5050c6f9",
+   "p": "assets/web-CM4n58AB.js",
+   "h": "3ad163b14dcf12743347a1e3ce3433beeef3150c89d54133911cde096bd88d7c",
    "s": 8672
   },
   {
-   "p": "assets/web-Cde5BTA2.js",
-   "h": "577a8c5621c2502d34212463c9f598e98784d2cc999ff6b2a04f3d2a6ee62b73",
+   "p": "assets/web-H0nv6KVC.js",
+   "h": "20fc1c85d637fc9a53fe9e9d7c7fb3bf587f80d145af15cb670bec42a6ee91b6",
+   "s": 842
+  },
+  {
+   "p": "assets/web-_Z4hLTmR.js",
+   "h": "17499d5ebcbbaf903ea5e75744d574d3b830c54bf52909cb3a4a1e6310f51041",
    "s": 1245
   },
   {
-   "p": "assets/webworkerAll-DqO167Hh.js",
-   "h": "c7d0ec7b27754833558f0bd15d1d3bb498fbb4fb0f2c720348de24cd6e8c8d61",
+   "p": "assets/webworkerAll-DyzTg0r7.js",
+   "h": "2b5f1e97eb10d01d4004f42699a37b885b0adc00b20667f5686c88f01cbbeb56",
    "s": 15989
   },
   {
@@ -6691,7 +6691,7 @@
   },
   {
    "p": "index.html",
-   "h": "01d47f715d7fbc3bf02094287b26b7fc0821431d220ff50d88c18f8bfe4fe31c",
+   "h": "1b108d3bfd5e1083492f8846e2c1710fca12f71136f42ed07cd0d91d78dcc7cc",
    "s": 493
   }
  ]
