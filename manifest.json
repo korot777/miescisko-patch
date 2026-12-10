@@ -1,32 +1,32 @@
 {
- "version": "0.12.175",
+ "version": "0.12.176",
  "shell": 1,
- "notes": "0.12.175 — malowane pociski broni gracza",
- "date": "2026-12-10T01:13:02.415Z",
+ "notes": "0.12.176 — przedmioty questów w skarbcach, malowane bicze, aury i sztandar",
+ "date": "2026-12-10T01:32:56.342Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-BfGC3iwh.js",
-   "h": "1ee23e4392bd17a1c87b5f8fba6165b6d568d4c3790af03f844ad332b53ba4a4",
+   "p": "assets/CanvasRenderer-BWYQquoY.js",
+   "h": "9b2da4a382b5af9ed29346e970beefe86c85fefe61427f5d5eb21df7f5035ad0",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-CT5ZSdar.js",
-   "h": "b84875b2a8739966c47e139fe068be168b2a60d5c22ec8f66edc3725dd93a29d",
+   "p": "assets/PixiRenderer-COIXbSBT.js",
+   "h": "d2ffa0554663864c5713a3a60e10c409338c5713b00acefad7197c8ac1ffabd7",
    "s": 431245
   },
   {
-   "p": "assets/RenderTargetSystem-BOgTIUmM.js",
-   "h": "22e694c6a8b1fb3ce176d52a97ecebdbe6ccf24a3e4e7f57b2b805cdeb8e6c93",
+   "p": "assets/RenderTargetSystem-C49J7HZs.js",
+   "h": "965b0c16e0f8c554357f833d39d77c40d74de4d215f20d69307324bba8b18f06",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-BfMSzZnF.js",
-   "h": "149a51d77633db3de74e5df56f6e0e3826466a309482828d25224fb31bbda027",
+   "p": "assets/WebGLRenderer-BpgRLkpO.js",
+   "h": "27b2b06c875376af2c3d7ba84945b092657731ad2eb874b90f4555c337a243bb",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-C3wB9tot.js",
-   "h": "44327150492c15e3529bebafee0def35232b6198254e3f75fea25b6136c25b05",
+   "p": "assets/WebGPURenderer-ECIU4eFg.js",
+   "h": "92cd5327c71bd428a3451e082e9fd1c345412116b5e04361df89d001eafc1336",
    "s": 61514
   },
   {
@@ -555,8 +555,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-HJvqxlNy.js",
-   "h": "facbdd8ef9d3cf32194d63b6e3546c79aebeb0dd58773f79521cdc5c240f4888",
+   "p": "assets/browserAll-XfCjR5eB.js",
+   "h": "4a581c88072d0369cd1eafeccd6361d701c98ac020a8135cc809455adea40fa9",
    "s": 44024
   },
   {
@@ -1285,6 +1285,11 @@
    "s": 110506
   },
   {
+   "p": "assets/fx_cebula-DFGTbUGB.png",
+   "h": "b9bde744d16f1bd035c330e52ccbfd5db2419f1ee346d87d5d3192ef713b13bd",
+   "s": 278539
+  },
+  {
    "p": "assets/fx_cloud_shadows_seamless-HIVzof55.png",
    "h": "e37b96a3494d4476f7b67146e326504e2784591715ef620f8001e89491deebc7",
    "s": 58013
@@ -1330,6 +1335,11 @@
    "s": 18572
   },
   {
+   "p": "assets/fx_grill-DLQINJ4p.png",
+   "h": "439331203d7efee099d1cdfe4d1a9f97251a178148f6da277231dc9b07998eef",
+   "s": 366181
+  },
+  {
    "p": "assets/fx_heal_burst-B_GjnnqX.png",
    "h": "6cddcfd0acedd918757c589863f44541d0bc41aec3e79c2c9a1233eed19977ac",
    "s": 86641
@@ -1368,6 +1378,31 @@
    "p": "assets/fx_lightning_arc-BjxG1Znx.png",
    "h": "b7e50ddf07c81f5f5fd26c7f41e86ffe9dc68fa59601c6bf62f19e47a5a034a8",
    "s": 29973
+  },
+  {
+   "p": "assets/fx_mantra-D6fqj-OG.png",
+   "h": "8143c251e39182cd5431724633485444152200bbb858c0d9f35c877670fa07df",
+   "s": 319720
+  },
+  {
+   "p": "assets/fx_mantra_evo-DmvtFM8F.png",
+   "h": "cc1380d4cfb763c27c1722a390dd5a2d102bbec4560709c2e420e6569f101f1e",
+   "s": 351895
+  },
+  {
+   "p": "assets/fx_mute-D1EIZVYl.png",
+   "h": "f3bb0c5357134a75efe36519ddd70e1d0ebaa87bfb96fa352aa14dea2a6f039b",
+   "s": 369162
+  },
+  {
+   "p": "assets/fx_nova-oRgjieb4.png",
+   "h": "518b0602d5d9bcd551e97b8b0297ba3b96c9096a42875de3e5cac723fd008c20",
+   "s": 255310
+  },
+  {
+   "p": "assets/fx_ognisko-C9S698-T.png",
+   "h": "df8183f9b79a618299a27a6a6571ab2f43effaa61c93a653265414cd94eefb4e",
+   "s": 372613
   },
   {
    "p": "assets/fx_pointer_arrow-DvARkN2E.png",
@@ -1425,8 +1460,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-ZW456_2e.js",
-   "h": "27e01b05daa6030893f88ab315366fa008dbf818dd74d0084a84356525cff524",
+   "p": "assets/getTexelRangeRects-fxrePTj6.js",
+   "h": "d24092f763491fba6c411702fa830cf4c783664f2e4d2559365b87e57e7a7662",
    "s": 10380
   },
   {
@@ -2280,9 +2315,9 @@
    "s": 143632
   },
   {
-   "p": "assets/index-DYyJNCLM.js",
-   "h": "2f18ca03100e3127d2f6791d27690b66c956102dc1f0ccb425d824f5231085e1",
-   "s": 1591802
+   "p": "assets/index-HqeN5ckc.js",
+   "h": "c4c52b620d524e14be78962eb8cb9a027c0d0c55521dda9828d5c2fb4ab4c1c0",
+   "s": 1596426
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -2968,6 +3003,101 @@
    "p": "assets/item_pryzmat-cB8DG4tM.png",
    "h": "d906602bb4357fcb93b7168b6504d956a75df1776eeb9d24367e3742837c880a",
    "s": 20397
+  },
+  {
+   "p": "assets/item_q_amulet-CCCnrj21.png",
+   "h": "b8fa2166330bac01c78a9badbb72b9c621bd3f26ea7781208f35f52d6dace58b",
+   "s": 27369
+  },
+  {
+   "p": "assets/item_q_beret-CPO_q6ju.png",
+   "h": "dccef1a05ee9708dbe6bf8a59f084663d7c9cd9f2c6027b13967f55cbc50d29e",
+   "s": 16738
+  },
+  {
+   "p": "assets/item_q_cywilki-BMkfya4L.png",
+   "h": "9f55e453f7425aed2481b2a9dc7d96b2b3a4bd8802fb987b87878b58dcf3f3d8",
+   "s": 19369
+  },
+  {
+   "p": "assets/item_q_emblemat-BuDKXjjW.png",
+   "h": "57f09d7922a67ed172ad2f706a4f4cc20dab4204d11528e24c7e5559f789ffd2",
+   "s": 23875
+  },
+  {
+   "p": "assets/item_q_headset-BJcSEL69.png",
+   "h": "9b8badf1e64f815fa7bd632cd91c3bdb648bd7459017299434d06bdea524987b",
+   "s": 23910
+  },
+  {
+   "p": "assets/item_q_kamera-C7192eoW.png",
+   "h": "a8184825ea3474e2b5247825ab99c3cdb04db3dd1c090c889db2ac2861edd094",
+   "s": 21225
+  },
+  {
+   "p": "assets/item_q_klawiatura-CHjNIvT_.png",
+   "h": "9af7e9797f57636968cb4e399f9b723239fbadb86321c196f9e20825e0af38db",
+   "s": 17983
+  },
+  {
+   "p": "assets/item_q_ksiazka-CWpJGIU2.png",
+   "h": "075926e2cb9236aa26dd89fe70b49b336cf298380b8f0d81719c40fd634fd1a5",
+   "s": 23408
+  },
+  {
+   "p": "assets/item_q_ladowarka-CkCYsKxG.png",
+   "h": "4034d9ec2abaf9d8190e036ddec3bd93098e466f8ea1350a62897fec17e6981b",
+   "s": 23355
+  },
+  {
+   "p": "assets/item_q_luneta-DPQOcnEJ.png",
+   "h": "ee52bcdfdcbe6712137f0283d28aabebb58533defabd8534ae4eed565ee1d29c",
+   "s": 16126
+  },
+  {
+   "p": "assets/item_q_myszka-BxTSpmez.png",
+   "h": "3cfdcacdd370dadff0256d6d05fda100a7005253924319c6ef98cb2679eb3934",
+   "s": 19497
+  },
+  {
+   "p": "assets/item_q_obraczka-0Sdi08oJ.png",
+   "h": "a22031a2b2bd3133caf021b01cddc97162effa03e10d5c56c009f36c4ef14207",
+   "s": 19306
+  },
+  {
+   "p": "assets/item_q_podgrzewacz-CQXIRI56.png",
+   "h": "cbb7ab6d47591deff325e2ef3fa0cbaf9734b91ea45df28377cdde55e9f22ae3",
+   "s": 14965
+  },
+  {
+   "p": "assets/item_q_shaker-rdDq4OzA.png",
+   "h": "81faedf11cba3226c2f5184955372a5d51ff8e4d1636251dfcf16854a1ed9a82",
+   "s": 13978
+  },
+  {
+   "p": "assets/item_q_sloik-HLXzjwtg.png",
+   "h": "3715bef02e301942771ada4c6a8e6b330ba322819d54935317d14cbd6ef83703",
+   "s": 23789
+  },
+  {
+   "p": "assets/item_q_smoczek-Dw0wLMYC.png",
+   "h": "4899213d1a726a4f38f0e70f9c55490e01c743047935cac4ec1793ff7591758e",
+   "s": 22790
+  },
+  {
+   "p": "assets/item_q_torebka-DwUKWBlg.png",
+   "h": "2403dfb49c2ed69fcc5df0d95f77f8da211b40bd233b44cfc5cc5fa82858226b",
+   "s": 23089
+  },
+  {
+   "p": "assets/item_q_welon-i4HgyJSg.png",
+   "h": "26e96bb30ddc8472edc5ad7f49d2f8516b31c4a6d3cddd3993c216642efbc087",
+   "s": 27268
+  },
+  {
+   "p": "assets/item_q_wykrywacz-DJ1W7X3Y.png",
+   "h": "11f814f934a8177f6b9eafc34d58e1487dffeee34499a835fd44ab20b500633b",
+   "s": 25767
   },
   {
    "p": "assets/item_radio_tranzystor-LLkDVz6H.png",
@@ -3668,6 +3798,11 @@
    "p": "assets/lm_dworzec_w-BTWvNtbt.png",
    "h": "b50f9a34a19288d494d28514b3bf66bdb65d7a4a449959d88d8670cf8fca8963",
    "s": 325521
+  },
+  {
+   "p": "assets/lm_flaga-CfYgCIf_.png",
+   "h": "65d4c3236d87f91cb5e207e6d0a088dafbc0c5498c5bd68fb307e4e4c33639c5",
+   "s": 82168
   },
   {
    "p": "assets/lm_giewont-CCplm2z3.png",
@@ -5725,24 +5860,34 @@
    "s": 32989
   },
   {
-   "p": "assets/web-AIgOf0Vk.js",
-   "h": "ed3861b87f569c6ee9bb06c7e3180cfac1cd7726588424630559d583bf0d65a4",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-Bfb3srkB.js",
-   "h": "0e9d71edf72a91bfb73f6118f3b5b2378f5f8ab31b252bc114a7ce0b46195f4b",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-CegGWeJU.js",
-   "h": "4bd2591500f60b4f55c04264ae75e21b53123c07f416bae9a20b139d9afadc03",
+   "p": "assets/web-BwbcnG9c.js",
+   "h": "1a0493ac2173b3753cdcf246f22b14735eadd5a075867efa633314599e8856bb",
    "s": 842
   },
   {
-   "p": "assets/webworkerAll-oe1Mw818.js",
-   "h": "0794bede1fbedae285bb21c12504f3d87a813640b90254bf13ead50772065ebc",
+   "p": "assets/web-Dqk8ER60.js",
+   "h": "333b4b51a216b768ee996de4dd03bc5f716fed2071c05d95f1d6ec73dea5bba4",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-yNy9leu3.js",
+   "h": "072498f082601707824a1a5bb304a26f36a013b1e358a755cd091aad64cf544f",
+   "s": 8672
+  },
+  {
+   "p": "assets/webworkerAll-DuLBf0tQ.js",
+   "h": "c24695ccc0e60f6b764c21a6981676e19d41f9c24e325b62e36a82de100b0dc6",
    "s": 15989
+  },
+  {
+   "p": "assets/whip_belt-Lu-TFS--.png",
+   "h": "528034e595b654f1c0d766a82bfca289fca4efbfdb36e8bfb3ee69c2f55c6790",
+   "s": 67717
+  },
+  {
+   "p": "assets/whip_belt_evo-ryraujPY.png",
+   "h": "cc9a841372774954d3b899798bcb24921aafc612dedda3febd2fd89a803b6f1d",
+   "s": 74529
   },
   {
    "p": "assets/whip_fire1-CMN2gY5E.ogg",
@@ -5755,9 +5900,29 @@
    "s": 7062
   },
   {
+   "p": "assets/whip_hair-I187041x.png",
+   "h": "e18ac93be62284fde91cb831b70ce8ad8e1a5e21c0dba8225d68efd935c9573a",
+   "s": 52922
+  },
+  {
+   "p": "assets/whip_hair_evo-DQwv3Ltf.png",
+   "h": "5b787d8f5faa6c94b0958ba76a8fa73d4947e86894678e0e539d3268ef55900a",
+   "s": 92528
+  },
+  {
    "p": "assets/whip_hit-DCQpd-6r.ogg",
    "h": "a45525d9695144b5bab1a77b27f3f9e59d7cc2c5d9e705621aefbcab9786090c",
    "s": 4287
+  },
+  {
+   "p": "assets/whip_line-csbf_-E1.png",
+   "h": "14787b6572cb89e6e0e59216a951301273e7ac144c109668a75a010e58a8678e",
+   "s": 37905
+  },
+  {
+   "p": "assets/whip_line_evo-C-R20Wwg.png",
+   "h": "8993b192132320a9eb92401372a651bf06fdf84b219d73b86ada2d455b2abe86",
+   "s": 58381
   },
   {
    "p": "assets/zap1-Bbkso1Xo.ogg",
@@ -5771,7 +5936,7 @@
   },
   {
    "p": "index.html",
-   "h": "48c5b3cb30ee3350b0bb6481476107106d3205de8e25c9c2abd45e4de45c2bd1",
+   "h": "87ad42a6cb9be2ab6c1e703d100b2b5c2aa2463014ef3dd2c3182d988489a8d7",
    "s": 493
   }
  ]
