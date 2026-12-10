@@ -1,32 +1,32 @@
 {
- "version": "0.12.183",
+ "version": "0.12.184",
  "shell": 1,
- "notes": "Aury i obszary broni pod postaciami",
- "date": "2026-12-10T08:56:37.513Z",
+ "notes": "Skrzynka i nagroda z areny obok siebie",
+ "date": "2026-12-10T10:12:29.660Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-HYtpUNGz.js",
-   "h": "26ad03f824dc5688f40b7c20c7610da22d779b998bf50d10c45fea875ac0451f",
+   "p": "assets/CanvasRenderer-BRsRhq6U.js",
+   "h": "d8fa4ef4b7f7f37d75ba50e56cf740b4eb017614ab7c0d9bb1b34b44729a73f0",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-UQlH9mcM.js",
-   "h": "d007fbf23e247316b61af43d9f5457b1bf4530233558ae16f30421758a840bea",
+   "p": "assets/PixiRenderer-Cdx4DVX7.js",
+   "h": "7aaa8a3f01bb02d8e59ca9937b274c9ebcde388f57449d93d30dcd07ece2158c",
    "s": 438665
   },
   {
-   "p": "assets/RenderTargetSystem-Dfo8sTsk.js",
-   "h": "b1f95db5229ed0bc0c8f573cac429a481229e193dbf410e093c50cd91f77ce0a",
+   "p": "assets/RenderTargetSystem-Bp__MQ3L.js",
+   "h": "5721ab7679fd2f6eb6104edbfae74a69e417f35e7ad85bea490f2d39e16392d6",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-BzAJ7h6b.js",
-   "h": "5c577ca83beb2ac5c3e7b545f51e3104294153ea4c53e8de5cb53e6197c57e57",
+   "p": "assets/WebGLRenderer-tmILarat.js",
+   "h": "37497ac21acf336fc52409694bcb9e75aba0d6647abb02680413d8a871c775f7",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-fJy_SAu1.js",
-   "h": "f46d34f2743ba96c16ef5b1b978985358e6d68bb1c5146ed351ea40781b85d23",
+   "p": "assets/WebGPURenderer-B8bP7Yp6.js",
+   "h": "727fd99a1728599ca75dc673f5cee498e7bbe06f4b7758321e30872d956c7239",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-De7vh8YA.js",
-   "h": "713039023451884c0b4f2029998f9c7e37ab5d0193d97a151ba50dc5eca99579",
+   "p": "assets/browserAll-lXFJkAEl.js",
+   "h": "f01770e8cdc06df3a14a269f6ec66ca3dfd3903cb595d0cf4da1b32484c52a7b",
    "s": 44024
   },
   {
@@ -2240,8 +2240,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-BwxtQgYC.js",
-   "h": "94dc95bab7dedcc923048d8b497b0431b2c7921dd19ff3aeabed4e76efb53f40",
+   "p": "assets/getTexelRangeRects-BNHAmxLm.js",
+   "h": "a66bf0eb36a4bb40ef1c683cff5e2191b2191744d7cda4a82b947b8dadcf5fa8",
    "s": 10380
   },
   {
@@ -3090,9 +3090,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BrVTXilJ.js",
-   "h": "ce7349427649965df5fb4533008526ba6f92e3e4582dfb47bf53c5c756816a82",
-   "s": 1632773
+   "p": "assets/index-BnnjhlEb.js",
+   "h": "ccb994cbe605e242173846d85ab017b19561e226491c532c828e5a58083561a3",
+   "s": 1632879
   },
   {
    "p": "assets/index-kSaCc2C1.css",
@@ -7110,23 +7110,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-CXTOWhM0.js",
-   "h": "5525bf943b16a6c87c48271ef9ed88357785403585d9adc3d0a186c8f835fb93",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DO_tIsSb.js",
-   "h": "b7c38f725b69ef5647f9f9815a668aadbabf69a7424ec176d8ecc5e3823bf4c2",
+   "p": "assets/web-B2w33SuG.js",
+   "h": "924c692dd37c5e720d4b66dc1aefbc2ec928a166edbe33a0fc160d44cda21f44",
    "s": 842
   },
   {
-   "p": "assets/web-InRfciyZ.js",
-   "h": "6f29daddce17ee544923ef304d1ddccdcad2d32a2b99c00dc4d15716f7d23001",
+   "p": "assets/web-C_Npwegd.js",
+   "h": "2f003b7ce91fd4f74e592ca5accc2d53356a48594969363fafed6ec1e05cad5f",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-MOZDE5fi.js",
+   "h": "44e92797458c5d9ed64cd6d0cca533129d17a388e14d71c28b675d25a1089695",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-eKxFbGDT.js",
-   "h": "650a3386ab0a70877912059118b7415eeb32187501ad4972845ef75e896ba3ae",
+   "p": "assets/webworkerAll-CtZxIByx.js",
+   "h": "b90caf1cf9a3bdcc66c33a99c8bfd0fd1cfbf199cf1ec870a319395dea88f448",
    "s": 15989
   },
   {
@@ -7186,7 +7186,7 @@
   },
   {
    "p": "index.html",
-   "h": "173d8ff8aa2a8fb77e5ccd994d1e10b99a72fd0f1499a5190202a73c4f5b912e",
+   "h": "e700cbb5f882d222de28d010fb25a98720f1d665d667c0e977c17443e91d43f6",
    "s": 493
   }
  ]
