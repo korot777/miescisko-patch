@@ -1,32 +1,32 @@
 {
- "version": "0.12.182",
+ "version": "0.12.183",
  "shell": 1,
- "notes": "Koniec przycięć przy nowych kawałkach mapy w późnej grze",
- "date": "2026-12-10T03:48:35.422Z",
+ "notes": "Aury i obszary broni pod postaciami",
+ "date": "2026-12-10T08:56:37.513Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-C5Z37FEO.js",
-   "h": "14930bfaf950433843cd563b06a2d982d2ee4dfaf506dc1c9ba19c30d11847e8",
+   "p": "assets/CanvasRenderer-HYtpUNGz.js",
+   "h": "26ad03f824dc5688f40b7c20c7610da22d779b998bf50d10c45fea875ac0451f",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-BzgsAHfK.js",
-   "h": "97734a9a9b38c6ea4892f71fc117b138fba4ac552601ce1049529f5b4a6b494d",
-   "s": 435234
+   "p": "assets/PixiRenderer-UQlH9mcM.js",
+   "h": "d007fbf23e247316b61af43d9f5457b1bf4530233558ae16f30421758a840bea",
+   "s": 438665
   },
   {
-   "p": "assets/RenderTargetSystem-B1w0WLpm.js",
-   "h": "d5512c8e3da1a22b8534ae0b6fa6ce984016e3b26866680019b6cd01f0b4fa0a",
+   "p": "assets/RenderTargetSystem-Dfo8sTsk.js",
+   "h": "b1f95db5229ed0bc0c8f573cac429a481229e193dbf410e093c50cd91f77ce0a",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-BEHN8L7U.js",
-   "h": "7cdc2b6597ef66627011eb77ccb64b0bd31080e46da621b75002417f686b1ac7",
+   "p": "assets/WebGLRenderer-BzAJ7h6b.js",
+   "h": "5c577ca83beb2ac5c3e7b545f51e3104294153ea4c53e8de5cb53e6197c57e57",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-veIiH6Ct.js",
-   "h": "4ae8c076e9f953953aeceefc585dce9b1e8db4ddda31a4c545c08bad4dc2430a",
+   "p": "assets/WebGPURenderer-fJy_SAu1.js",
+   "h": "f46d34f2743ba96c16ef5b1b978985358e6d68bb1c5146ed351ea40781b85d23",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-DFc0VEwj.js",
-   "h": "763d37b0aad2463153896aa8e220316889f4e7373e23a35e3019b3cd70c20ccc",
+   "p": "assets/browserAll-De7vh8YA.js",
+   "h": "713039023451884c0b4f2029998f9c7e37ab5d0193d97a151ba50dc5eca99579",
    "s": 44024
   },
   {
@@ -2240,8 +2240,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-tXWgCCcU.js",
-   "h": "d35126a147c921e44673329b978d258f82eff1a65527960dd3d8497c8f3249c2",
+   "p": "assets/getTexelRangeRects-BwxtQgYC.js",
+   "h": "94dc95bab7dedcc923048d8b497b0431b2c7921dd19ff3aeabed4e76efb53f40",
    "s": 10380
   },
   {
@@ -3090,9 +3090,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CPsFLJSF.js",
-   "h": "d5dc79997a3ebb801d3d3a950e0f3900bbfe9aea24d0e385997edbf8eda411c4",
-   "s": 1632261
+   "p": "assets/index-BrVTXilJ.js",
+   "h": "ce7349427649965df5fb4533008526ba6f92e3e4582dfb47bf53c5c756816a82",
+   "s": 1632773
   },
   {
    "p": "assets/index-kSaCc2C1.css",
@@ -7110,23 +7110,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-Bf_eJA4b.js",
-   "h": "982510918c7326fee37749b7572a553196849f049df956e48db0066d01060d10",
+   "p": "assets/web-CXTOWhM0.js",
+   "h": "5525bf943b16a6c87c48271ef9ed88357785403585d9adc3d0a186c8f835fb93",
    "s": 1245
   },
   {
-   "p": "assets/web-C0FbeaXS.js",
-   "h": "1c2681f2fda2434e99000b3203141e5f0b4271d7e89b6d3478a54783091c3138",
+   "p": "assets/web-DO_tIsSb.js",
+   "h": "b7c38f725b69ef5647f9f9815a668aadbabf69a7424ec176d8ecc5e3823bf4c2",
    "s": 842
   },
   {
-   "p": "assets/web-D6dYI8TI.js",
-   "h": "e79ac10ef15c3bd47eebfd5087c942bad4d2902b86f4f1d37af15d483db1349a",
+   "p": "assets/web-InRfciyZ.js",
+   "h": "6f29daddce17ee544923ef304d1ddccdcad2d32a2b99c00dc4d15716f7d23001",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-DA7FuGmv.js",
-   "h": "74f034f39433e871065833ce8ee7ef29abd7da7a39678e9305fe2dea282fa831",
+   "p": "assets/webworkerAll-eKxFbGDT.js",
+   "h": "650a3386ab0a70877912059118b7415eeb32187501ad4972845ef75e896ba3ae",
    "s": 15989
   },
   {
@@ -7186,7 +7186,7 @@
   },
   {
    "p": "index.html",
-   "h": "e8b14661527d3da8e052ea835a2675d1d2160ea2ec20e00b04d47eaefe0ca145",
+   "h": "173d8ff8aa2a8fb77e5ccd994d1e10b99a72fd0f1499a5190202a73c4f5b912e",
    "s": 493
   }
  ]
