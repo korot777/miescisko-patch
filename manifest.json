@@ -1,32 +1,32 @@
 {
- "version": "0.12.174",
+ "version": "0.12.175",
  "shell": 1,
- "notes": "0.12.174 — malowane ikony przedmiotów i pociski wrogów",
- "date": "2026-12-10T01:10:09.240Z",
+ "notes": "0.12.175 — malowane pociski broni gracza",
+ "date": "2026-12-10T01:13:02.415Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-sVxKSKli.js",
-   "h": "7fa1f0396025229681d5533fbf58b7c44ddf7687df1497ec605cc7233d2ce30b",
+   "p": "assets/CanvasRenderer-BfGC3iwh.js",
+   "h": "1ee23e4392bd17a1c87b5f8fba6165b6d568d4c3790af03f844ad332b53ba4a4",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-upvrVlnB.js",
-   "h": "bd6838cd3d7d0be12b5535856bb16d7c552fd64e39aabb6240d173147b588048",
+   "p": "assets/PixiRenderer-CT5ZSdar.js",
+   "h": "b84875b2a8739966c47e139fe068be168b2a60d5c22ec8f66edc3725dd93a29d",
    "s": 431245
   },
   {
-   "p": "assets/RenderTargetSystem-CkXDFHCs.js",
-   "h": "1508450e6bd6f5a35971b6149b542d8a77895d5a51e3c6dff7a66175b9026fa2",
+   "p": "assets/RenderTargetSystem-BOgTIUmM.js",
+   "h": "22e694c6a8b1fb3ce176d52a97ecebdbe6ccf24a3e4e7f57b2b805cdeb8e6c93",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-DdnqkcJ6.js",
-   "h": "063887cc30122bcc03d9be6133c47fdd6cf7622b2757e10c26583e4c04fb7253",
+   "p": "assets/WebGLRenderer-BfMSzZnF.js",
+   "h": "149a51d77633db3de74e5df56f6e0e3826466a309482828d25224fb31bbda027",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-CBbAMBe9.js",
-   "h": "396e69dccc888e3664334b5ea05b20d28875db97cf9282c9ed2e2eaf94866c1a",
+   "p": "assets/WebGPURenderer-C3wB9tot.js",
+   "h": "44327150492c15e3529bebafee0def35232b6198254e3f75fea25b6136c25b05",
    "s": 61514
   },
   {
@@ -555,8 +555,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-w3-7GbbO.js",
-   "h": "16f282898cbd2f14fcca670272c392d4f0fdc4bf332059ed5dbea284c8a98c69",
+   "p": "assets/browserAll-HJvqxlNy.js",
+   "h": "facbdd8ef9d3cf32194d63b6e3546c79aebeb0dd58773f79521cdc5c240f4888",
    "s": 44024
   },
   {
@@ -1425,8 +1425,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-BZ4rxKD6.js",
-   "h": "20dc0d2ee8cb8cbea36f0ef7a0cbd028eb7a3a04d1d2312c2a2b4104b2dd21fa",
+   "p": "assets/getTexelRangeRects-ZW456_2e.js",
+   "h": "27e01b05daa6030893f88ab315366fa008dbf818dd74d0084a84356525cff524",
    "s": 10380
   },
   {
@@ -2275,14 +2275,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-B6vZ5e6F.js",
-   "h": "c770d6ae2a3725b134b32627cf3f140c228d6c3801517aac5b05c9b5d7b7625b",
-   "s": 1424105
-  },
-  {
    "p": "assets/index-D7JXnkuX.css",
    "h": "2e402f60cf7e248cf2a9d7390a454b913d4692d2b9abfd3bff682cb8e8f1b2cd",
    "s": 143632
+  },
+  {
+   "p": "assets/index-DYyJNCLM.js",
+   "h": "2f18ca03100e3127d2f6791d27690b66c956102dc1f0ccb425d824f5231085e1",
+   "s": 1591802
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -5725,23 +5725,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BEf0-wQt.js",
-   "h": "ec7467e973f2fd9aed9b43c812adefc482830ba0d1c80b284b41fdd03dcd728f",
-   "s": 842
-  },
-  {
-   "p": "assets/web-BUMP9Fe1.js",
-   "h": "21fc9436d0caa00a1f794075e18700517604b9dc442863b68ad9d04347dbdbaf",
+   "p": "assets/web-AIgOf0Vk.js",
+   "h": "ed3861b87f569c6ee9bb06c7e3180cfac1cd7726588424630559d583bf0d65a4",
    "s": 8672
   },
   {
-   "p": "assets/web-C5u_AL_7.js",
-   "h": "017e9f78129b4bad5a4efa0cbde555edf65083b887b836793fb1d40accd3c50b",
+   "p": "assets/web-Bfb3srkB.js",
+   "h": "0e9d71edf72a91bfb73f6118f3b5b2378f5f8ab31b252bc114a7ce0b46195f4b",
    "s": 1245
   },
   {
-   "p": "assets/webworkerAll-la9R9XjN.js",
-   "h": "28db2ba826c3d7d814de9ea9665878cb0a5db0bdbfbc841bfec88996d5b83c3b",
+   "p": "assets/web-CegGWeJU.js",
+   "h": "4bd2591500f60b4f55c04264ae75e21b53123c07f416bae9a20b139d9afadc03",
+   "s": 842
+  },
+  {
+   "p": "assets/webworkerAll-oe1Mw818.js",
+   "h": "0794bede1fbedae285bb21c12504f3d87a813640b90254bf13ead50772065ebc",
    "s": 15989
   },
   {
@@ -5771,7 +5771,7 @@
   },
   {
    "p": "index.html",
-   "h": "6160b82f7f968d0bc480031ae4a87e475edbfd2f090400c3b7ec36516d054785",
+   "h": "48c5b3cb30ee3350b0bb6481476107106d3205de8e25c9c2abd45e4de45c2bd1",
    "s": 493
   }
  ]
