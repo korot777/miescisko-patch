@@ -1,32 +1,32 @@
 {
- "version": "0.12.173",
+ "version": "0.12.174",
  "shell": 1,
- "notes": "Ręcznie malowana grafika: landmarki, wrogowie, bossowie, zwierzaki, znajdźki, ikony",
- "date": "2026-12-10T00:45:32.588Z",
+ "notes": "0.12.174 — malowane ikony przedmiotów i pociski wrogów",
+ "date": "2026-12-10T01:10:09.240Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-B7HKrbov.js",
-   "h": "540d7f776f81027c295e666619fb36318a99a062145af73c7190a6084eafb2bb",
+   "p": "assets/CanvasRenderer-sVxKSKli.js",
+   "h": "7fa1f0396025229681d5533fbf58b7c44ddf7687df1497ec605cc7233d2ce30b",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-D9IqCoUp.js",
-   "h": "9850aa8f315f5bef7e9c827b5fc9f32a38e0cbd3491c89a132d5e4eacc9c4c9e",
+   "p": "assets/PixiRenderer-upvrVlnB.js",
+   "h": "bd6838cd3d7d0be12b5535856bb16d7c552fd64e39aabb6240d173147b588048",
    "s": 431245
   },
   {
-   "p": "assets/RenderTargetSystem-DB3zjevK.js",
-   "h": "7818afa6f7f539ff4b7f7f1d7bb3d0424c820a6541a85344cd37e3abda91e8dd",
+   "p": "assets/RenderTargetSystem-CkXDFHCs.js",
+   "h": "1508450e6bd6f5a35971b6149b542d8a77895d5a51e3c6dff7a66175b9026fa2",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-gP3iJulB.js",
-   "h": "7af7d2e8af1096e2fd05a0ac794d2a1605c3f88f7e51c0489553d2e2bf3ad53c",
+   "p": "assets/WebGLRenderer-DdnqkcJ6.js",
+   "h": "063887cc30122bcc03d9be6133c47fdd6cf7622b2757e10c26583e4c04fb7253",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-CDDWWVM9.js",
-   "h": "40ca0038a65a6d2d3f412a1b63685ff343e28d42550327971494555cc5817957",
+   "p": "assets/WebGPURenderer-CBbAMBe9.js",
+   "h": "396e69dccc888e3664334b5ea05b20d28875db97cf9282c9ed2e2eaf94866c1a",
    "s": 61514
   },
   {
@@ -555,8 +555,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-gz62XsoR.js",
-   "h": "d7edc54d3b985987f3dae469fc5c3abab1a2526491cc0e7cccbac56632957c05",
+   "p": "assets/browserAll-w3-7GbbO.js",
+   "h": "16f282898cbd2f14fcca670272c392d4f0fdc4bf332059ed5dbea284c8a98c69",
    "s": 44024
   },
   {
@@ -1425,8 +1425,8 @@
    "s": 9001
   },
   {
-   "p": "assets/getTexelRangeRects-Bt6yvirb.js",
-   "h": "c3ea7580144fc38b97e802ea581b8b8697ea83bd98f2cd62487a2a3829054ac8",
+   "p": "assets/getTexelRangeRects-BZ4rxKD6.js",
+   "h": "20dc0d2ee8cb8cbea36f0ef7a0cbd028eb7a3a04d1d2312c2a2b4104b2dd21fa",
    "s": 10380
   },
   {
@@ -2275,9 +2275,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CVBjYm1r.js",
-   "h": "89d59ec515f522ab6938016cc6a8d7fb40a2f4beb40f55c00739a6588e3ad0f4",
-   "s": 1359755
+   "p": "assets/index-B6vZ5e6F.js",
+   "h": "c770d6ae2a3725b134b32627cf3f140c228d6c3801517aac5b05c9b5d7b7625b",
+   "s": 1424105
   },
   {
    "p": "assets/index-D7JXnkuX.css",
@@ -2285,14 +2285,54 @@
    "s": 143632
   },
   {
+   "p": "assets/item_amulet-DePXGvcW.png",
+   "h": "38ce4b75e4433efd2c30e7da79f76cfa473b8e50e12732789eb18cd54725d7f6",
+   "s": 20615
+  },
+  {
+   "p": "assets/item_bigos-7rHB8Q_q.png",
+   "h": "6f8199c5a8e2f657833c5b93e8f6491941fb58f8fac71e95ba5a12144185bbb0",
+   "s": 25138
+  },
+  {
    "p": "assets/item_bilet-bnH4Wek-.png",
    "h": "74a36495ea0119ff2a2d4bcfa47bf8df8a0c247af2a6009ef97fb1b46b2a594b",
    "s": 21187
   },
   {
+   "p": "assets/item_bilet_lotniczy-BauCD50o.png",
+   "h": "cb5712d79331d5ed7a60976e50a4922338ed3ef7cc443e2a5ad91e120a0fafb3",
+   "s": 17951
+  },
+  {
+   "p": "assets/item_bilet_pkp-B1I8WXxu.png",
+   "h": "49353b35d8b423d26a277a314119dbcbb581cec013f3b0baeffd58c5d2ee283a",
+   "s": 17854
+  },
+  {
    "p": "assets/item_blizniak-Djo25ln2.png",
    "h": "838b1ec0879480504b3c7e319d713ee4d288aa7698bf0b41c8aab5f5653c6cd4",
    "s": 30704
+  },
+  {
+   "p": "assets/item_bocian-CkEqhtvX.png",
+   "h": "51202c6ab89201cee00635ded5fc0270b1fca0a27ebe2f3d602fecdcf262dbd9",
+   "s": 16876
+  },
+  {
+   "p": "assets/item_borowina-8O9QdccV.png",
+   "h": "2fef4e193745470b97a615cdff3f6b7b192a5aa3523ea5622b0e62ad4df7e2bd",
+   "s": 22613
+  },
+  {
+   "p": "assets/item_budzik-DdIB4_rZ.png",
+   "h": "7567556fb313ffd6b4f1d1fe8a6fffaa9b1900b9d0e23eb529d0d4b876c4b7dd",
+   "s": 23239
+  },
+  {
+   "p": "assets/item_burek-CwSVMjb5.png",
+   "h": "ebe3bfd96cba5eda5aa597f7ba68d643d978d2194b5b2c487136d74ba6d733f4",
+   "s": 24003
   },
   {
    "p": "assets/item_buty-D7Per-Nm.png",
@@ -2305,9 +2345,54 @@
    "s": 19180
   },
   {
+   "p": "assets/item_cebularz-CNDHsZ2v.png",
+   "h": "7b92572e93680336d6032e7aa1c55639d7aba448f26a6f9d9b7973eb9cd5c096",
+   "s": 26920
+  },
+  {
+   "p": "assets/item_chipsy-Bm5rPuxN.png",
+   "h": "ea888ddbd2b418a0bdd4058b641a84141d24869439ef21fc98d1a8d25729a25b",
+   "s": 25733
+  },
+  {
+   "p": "assets/item_chomik-K1QR7GKC.png",
+   "h": "8b96615e6d93a0d3a8bed50e332b7ceda690a1074d9225d522df3ce6413dd2c4",
+   "s": 30477
+  },
+  {
+   "p": "assets/item_cokol-CJwdK2xM.png",
+   "h": "37442731ba60fceebef8c0d202a363604ae6be3de63afce694210b636ec84aef",
+   "s": 25359
+  },
+  {
    "p": "assets/item_czarny_kot-DnPreD5X.png",
    "h": "cb2dabdacfbf2de8527116066ffe7b2e4a4586d969878f7edf24406eb50084a0",
    "s": 22008
+  },
+  {
+   "p": "assets/item_dancing-Deu_gb4B.png",
+   "h": "2d0316a8f400da0cd2c2375a8a567a58e23c941925a96ea6f26e2b19cf3c4154",
+   "s": 20262
+  },
+  {
+   "p": "assets/item_deskorolka-DG2SSjWp.png",
+   "h": "92cca5b43859d6c8ae56f7b9ea237680a511bb74b57841c20e7ca660d1a238fe",
+   "s": 20006
+  },
+  {
+   "p": "assets/item_dres-B2KjZPwP.png",
+   "h": "2b04f0c844a627faec878087aa5ff3362fc2ad680d2a4f21ffb0a25e43be7fb9",
+   "s": 27709
+  },
+  {
+   "p": "assets/item_dron-DhkRKnZq.png",
+   "h": "8bb5aae30c3808a6599d40adba6c06235dfffd4b9b4e58954ab0e3b974ea59a1",
+   "s": 15922
+  },
+  {
+   "p": "assets/item_dublon-Bv-Cv5tS.png",
+   "h": "9025ff42514852ab96c08c5ae5b4e69326242b3f89a882f5752e43850de7a1b1",
+   "s": 29049
   },
   {
    "p": "assets/item_duch-BiN6ZFP-.png",
@@ -2315,9 +2400,39 @@
    "s": 24591
   },
   {
+   "p": "assets/item_dzwonek-BJInQxUC.png",
+   "h": "6a6d1c8777a6a15666462ebba4d7619e1c118ab1b5daafae234331f8b32326ef",
+   "s": 21154
+  },
+  {
    "p": "assets/item_energetyk-Cs3rWQ5z.png",
    "h": "af250e39041667192cf41e6519391283c182d6c39a3d171782cba3aa75248263",
    "s": 27252
+  },
+  {
+   "p": "assets/item_farelka-CIT_GiyV.png",
+   "h": "b7b89c3382880a0eda5e88d1e3addbd9eaea25674ba966da9456d526ab2e735f",
+   "s": 25610
+  },
+  {
+   "p": "assets/item_firanka--GOJ7Yn4.png",
+   "h": "1f7edb6dcb35b421d9a3e1eaf9a93c9c12a11aa8bcb04c0ec39fddbc8460d908",
+   "s": 26685
+  },
+  {
+   "p": "assets/item_flaga_kolejarza-tfW-FtFy.png",
+   "h": "37129671933bc4c720705ee61a381e7640ea17958610d33c2767ae46004a59b2",
+   "s": 15860
+  },
+  {
+   "p": "assets/item_garnitur-D3UHTJ3v.png",
+   "h": "2e160156c30dcc44a94baa580345656f0edb709dd7efb80845c15af1df4aed8c",
+   "s": 24829
+  },
+  {
+   "p": "assets/item_gitara-DI3dHIOs.png",
+   "h": "07a90e792ea78a9f8d899df259694bbda8d670921a507ffb1c5231f3f29718c5",
+   "s": 19725
   },
   {
    "p": "assets/item_gniazdko-C4XqmZ24.png",
@@ -2325,9 +2440,34 @@
    "s": 23649
   },
   {
+   "p": "assets/item_gofr-BKgxOO-s.png",
+   "h": "fd566a72923a2ad5ec41d4b1ae1f58c4f235ac2963b112f1b22b120e5d149a9e",
+   "s": 21549
+  },
+  {
    "p": "assets/item_golab-DbVN0LI2.png",
    "h": "ce362e578de1e933fe2563689b7f5125f14fe3efdbfb8120438749d617485af0",
    "s": 24783
+  },
+  {
+   "p": "assets/item_golab_pokoju-Dde11HI4.png",
+   "h": "35a8800ad97683348bd4183392df9206a0cb9eb8b1196dfb2d685cb325cdc146",
+   "s": 27774
+  },
+  {
+   "p": "assets/item_grabie-DqKajRqD.png",
+   "h": "d1f8d2e978c00c1da5b3d875858aa4e6686d18eed9c70188636cb1886af62b4e",
+   "s": 17017
+  },
+  {
+   "p": "assets/item_grog-D-F2i-Yy.png",
+   "h": "2000723bbe461f41b40efdef4cabca36619cfdb66da7692f14a26d0745272b94",
+   "s": 26292
+  },
+  {
+   "p": "assets/item_gromnica-CkMPVy5s.png",
+   "h": "1fc3098026efe09992c6921d7a70c35fc9342359bcda8e40517b1b33e73079e6",
+   "s": 14637
   },
   {
    "p": "assets/item_gwizdek-B1_nPgP8.png",
@@ -2335,9 +2475,44 @@
    "s": 25752
   },
   {
+   "p": "assets/item_hulajnoga-DbP_DM3i.png",
+   "h": "f4f673e64e2c374071afb38f90a791b07298f6a09494c91c4df9055c3ace5e6a",
+   "s": 16182
+  },
+  {
+   "p": "assets/item_indeks-BQKn3RFY.png",
+   "h": "1e4c6378bbff648e4df82921cc20506fb3b446e9136561ad1d52182e6150e222",
+   "s": 22497
+  },
+  {
    "p": "assets/item_jez-BUNXgIIp.png",
    "h": "4af5abecf81aa153eb2d5f9f2f44d90bc883490fd4761cb879b3ae3b76682961",
    "s": 26543
+  },
+  {
+   "p": "assets/item_kaczka-CdevUxLt.png",
+   "h": "c339e1cb74610b6770e2c793a57bc744daa05a62568c4abb1c81347991cd2bc0",
+   "s": 21417
+  },
+  {
+   "p": "assets/item_kalendarz-DSvc5W1Z.png",
+   "h": "2802da83fadab4a0bb36e7c5a6057584814dbb98255252b6ea90bf41044b0128",
+   "s": 26610
+  },
+  {
+   "p": "assets/item_kalkulator-BzuUeTgo.png",
+   "h": "aea3a7c9e395892f3ed14ff743feffcd82754e58d343466b90f71441ccb5918f",
+   "s": 27484
+  },
+  {
+   "p": "assets/item_kalkulator_naukowy-JdqyXiqR.png",
+   "h": "6ee7df537d7957f796589c9ac88649952d35c39d7e8abd63628ad1a448c8f72f",
+   "s": 25209
+  },
+  {
+   "p": "assets/item_kalosze-B4XLct4G.png",
+   "h": "221b49477ffee2d7eec9312a9e5f31e7efcffbea978d272363f930430346a6a8",
+   "s": 21732
   },
   {
    "p": "assets/item_kamien-6vca0IQc.png",
@@ -2345,9 +2520,29 @@
    "s": 20904
   },
   {
+   "p": "assets/item_kapcie-Dx1hQe4P.png",
+   "h": "e963cdf4099de79e671852c68a366ec5d451693beec9f9441a00ed7335f0456b",
+   "s": 22478
+  },
+  {
+   "p": "assets/item_kapsel-BvMAGb8U.png",
+   "h": "2243052a0e9e72377e52db8715761dbf935e8c26da383d26a78353b6f99c4e50",
+   "s": 23808
+  },
+  {
    "p": "assets/item_karta_klienta-T5uLlO3e.png",
    "h": "6ce63f60310c92c3d92fa51de30f7ef08a28327b59964899ac97cc2cc7a1b0db",
    "s": 22356
+  },
+  {
+   "p": "assets/item_kartridz-CIeB9NaG.png",
+   "h": "2a4ad67f65ba3187f918a9de4dd428d1090b55e74f740e1c13b8015a4e378b3c",
+   "s": 23065
+  },
+  {
+   "p": "assets/item_kaseta-evJTGIwa.png",
+   "h": "6f92f87988569cec0b15c74a53566dfd2139553af7ca2d4fb3bdb92568d173e8",
+   "s": 18736
   },
   {
    "p": "assets/item_kask-sXfj7rGw.png",
@@ -2355,9 +2550,24 @@
    "s": 21414
   },
   {
+   "p": "assets/item_kask_nietykalnego-CvStxIPR.png",
+   "h": "6d0b305bd6407147f87c3c9cefe7a7d6678f2230f38acce9fc9120914312c179",
+   "s": 27459
+  },
+  {
    "p": "assets/item_kaszanka-Bbp-YZaG.png",
    "h": "c0c91ead75bfca75a1f3eb12218e7bbd1c3db59d494b9de3c5327388000eb045",
    "s": 25086
+  },
+  {
+   "p": "assets/item_kawa_automat-CqsdkmwA.png",
+   "h": "f8a690e5e54451d7f955398d96ea4b34a80b35602b3b37994e62039a2bbb532c",
+   "s": 20273
+  },
+  {
+   "p": "assets/item_kawa_o_3-boO2ywYt.png",
+   "h": "29049d4b8114a0a99e2cbf39cfcb673b1d634bc04a1ac2d3454f83cd0973192f",
+   "s": 21943
   },
   {
    "p": "assets/item_kebab-CMx72eWm.png",
@@ -2365,9 +2575,64 @@
    "s": 25921
   },
   {
+   "p": "assets/item_kettlebell-jMmYB6bX.png",
+   "h": "bdfb23a460c2aa3f9bc77a58799b24b8bbe3d462e8d1c0563c3ddc5a42a873b7",
+   "s": 23354
+  },
+  {
    "p": "assets/item_kielbasa-DqQDJVDo.png",
    "h": "7729b622dcecb4e748411fd88aa854c901a400bfe994ea24897ea8b922b8adaf",
    "s": 18089
+  },
+  {
+   "p": "assets/item_kij-CEchGn5l.png",
+   "h": "139e05df17896c88858f5b0cb23f92222dcbf76079b3fb62d89506b08ad22c31",
+   "s": 11632
+  },
+  {
+   "p": "assets/item_kijki-BNUoXCbT.png",
+   "h": "d21825ea7d06ad750e2550680aed95bec89c2e5a434902a643f792e1f7b279b7",
+   "s": 15294
+  },
+  {
+   "p": "assets/item_klatwa-CczbTkzd.png",
+   "h": "c894180e7b38a1abfe00d8a14477e897d96a34851ee0be4c5475423d374adbd7",
+   "s": 25173
+  },
+  {
+   "p": "assets/item_klucze-BMnuzBCH.png",
+   "h": "0bf58c35816e60031aff31bed61477ff19355c8b6946c51664613c23a55229f8",
+   "s": 23583
+  },
+  {
+   "p": "assets/item_kluczyk-QJfF6KY0.png",
+   "h": "db3fe0c13128b2d556eaa18994968b9ee7d9a5bc136fc6e42b8876a8b67f80e0",
+   "s": 15270
+  },
+  {
+   "p": "assets/item_koc_elektryczny-BMJBJ2nE.png",
+   "h": "43729fb4eff7f2ece2aa7f98606dc0644b5fd607aa63d8878a32738c3b22e78e",
+   "s": 27262
+  },
+  {
+   "p": "assets/item_kolczuga-CPyDZff7.png",
+   "h": "3abd74dcfdfdfff215d90df57e31cc3bb8806e6b451a669393a12bd45fc0e305",
+   "s": 31579
+  },
+  {
+   "p": "assets/item_kompas-BtzRPFv6.png",
+   "h": "72711cdda33e2cb477c2c43de80a71fb4eb47e97258621541907088656a4d5a9",
+   "s": 23455
+  },
+  {
+   "p": "assets/item_kompas_wojskowy-CtJhOnnd.png",
+   "h": "23995edeb390ec8624eef1d7e5ed55aa41bce315e8ab846a78fe1fa82c4cf5b2",
+   "s": 19762
+  },
+  {
+   "p": "assets/item_kompas_zeglarza-Bu8qz7UC.png",
+   "h": "ba63abaa853e1b38d7831aeb96e35b28f28e219d32c9742eca8081720c1c6e73",
+   "s": 27216
   },
   {
    "p": "assets/item_kompot-D1MEHtiw.png",
@@ -2375,9 +2640,24 @@
    "s": 26108
   },
   {
+   "p": "assets/item_konfetti-Dx44z4VF.png",
+   "h": "4d6b2c4f15574838e5abace4ce35429308351497f9d9dbbeac451205a8daea17",
+   "s": 23122
+  },
+  {
+   "p": "assets/item_kosciany_amulet-Cb5WWiDt.png",
+   "h": "1dcfe5ab5321bda2cb93494d36fc40ac4cadf91d1512ecbd36ee063abf9bde23",
+   "s": 17664
+  },
+  {
    "p": "assets/item_kostka-CgMotiMM.png",
    "h": "0650d62891cc7053da7033ae8b5b1d9343efe58f10d38fdf2f34329932c8af65",
    "s": 23839
+  },
+  {
+   "p": "assets/item_koszulka-Bl75cDMW.png",
+   "h": "a06cbcaf0d461c6e0ad90f05601b9eef60faac06edbed358d88bd7d7195c2ea5",
+   "s": 24780
   },
   {
    "p": "assets/item_kot-77IgyR2b.png",
@@ -2385,9 +2665,49 @@
    "s": 24545
   },
   {
+   "p": "assets/item_kreda-DfZalZAe.png",
+   "h": "c6d8652f24ef11eb41b644d2272ef479cc0b3159ef20e8e9fac44517452b3f71",
+   "s": 18843
+  },
+  {
+   "p": "assets/item_kret-Cr0tyIfx.png",
+   "h": "d995ef2252154daa909fe27ebc623aaad4001334e02ff05c067e6abe6a2112a0",
+   "s": 21217
+  },
+  {
+   "p": "assets/item_krzeslo-CARNb3h1.png",
+   "h": "5d86b3c74cfbb4b93a8fc05328c59be1c5d9ca04d5aa4c4db1bc3fd88d56fd59",
+   "s": 20542
+  },
+  {
+   "p": "assets/item_krzyzyk-CVsfGnbZ.png",
+   "h": "ac7d46ba1715772adebf16c9d4427e81ef9289d83fe5b565c7ba2a836f0e9499",
+   "s": 20607
+  },
+  {
+   "p": "assets/item_kubek-BVpELocK.png",
+   "h": "171c57ff70c4001dcfa401e781aa6888b8c0e22a1da9a027ee0b564af51cfce9",
+   "s": 27749
+  },
+  {
+   "p": "assets/item_kukulka-Rmfp5Y1U.png",
+   "h": "15c48581c5c27ad6d3f17d4aabf879ad43a174e6455ee66f7991fe55b586bd76",
+   "s": 22391
+  },
+  {
    "p": "assets/item_kupon-BlgFC0Dz.png",
    "h": "c3344186729fa7033aedb741f0d0871f3926aef04a35a3184420e518d17b82c3",
    "s": 24962
+  },
+  {
+   "p": "assets/item_lakier_paznokci-Dm54Rh0p.png",
+   "h": "a0e71ab4cc53413daf38e1136534d3f7bb80a5e1bdb7cc22418459cf683822b4",
+   "s": 18959
+  },
+  {
+   "p": "assets/item_lampka-BZb_yBIw.png",
+   "h": "1632e6721d018be14fd8983ea6661849178ba502841fbb107ca2c59c5d286dd1",
+   "s": 27966
   },
   {
    "p": "assets/item_lancuch-CvxP1eii.png",
@@ -2395,9 +2715,34 @@
    "s": 22245
   },
   {
+   "p": "assets/item_latarka-CrWATmdK.png",
+   "h": "c749856fd3b05decd015172e5aa0a733a1ddfa7ba3196e6036e8a1e58b9fb56a",
+   "s": 24017
+  },
+  {
+   "p": "assets/item_lizak-C_26ZggO.png",
+   "h": "43fefff35a87eb7a68e1fad91ff85e9e47615b89b56a07bf558f869ea65ffc26",
+   "s": 17795
+  },
+  {
+   "p": "assets/item_lodowka-B2DcWQ9a.png",
+   "h": "af2c17cd24f98dc3d7543b142a306ed2b85d818bd0ea3a9f48463b6207b4eae9",
+   "s": 27318
+  },
+  {
    "p": "assets/item_luk-CT_vC6Ba.png",
    "h": "08265007876fb17de67e78c875ef1967982580cb6e4cf47a407dee2238f43fd8",
    "s": 10138
+  },
+  {
+   "p": "assets/item_luneta_pirata-Y1n_wMrZ.png",
+   "h": "1ef4d5725ae1db139cfa5e03c87d1e387a069fea3a9c60626b4c92bdb243c3ae",
+   "s": 15889
+  },
+  {
+   "p": "assets/item_lupa-JCsUmiSm.png",
+   "h": "38bc8299444faad69e3e7ecc7243b1ff8eface10d40b4df7ca5bd0a8a05e0de8",
+   "s": 24559
   },
   {
    "p": "assets/item_lusterko-BO8JbXd3.png",
@@ -2410,14 +2755,94 @@
    "s": 23580
   },
   {
+   "p": "assets/item_magnes_neo-CbOyadtV.png",
+   "h": "d59a877d7d43fa7b89781b4437c7b402feaf7ebf62dfd9296baeae441bb83296",
+   "s": 25590
+  },
+  {
+   "p": "assets/item_mapa-DvwJr53S.png",
+   "h": "bad81cb48493d8a24b15b0eb8e5a5e2c591ebcaef24b87ae8ed701e50513b065",
+   "s": 27324
+  },
+  {
+   "p": "assets/item_mapa_latarni-v7ONzvoV.png",
+   "h": "f145234cc356c98773a231f39d306a353d67144874bc7383aad521ccbeb6351c",
+   "s": 29737
+  },
+  {
+   "p": "assets/item_medalik-zhelOR66.png",
+   "h": "2a0aea181e9db09030ef35635d9540629f2295facf9d1eff7bdc2082dd185d28",
+   "s": 23910
+  },
+  {
+   "p": "assets/item_miecz-3TNjMf0L.png",
+   "h": "e40a6762995bd09ba528d21b7f90169442e40e2f8b425f11720722880bffd1bb",
+   "s": 13953
+  },
+  {
+   "p": "assets/item_miecz_najemnika-Bv_qHwvS.png",
+   "h": "0c9be4f03154f2619b9ab7ebd36bc034d147af9b0103599574714880a7df4e6b",
+   "s": 14263
+  },
+  {
+   "p": "assets/item_mielonka-D3f-U_Am.png",
+   "h": "8a1f5b42da9f709a5feec8288f4b45c34b618db79a674b97c47d251ddcba7726",
+   "s": 27820
+  },
+  {
+   "p": "assets/item_mieso-BMXaVu2U.png",
+   "h": "36e195caf916ed601fa24ad1952c8b2cf8cd223762ac0d691a0ccae40be6e300",
+   "s": 19010
+  },
+  {
    "p": "assets/item_mikstura-DSH1P4nE.png",
    "h": "422b2e885fb7ac095a34fa8ca4f8116b2984718979bfd245bbb657c5dc5a28fd",
    "s": 25427
   },
   {
+   "p": "assets/item_mod_bateria-CBiuKqxF.png",
+   "h": "651c40f844930ca9d2264455dcdb296f70a66ed387d68bc55842345b98afe729",
+   "s": 18392
+  },
+  {
+   "p": "assets/item_mod_sopel-YZaoCh-b.png",
+   "h": "3ada70b06aaad57f808b712314988e2211a8e931961ed10964dc6cc6f6074d97",
+   "s": 10258
+  },
+  {
+   "p": "assets/item_mod_trutka-DL9v_3yW.png",
+   "h": "aef04afd7ec0308af3a0621587f8f6558d7242e67b0072c97dd63043110c35a0",
+   "s": 25183
+  },
+  {
+   "p": "assets/item_mod_wegiel-Cc00tmdE.png",
+   "h": "fc4d33dc741918778e3f7de72fa924a131deba2535e4f9bb7124b739d3672b56",
+   "s": 21426
+  },
+  {
+   "p": "assets/item_mundur-BIxo_TZR.png",
+   "h": "e306d7e48eabfad5880af26896e805b0459c5d7b60b5ff6913c027192c5be031",
+   "s": 27081
+  },
+  {
    "p": "assets/item_naklejka_tu_boli-C7KyNpeh.png",
    "h": "ce6303ee3d080f69f1374c5b69f16340b594164d3b7f38ff713d87aa516f5cc6",
    "s": 30565
+  },
+  {
+   "p": "assets/item_nalewka-CIuYlsX7.png",
+   "h": "cc69c0acb119f52a571e9ca476b2a71aa026c2d57bcda0631d3802f946f62b03",
+   "s": 17785
+  },
+  {
+   "p": "assets/item_obwarzanek-Iz6FGaZY.png",
+   "h": "2dcda1fe24e269a428df21a6187b3523ad2a18d0d56df411b09fa2b9628511d5",
+   "s": 28930
+  },
+  {
+   "p": "assets/item_ogorki-CdmNFyJW.png",
+   "h": "c42afa51174e45b37847a9b910d0a866c97b8e11c2dedee8894ed051e4e8b957",
+   "s": 26659
   },
   {
    "p": "assets/item_oko-DmfKf7dN.png",
@@ -2430,9 +2855,54 @@
    "s": 12899
   },
   {
+   "p": "assets/item_okulary_premium-DqxZ1xLD.png",
+   "h": "53260968d5e66888c620b28becaac338a5f55dd42d1800c1a4db8dac2ab2d66b",
+   "s": 12309
+  },
+  {
+   "p": "assets/item_oranzada-C4de7hKj.png",
+   "h": "5f9767e54ba4e3f4f85904e18d4ff62c0db56df69745ad1b9a44bfb8303d322a",
+   "s": 25154
+  },
+  {
+   "p": "assets/item_packa-B5EQPocg.png",
+   "h": "36c8737549962e874a0263c44f3ce43544a08dba44d6fc6e6d638d7b5ee69c47",
+   "s": 11577
+  },
+  {
+   "p": "assets/item_pajeczyna-BZyrTdDW.png",
+   "h": "ba0e1a938a71c7abbfbb5e42f6d8495ba256f5d477144dd514b6a1b3cb839ea5",
+   "s": 19683
+  },
+  {
    "p": "assets/item_pancerz-Ckb2FqoG.png",
    "h": "dc225f2793c84d9c4e1ea9c07570fde672c1b104e268645758000f628e1f2f9d",
    "s": 27904
+  },
+  {
+   "p": "assets/item_paragon-D3tJGGLp.png",
+   "h": "d1a36f3b7c0f1ea270a06015683bbcca8e9444a5c758360224d10da8b19c6000",
+   "s": 23328
+  },
+  {
+   "p": "assets/item_parasol-B2n5xj4H.png",
+   "h": "44cc1c036906c32237aba08a89c080c329a2889102609bb8dc31b975d6d19ed1",
+   "s": 21573
+  },
+  {
+   "p": "assets/item_pazur_smoka-tUzajBh-.png",
+   "h": "da7c8144379f553abd334e52ac8e33047dd02a4d162c565ca642dc188d289191",
+   "s": 25845
+  },
+  {
+   "p": "assets/item_petardy-ChvdqboW.png",
+   "h": "e66e492fde638629e622340abda9872bf8c92bb50fea9d7b1f01cc428ccfdb35",
+   "s": 24633
+  },
+  {
+   "p": "assets/item_pierniki-CKEncnlS.png",
+   "h": "05c0c908bacf17021e650fc2e62f7f59521ac6a9c4318da4ba928e1b4abe9823",
+   "s": 23374
   },
   {
    "p": "assets/item_pierogi-c9o7yhA7.png",
@@ -2445,9 +2915,34 @@
    "s": 26216
   },
   {
+   "p": "assets/item_pierzyna-vXxMyFGe.png",
+   "h": "2a1d055d6fedaad9ebfba5b0da3a2c3e968284c4df8a7c99cf5c2374a29b0167",
+   "s": 29102
+  },
+  {
+   "p": "assets/item_pilot-gJWwK9cE.png",
+   "h": "ec313ef1631f70baaa0d06cf0b9adaf15011a2bcef9d2441cd9c23c6ee81a7bc",
+   "s": 18993
+  },
+  {
+   "p": "assets/item_pioro-DZIDQpvn.png",
+   "h": "fa31eed18d4f9b9eb125ddcf4e05991d59feafba2acf991276d56f61ccedaf2f",
+   "s": 17753
+  },
+  {
    "p": "assets/item_piwo-basL8-G5.png",
    "h": "6c01d5f67d85424d329c529fb582c8abe5044949772f9a61a04de5c6431221b3",
    "s": 25814
+  },
+  {
+   "p": "assets/item_plecak-C9GNNZmk.png",
+   "h": "e01e9142c279700842d884eebb9e4631a6429b63133cf9223552a16942a49a35",
+   "s": 25527
+  },
+  {
+   "p": "assets/item_pomidorowa-DKtn3n-i.png",
+   "h": "d99d2cf305543bfbddebf2b7e29a681a3e55988bb9af113908265c3b7e345370",
+   "s": 25964
   },
   {
    "p": "assets/item_portfel-DPTGmjAi.png",
@@ -2455,9 +2950,49 @@
    "s": 25949
   },
   {
+   "p": "assets/item_powerbank-CpdZv1b4.png",
+   "h": "68ef9ebaa34f85b4f3e6da9c1ed6297bbdc94101e3fb70b23353a05b0208960e",
+   "s": 20426
+  },
+  {
+   "p": "assets/item_powiesc--GDDOWz3.png",
+   "h": "1a0946da1e2983b255f91fc357b437bfb111aaa4c5b656a4399e743fb2ca17e2",
+   "s": 26568
+  },
+  {
+   "p": "assets/item_proca-CQnq6u48.png",
+   "h": "3c752032fc1ef73aec75856f0ec42e66c5be63a59586ff5b8563734927679d19",
+   "s": 21822
+  },
+  {
+   "p": "assets/item_pryzmat-cB8DG4tM.png",
+   "h": "d906602bb4357fcb93b7168b6504d956a75df1776eeb9d24367e3742837c880a",
+   "s": 20397
+  },
+  {
+   "p": "assets/item_radio_tranzystor-LLkDVz6H.png",
+   "h": "3fa6ecec40f4bdda81f21402d8d95bd1f6313acd2ae7db3efd01e6e2e6aa2b0b",
+   "s": 28535
+  },
+  {
+   "p": "assets/item_rekawice_remiza-Cm1l9_np.png",
+   "h": "c727f0d84c5e7757de12a08ee11a8d413a3e535b01d93dd0fb6e1651f24c1316",
+   "s": 24920
+  },
+  {
+   "p": "assets/item_rosol-DHwJPhwN.png",
+   "h": "2aa16019b5fd9066ba759b08d458af64d22cdff476f7a96fbc0e65aa676633cc",
+   "s": 24008
+  },
+  {
    "p": "assets/item_rower-ChjImrRi.png",
    "h": "4c43da31078d692c8151fabf721f5a379680282c33e3cfe099cd6cf4de510314",
    "s": 27761
+  },
+  {
+   "p": "assets/item_rubik-Bi0s-DSy.png",
+   "h": "0b73d686e1c78b6ff138f44c28d6a27c47f062f9d81860e32b5a0e5a238c07ac",
+   "s": 24153
   },
   {
    "p": "assets/item_ruda-Nyfm7CRD.png",
@@ -2465,9 +3000,24 @@
    "s": 27150
   },
   {
+   "p": "assets/item_rum-Dp7bb3Lk.png",
+   "h": "42bcfa7e00a03e726577d288dd8fc775374f517041724a2bd6304ce7b4f74d8b",
+   "s": 22143
+  },
+  {
    "p": "assets/item_runa-DUAIRcJk.png",
    "h": "50de69c995eb68eb735ee58f5dfc687887b2d7bde29236d4a1814bc68cfe209c",
    "s": 23036
+  },
+  {
+   "p": "assets/item_runa_swiatla-IquwMftS.png",
+   "h": "0a0b70643b3efac591884e2e0e292df04375a85d8c32ecc14b579e0412b7859f",
+   "s": 24148
+  },
+  {
+   "p": "assets/item_ryba-B-YZ2UdD.png",
+   "h": "3e34687e19b553a5d24a564e83099dc0ea37485eefd6d5055050be2fb8730c16",
+   "s": 22503
   },
   {
    "p": "assets/item_rybka-Lr7ztTO4.png",
@@ -2475,14 +3025,74 @@
    "s": 29173
   },
   {
+   "p": "assets/item_sakiewka-DAsL7qrA.png",
+   "h": "5b28e18d754c3786975b8418106b120203cd788fcc76694383233a4e4ed630e6",
+   "s": 27484
+  },
+  {
+   "p": "assets/item_sakwa_kupca-CmYXv5Ft.png",
+   "h": "ea66312dda9c82be570d82dcbb248fd62e6f7f11a9e25a8d6cf64581520ef992",
+   "s": 29838
+  },
+  {
+   "p": "assets/item_sanki-WFziYKnk.png",
+   "h": "b7ec6cc2eb7ad7cf549e9907d38dc6699f3adb4073bdf72d02f0883f3e63ac66",
+   "s": 20955
+  },
+  {
+   "p": "assets/item_skarbonka-XIus7D_o.png",
+   "h": "ff8fa5f3c252448375f0942ff09a92c5f46515780415330b38e9d8b1e0a0fc01",
+   "s": 26127
+  },
+  {
+   "p": "assets/item_skarpety-JlUH4KSb.png",
+   "h": "16a5b005dfb5711ddff1929ab495ac2ab9f22147f1d489d89759de6c7d52d53d",
+   "s": 26196
+  },
+  {
+   "p": "assets/item_slonik-D0ebqah1.png",
+   "h": "54aefab6518e8980e08dd3d1e38df2e0e7eca4b035f0a77422be688494ec9698",
+   "s": 23386
+  },
+  {
    "p": "assets/item_smalec-CEEK0sJx.png",
    "h": "51b706b5bd9e457608439c36a52d63f0678826447e12375a38b2d5d4f6a39b13",
    "s": 26329
   },
   {
+   "p": "assets/item_sol-C5I1r5zV.png",
+   "h": "61984e086ab72537c7c20dcc8283dab4cc942a4b38c0223eaf0ff586460a57ff",
+   "s": 28127
+  },
+  {
+   "p": "assets/item_sol_tezniowa-B3rISJNM.png",
+   "h": "75f697d2c1a5423958ccab92e3378e3e8ac6492dbe95dddcd4abe94a002d7617",
+   "s": 26205
+  },
+  {
+   "p": "assets/item_sowa-5LODFOeP.png",
+   "h": "2ede18ecca9705afe0a9bd3d2b2cbf6fc708c9188332efb9be2882380f6ef0b2",
+   "s": 22933
+  },
+  {
+   "p": "assets/item_spodnie-Dt9IZNug.png",
+   "h": "e2d46df30e71e936fa64bd835760ed41995c33c1cfee40cc64ae8ef4b2268d2d",
+   "s": 21004
+  },
+  {
    "p": "assets/item_sweter-Cb-Q3vUA.png",
    "h": "610608fa28cae9123f7af45aac165d2ccafe6894fc18bf3f9f2b70eec5f59df3",
    "s": 32649
+  },
+  {
+   "p": "assets/item_swieca-CC-7ED4O.png",
+   "h": "3aa8a06dcd6e89467b2612982089f95688ad6a65370e0b16159434ad9987f10a",
+   "s": 20235
+  },
+  {
+   "p": "assets/item_szalik-BhXLb0Gi.png",
+   "h": "84d69ceb8401eeaacb11a7b8482b6d02e9b01c879412d8a8b08391b02d9cb329",
+   "s": 23605
   },
   {
    "p": "assets/item_szkaplerz-Y-irBDNa.png",
@@ -2495,9 +3105,39 @@
    "s": 18478
   },
   {
+   "p": "assets/item_talia-CTtkwXxD.png",
+   "h": "b19b20939bc2abb806a4a395b2af663f070c8c4ae8d4dcde367064e309a8640d",
+   "s": 24778
+  },
+  {
+   "p": "assets/item_tarcza-InGyW8Zk.png",
+   "h": "8df2b80ac85d46aa085d67d38e5f3b685f879210fc4769a22baf199b37d5945c",
+   "s": 23378
+  },
+  {
    "p": "assets/item_termofor-C1UJ337n.png",
    "h": "67f34270cf94f04c5b91213775840502ba056759bb65e2d0c12af7b3157135fd",
    "s": 22878
+  },
+  {
+   "p": "assets/item_termos-DXEf9-Xl.png",
+   "h": "cad0c3be99660722113ee9253d8783559649e8b2aa6190f5edb5a4790b6b7c0f",
+   "s": 16105
+  },
+  {
+   "p": "assets/item_trabka-B3qeI08c.png",
+   "h": "ae1673beec91a3bae501c333b70d5d9ff71674cede6691a1934fbc5275df1fb0",
+   "s": 18634
+  },
+  {
+   "p": "assets/item_trzy_piora-AN76340h.png",
+   "h": "c1cd34b13bfb037ca7c7f79161d047857a0417b91e63e8fb85a498b9d1449c08",
+   "s": 26776
+  },
+  {
+   "p": "assets/item_uszatka-CrsHzsR5.png",
+   "h": "5aa9f71a776bac2ce87f2172335a54093ad0248b8bf02e63d4ce797fbfa3d5bc",
+   "s": 24885
   },
   {
    "p": "assets/item_wedka-Dq_Uw-nP.png",
@@ -2505,9 +3145,54 @@
    "s": 12260
   },
   {
+   "p": "assets/item_wiatraczek-C-iNtOkF.png",
+   "h": "4f09af1705521802668d3e8382d33d55dcf2012dbbf1d9c579df0147784dfe28",
+   "s": 14476
+  },
+  {
+   "p": "assets/item_wiewiorka-Cfb0ygYq.png",
+   "h": "19cdda7be4355495823e841b7b15ac4ffd1be2aaa79d6e06e20b7c9f341daeb9",
+   "s": 27298
+  },
+  {
+   "p": "assets/item_wirowka-CDpI0Cuq.png",
+   "h": "cbbd913ecffaf3745eafc0ffaa328f8560d28440852a686daef1dbbc61ddebcf",
+   "s": 17169
+  },
+  {
+   "p": "assets/item_woda-Ba0sqfDN.png",
+   "h": "a12c55a3d4cea73db843d4b5de095f01679ebda4afe5220773749f341bf9827a",
+   "s": 15318
+  },
+  {
+   "p": "assets/item_xardas-KkgqPhWM.png",
+   "h": "f869340d6ebd93bc8a758ae05cea1cdd1a90b0d9f421fc89729f819b427bf318",
+   "s": 26529
+  },
+  {
+   "p": "assets/item_zapalki-8aZ1ViH5.png",
+   "h": "030192e5ec1b39c757ab456a09b82ba2a1d70e0d6c63a0c9705eea27c049a485",
+   "s": 25109
+  },
+  {
+   "p": "assets/item_zapalniczka-CSjcyMKt.png",
+   "h": "cdc123532ea5030b9e57c0b842f19bded7d486fea57ba833bb70fa931f8fd521",
+   "s": 19627
+  },
+  {
+   "p": "assets/item_zapiekanka-w_4tveo8.png",
+   "h": "e15a35cb59aec58c28a0de5a9974a6eb9aeb5327b6518578f4f8d69a0b9db663",
+   "s": 19191
+  },
+  {
    "p": "assets/item_zbroja-BSwSwbDh.png",
    "h": "882cd889ed74a457118c9242ae827cb20d7d892174ae1a92aa8701ed97cb9520",
    "s": 27873
+  },
+  {
+   "p": "assets/item_zdrapka-D0bXJ5H9.png",
+   "h": "67537ce966ca09c850a8894594140615b1bc4627d6f915272aea021c31f0c9b1",
+   "s": 24735
   },
   {
    "p": "assets/item_zeszyt-CKjIwzpw.png",
@@ -2530,9 +3215,19 @@
    "s": 17889
   },
   {
+   "p": "assets/item_znak_miesciska-CtUCpHgM.png",
+   "h": "1e7b49834a728e92f978f6fa5ccec96a50a8459109e8ed9e364b155a1458f99a",
+   "s": 27054
+  },
+  {
    "p": "assets/item_zwoj-CCHSdaMJ.png",
    "h": "c373d38bb2ad98c77ab337e827677f7abad26c0fcef3643bbdf491f2acc4cede",
    "s": 24922
+  },
+  {
+   "p": "assets/item_zwoj_lodu-BY7w7kko.png",
+   "h": "499e4c2a758d75d76e334a76ea3636328a9d1d52cfea6d625aa68e6906482d5c",
+   "s": 27964
   },
   {
    "p": "assets/juras_bark_boss1-C4g595YP.ogg",
@@ -5030,23 +5725,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BxVI6CfL.js",
-   "h": "1cde3892c25dcaabe1d64b8e2534caf6e49d26350e49c42e68b691720f8a19b0",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DYaEziOR.js",
-   "h": "70eb82541091695cf2d90c1e7de7f59fe86a389533712c7f9742bad8e95a99d1",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-bJKLHVSM.js",
-   "h": "923a050472035751bccd38f0a23ed85f0cb47c83194e4403839952c7cb0c85fc",
+   "p": "assets/web-BEf0-wQt.js",
+   "h": "ec7467e973f2fd9aed9b43c812adefc482830ba0d1c80b284b41fdd03dcd728f",
    "s": 842
   },
   {
-   "p": "assets/webworkerAll-Bz2pZ8CH.js",
-   "h": "40a77b67e36b7656b79e9ed778c542b820c6c9cf7630727d0a27d92ddd0794c2",
+   "p": "assets/web-BUMP9Fe1.js",
+   "h": "21fc9436d0caa00a1f794075e18700517604b9dc442863b68ad9d04347dbdbaf",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-C5u_AL_7.js",
+   "h": "017e9f78129b4bad5a4efa0cbde555edf65083b887b836793fb1d40accd3c50b",
+   "s": 1245
+  },
+  {
+   "p": "assets/webworkerAll-la9R9XjN.js",
+   "h": "28db2ba826c3d7d814de9ea9665878cb0a5db0bdbfbc841bfec88996d5b83c3b",
    "s": 15989
   },
   {
@@ -5076,7 +5771,7 @@
   },
   {
    "p": "index.html",
-   "h": "7b9bc7559cbbb3d972ee24960bce12dfab493a3d7ca0dcb6abdc81307905db1d",
+   "h": "6160b82f7f968d0bc480031ae4a87e475edbfd2f090400c3b7ec36516d054785",
    "s": 493
   }
  ]
