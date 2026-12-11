@@ -1,32 +1,32 @@
 {
- "version": "0.12.190",
+ "version": "0.12.191",
  "shell": 1,
- "notes": "Przetarte mapy na karcie postaci",
- "date": "2026-12-11T15:15:46.933Z",
+ "notes": "0.12.191: Statystyki zamiast Rankingu",
+ "date": "2026-12-11T20:21:48.498Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-C6LwSRX0.js",
-   "h": "fd78ac4cf8e5d565887adb09039608106ac61e02f97513223fee70e1ab86ce2c",
+   "p": "assets/CanvasRenderer-CHmd6Rxs.js",
+   "h": "7311447faf3d25b60ae8a7ebf31a3c5ecb8daff9a0575586188a9de1e7b00851",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-B0IFtbec.js",
-   "h": "ff53f804f480d2ed615228c37ec170f08364f34fc37f890e72d723c919efa9f4",
+   "p": "assets/PixiRenderer-B61j4CAg.js",
+   "h": "c5103971b575997f0509d2bdd2cde79371dbab8a11ee2953dce635d2f7adf62b",
    "s": 438737
   },
   {
-   "p": "assets/RenderTargetSystem-D0PiM29q.js",
-   "h": "a1c4f230ba6943a33e4e753a792f2f85c7441f0683ecd9242f1914ea9d08ddcd",
+   "p": "assets/RenderTargetSystem-Jywj9aF9.js",
+   "h": "29a7723167838f3f6f9d6dc1182a20753ab13a61725afc4cac4d1d9e14402c0d",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-DGi7Bqjk.js",
-   "h": "7a1279b9f028a75706bf6eb547dff8bcdfe185facff0111eb44da4c84619b6ff",
+   "p": "assets/WebGLRenderer-Cc74X6Zo.js",
+   "h": "68ec2b8fb2232726d9ea0c7e616b809a6d30af95a444035ede04f68f1c3ba0ca",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-BjodFxfM.js",
-   "h": "aefe5a964a54e86d213074624f225f9adbaa1232bfb02e6bd9bfa6412400260f",
+   "p": "assets/WebGPURenderer-B7plE2r3.js",
+   "h": "a834b46d4d75b9de49aaf057468a664a198e5621eacf6250992b04208ddddc12",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-DwzCjwId.js",
-   "h": "b7e419ed43f70bd94e2cd06cdac11fb4619538d638bbba6293c4e2e20b2e53af",
+   "p": "assets/browserAll-DEL-j7Yw.js",
+   "h": "776154d641a8ac57636c62d39f35408f20aa0e8ef3cc312a6144edf43cd53b9a",
    "s": 44024
   },
   {
@@ -2305,8 +2305,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-DNqhGCoT.js",
-   "h": "b04371883cefd347d74cca18af855b9859214413168df6161c25038303387a19",
+   "p": "assets/getTexelRangeRects-Uydsf3EF.js",
+   "h": "43d35b35db4c1738f71d4a179c10b1fceb31d465f3432b9f289af90bd915c521",
    "s": 10380
   },
   {
@@ -3270,14 +3270,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-B_Znfv2L.css",
-   "h": "f60e486739a70658a198a219f6b452fbac4356797791dee2d8080fe47de58ee0",
-   "s": 161571
+   "p": "assets/index-CjKvR7-m.js",
+   "h": "992c23de704fea7ca0957873a10e9538f1c765a2a59ae06627b332ed1fbd8505",
+   "s": 1712347
   },
   {
-   "p": "assets/index-DDhPqKzh.js",
-   "h": "7d8ac26f5c8e8f51e7d41011ab51c75b5aef6365be5f59c551cd78952a6e1e6f",
-   "s": 1703450
+   "p": "assets/index-_UFPVb5y.css",
+   "h": "d71287d1177d1d2ae21fa32174f58e3195e5ab530569b47a97796662bedd2938",
+   "s": 166769
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -7500,23 +7500,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BqbQOJ2M.js",
-   "h": "d101199884f2fae34d5daf8112590c2ba58f75e45146c34fcdc73d67dd6d72e6",
+   "p": "assets/web-BGc7-Gh1.js",
+   "h": "405a051bec39e3c9ea5985e90987e1ad2735775e86bfb2462b1e48637a0f4a35",
    "s": 842
   },
   {
-   "p": "assets/web-Clsqz3iQ.js",
-   "h": "358b8dcf7d751d9ecbac5d3dd54d1a5bb289dd9191d54b02c727b187ba39868e",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-N74dga5x.js",
-   "h": "8b7691f3980a7a8f47fecbd2c9c69d3889848d54368346053ad2e386c3aba41d",
+   "p": "assets/web-C8_W17v1.js",
+   "h": "c40845a335f737fa1cd261e36684c7616f35bcdde6c45093cc2d66b7bb8a4bb4",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-DyOh0t6b.js",
-   "h": "1ca7b92f2fde2883e34b3111a1eef42736bc6e83e30e8273420213f3e4e98228",
+   "p": "assets/web-ChlTkVw7.js",
+   "h": "7ad913ae3a560fb3382637281f27f3bc1cef2c00459bfc10d0f909404da67875",
+   "s": 1245
+  },
+  {
+   "p": "assets/webworkerAll-DgiBJAqd.js",
+   "h": "3a48b47d93f6a24558fab52d876d4fdcd3174e4bc38f6a07c118daf8b40425ff",
    "s": 15989
   },
   {
@@ -7606,7 +7606,7 @@
   },
   {
    "p": "index.html",
-   "h": "ab83ea6c85ebd0d7dcf9bcd3df8fc614ecfbbc77a19bec83f2b801ade987c2a2",
+   "h": "b4936004b557ff981f73f52c7eb91fa4ea2ea4374f220244809e759360bd6f7d",
    "s": 493
   }
  ]
