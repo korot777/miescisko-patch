@@ -1,32 +1,32 @@
 {
- "version": "0.12.192",
+ "version": "0.12.193",
  "shell": 1,
- "notes": "0.12.192 — grafiki z listy 9",
- "date": "2026-12-11T20:42:06.461Z",
+ "notes": "0.12.193 — malowany HUD",
+ "date": "2026-12-11T21:00:05.663Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-DJgo1tyh.js",
-   "h": "da073ff1e8410e7de2a1c7b5618d511178ca7b617be8761d2ed586bf7b102cf5",
+   "p": "assets/CanvasRenderer-Cebx_Bp0.js",
+   "h": "d27c0737ed55b691867bd703a426cd84b8192e3416f031cceb1d588a2c4b732f",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-BduwyTOV.js",
-   "h": "7585c5e0690869bea491e33995e0f323abebe04649b996a65e23de2a0917f947",
+   "p": "assets/PixiRenderer-DxLbvUtd.js",
+   "h": "f546237b734ac6fd5b131db1cd2948d814171328c34c1fd4870c3d40392661e9",
    "s": 438737
   },
   {
-   "p": "assets/RenderTargetSystem-D2VZfn_n.js",
-   "h": "cebd97d2e8bac6fa51df4b7ea3c5813b1fe6e20a3aface00a973742a3819761c",
+   "p": "assets/RenderTargetSystem-BmeDH4EG.js",
+   "h": "271550d93d21812b26ef9a2f59740117c1805bef6f3fd3c189c914155b5c1243",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-CeOIiBWL.js",
-   "h": "0ab0746f0b5ed62eb6a453348ba942c32f640d77b0794e2b1e7f570b264aca73",
+   "p": "assets/WebGLRenderer-Bp78gHak.js",
+   "h": "bbc59bf904e95e0de1b84aeae3cafa267af8018271741a31ca150c9592b2cd06",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-AWE-H4Ql.js",
-   "h": "79dfa87a458bb709322a3a5853eb6faa4a97c6be075908b813ac7267e50050f0",
+   "p": "assets/WebGPURenderer-PmRp7Znf.js",
+   "h": "78ceed4672b2b3994883f11c23e40ccca306c885f2fb5658db3e13a91f63946e",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-BtrHyfrs.js",
-   "h": "3c30d8f1a96adc2dc6b99c7360c2765325b6d2c16add06d49b2ce200789774cb",
+   "p": "assets/browserAll-D1z40AJW.js",
+   "h": "4c278502df9aeffe16afb6d7870e7ed0e243d8f62c704c708426c1ff9b0de0ea",
    "s": 44024
   },
   {
@@ -2355,8 +2355,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-BxjF78v4.js",
-   "h": "59af4b063f0202d397922d8e671ced9af4348f85de296c388f929cb8d256f21a",
+   "p": "assets/getTexelRangeRects-BlTL02yP.js",
+   "h": "cdf6f363c89939943ea4de293d28a14409280b30cb72e145c5f0cac0e915cf2d",
    "s": 10380
   },
   {
@@ -2498,6 +2498,111 @@
    "p": "assets/heavy_hit1-DZX3nSw7.ogg",
    "h": "f1f222483b5bda43f643660b9fef8644ececb5adea63b28824f84c66bcbe1e83",
    "s": 5947
+  },
+  {
+   "p": "assets/hud_active_ring-68K-x9NX.png",
+   "h": "39b7137ce20c713fe510f41aadc3e6561cca8e2b77c743a0246453d63fe3e5fa",
+   "s": 63964
+  },
+  {
+   "p": "assets/hud_banner_danger-BnfYKoyA.png",
+   "h": "0b5cb25e353dc421b6e0a6714f1727d842a3b32bc26adb249e71e08a554bdcac",
+   "s": 290154
+  },
+  {
+   "p": "assets/hud_banner_event-CkKhf7Qb.png",
+   "h": "49ac0ab0fdaf10e1f265de4bd7a97c38b50adcf6fab1b2777bdaa1eac5bdd642",
+   "s": 292335
+  },
+  {
+   "p": "assets/hud_banner_reward-PBXWydkx.png",
+   "h": "688e40188a63b3de8d9a089c1a61abe6934edfa46e9075c31d7959a1e20fbeea",
+   "s": 307632
+  },
+  {
+   "p": "assets/hud_bar_frame_boss-Jc304H7h.png",
+   "h": "629027677cd331cf47e882f4809ecd74b0162231b5ddf1e33f8a2eb555f92540",
+   "s": 61403
+  },
+  {
+   "p": "assets/hud_bar_frame_hp-BTWmof3n.png",
+   "h": "c2abc040802311921eac1e6e02f944f61993da786f773ed5c8d7d876a108dcee",
+   "s": 37685
+  },
+  {
+   "p": "assets/hud_bar_frame_xp-DXcM9CpZ.png",
+   "h": "60f2b8af4824c0e2c2876904d57f9bfc03d3891651c047f2070b8e22b8b7676c",
+   "s": 34364
+  },
+  {
+   "p": "assets/hud_fill_boss-DgpKlEF-.png",
+   "h": "7b9ca6f1ed9c10bba58af84a875f91446a168ef73d2bbf4adb0438913a066f34",
+   "s": 9346
+  },
+  {
+   "p": "assets/hud_fill_hp-BMSoLhyJ.png",
+   "h": "91fce422b15c3c5816d7ea77998b7d6e7114772d355c081a61105b1f862336aa",
+   "s": 9365
+  },
+  {
+   "p": "assets/hud_fill_xp-v_1vEAXA.png",
+   "h": "36d91088db66677aedeb863d88de7a18af98a09e4601fb0456f80463d8b8ad2d",
+   "s": 9391
+  },
+  {
+   "p": "assets/hud_level_tag-BKwe39DM.png",
+   "h": "afdc7e2c150e2a541ecc84a1a52d67d3cfd6b83000d72b6898213b325c364213",
+   "s": 59553
+  },
+  {
+   "p": "assets/hud_paper-N1wXy0Zd.png",
+   "h": "1afc1395653fdd381b6a9bbdcf949f1a2a3ba5d11492c5fc1e0d2a5da584feaa",
+   "s": 259813
+  },
+  {
+   "p": "assets/hud_pause-K7YsGUYl.png",
+   "h": "a1340fdfcfc237bdc935e62997e4e734de7a5c16a13911c3b00308173de131e6",
+   "s": 32023
+  },
+  {
+   "p": "assets/hud_pin-DudKPUrD.png",
+   "h": "09282268c67ea916fc904bd49666d91be2cb3c673a39ed129d1c679dd652868d",
+   "s": 30465
+  },
+  {
+   "p": "assets/hud_slot-PWHzaBl-.png",
+   "h": "0f7ad3b3b7476a40e3739e1a234054495742e043d7550bbf4be1f1653bdf580c",
+   "s": 30873
+  },
+  {
+   "p": "assets/hud_slot_evo-DOn3jvDP.png",
+   "h": "0b5612be91b91f008c5541d961dccbcf48e14e9a926db97dbdba45ff5241dabe",
+   "s": 29472
+  },
+  {
+   "p": "assets/hud_slot_locked-CoYyRsU9.png",
+   "h": "9e17d3a855ecc646caf0275f862e176759c4bd5de166e65e42e50246b9f5af55",
+   "s": 23444
+  },
+  {
+   "p": "assets/hud_slot_max-CFmRykiP.png",
+   "h": "6c3fa5f10234c18511b566533b7483417e012c1135f6ed735cb6a3a2fd0afea4",
+   "s": 30529
+  },
+  {
+   "p": "assets/hud_stick_base-DBqX1V4E.png",
+   "h": "d3a4f3e6143aee716a6d4c7f245a8d37b0e9b9bfd2ed667b8fd39cbc9c101280",
+   "s": 109953
+  },
+  {
+   "p": "assets/hud_stick_knob-DnKByuVa.png",
+   "h": "ebdadbe3711d6fe31281cd2b644ed855993b0ea877c6ea688065391b69664e3e",
+   "s": 33974
+  },
+  {
+   "p": "assets/hud_timer_plate-B03x-ZrC.png",
+   "h": "bdda11b75ac2db1afac7536dbd01d4e5c0e246adc72e833ab930b1d0cfd3a416",
+   "s": 134274
   },
   {
    "p": "assets/hurt_f1-CFzbJfLJ.ogg",
@@ -3350,14 +3455,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BX-Gg3cC.js",
-   "h": "758bac7f545887b97c9a8879d7105526b15da39a67e4caf4283e45a9abfdb43a",
-   "s": 1723640
+   "p": "assets/index-C1fkpY87.css",
+   "h": "3485b75f4533b09aaf2f2eb97d1b2880370fd87a417dbb9cfe39d9fdd2904f97",
+   "s": 169382
   },
   {
-   "p": "assets/index-C_CYyow2.css",
-   "h": "eb19048eaa1d6b9d7fd20873f4e82fb256a96d112c14f94ca831efe7a4c2e93b",
-   "s": 168882
+   "p": "assets/index-DqttsJ24.js",
+   "h": "f97970351c9c9afde862af16e78fd79f1473c239e95c374b1d48da9e3b9906e2",
+   "s": 1729674
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -7735,6 +7840,11 @@
    "s": 13829
   },
   {
+   "p": "assets/ui_autolevel-BOOovkCF.png",
+   "h": "d606b88036ed3ed17f028bda518de956a1558d7531586a3c339987171225931a",
+   "s": 16091
+  },
+  {
    "p": "assets/ui_banish-DHC3uJkr.png",
    "h": "51a3c1c05b0466485cfe81d1b8b57dac148bf6dd47b0b46bf55b68c49da10a3f",
    "s": 18651
@@ -7773,6 +7883,11 @@
    "p": "assets/ui_crown-BiA1BajZ.png",
    "h": "f7af869fcfa4b224a235c32aac68e7beab0b306962aa17ed6210ee8d08a90318",
    "s": 15351
+  },
+  {
+   "p": "assets/ui_damage-DjIpt0IP.png",
+   "h": "39520ca172776fa1723d8e665a8f12f45ab1a5a72b04ed62aa9a933ebefc5480",
+   "s": 17744
   },
   {
    "p": "assets/ui_dice-BeGcPCsE.png",
@@ -7820,6 +7935,11 @@
    "s": 22146
   },
   {
+   "p": "assets/ui_map-D1QZ4zW1.png",
+   "h": "63abfdb560e739075f1f6e57736a832855d9c174ef34cab8dfa61ade1c6df45b",
+   "s": 26572
+  },
+  {
    "p": "assets/ui_medal-Bguazu6E.png",
    "h": "fca521036d341b7a5b06ead68e271d359fa8394b2c142bc550ab8155423d2e4b",
    "s": 18716
@@ -7833,6 +7953,11 @@
    "p": "assets/ui_mute-ToS8UZ1L.png",
    "h": "75a1887a0fcf4cf1e4976a42fb3ccf6eda0edb30fa9584cf1f7fa509bb37c1a5",
    "s": 22647
+  },
+  {
+   "p": "assets/ui_quill-D2EQ2Iif.png",
+   "h": "9e43bff06db4b7312762bbf557562714eced9b40ac8932ec69686cd4d99e1ccd",
+   "s": 12860
   },
   {
    "p": "assets/ui_radio-B-BpLNXs.png",
@@ -7853,6 +7978,11 @@
    "p": "assets/ui_shirt-7fXNCwgw.png",
    "h": "142e2cbcb48198fbf5749e3a8bd52904e4792882add3c8f4f98c92c4a733f58f",
    "s": 22355
+  },
+  {
+   "p": "assets/ui_skip-reG5jpN_.png",
+   "h": "dfc5f514169607732255e3a47307f86c9d5473bee9a2b3bad5487feb0f254b45",
+   "s": 24924
   },
   {
    "p": "assets/ui_skull-Z-Umu5M4.png",
@@ -7895,28 +8025,33 @@
    "s": 18222
   },
   {
+   "p": "assets/ui_zoom-BYqEvkHw.png",
+   "h": "8bea2054f7337e45e7c69b880ca675cd0291d17f8583ee3a98b84fe57f7bcc72",
+   "s": 17132
+  },
+  {
    "p": "assets/victory-DARy13yh.ogg",
    "h": "6a3544cb77d84fc43d81308f216e5d9bbdef01e1501755764e1096d534ce0dce",
    "s": 32989
   },
   {
-   "p": "assets/web-C2nCNErc.js",
-   "h": "d533c76e8857c52ef4603312dedd5f899af5fd9fc2bf1d958c1706481ad85eb5",
-   "s": 842
-  },
-  {
-   "p": "assets/web-DJhu6azm.js",
-   "h": "13da7d9075ca13c8a20c9343fade89a525444044232a4e4193fce07aee166016",
+   "p": "assets/web-Bm4npFWs.js",
+   "h": "f485b39974fd191f94c93cc8b0faa5334183aefedb3313fedd68053f07714d19",
    "s": 1245
   },
   {
-   "p": "assets/web-yQOEJoCA.js",
-   "h": "a546d81b795159350d1005951b101786003cb1121409a1211e1225fee38a2be1",
+   "p": "assets/web-DLMoV85H.js",
+   "h": "023d1239785a9a5f1d2535d0241e8bd753d03cca06c128bc01837b1e55dca7ad",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-b5HXvroI.js",
-   "h": "f54a386f2ae32cc397841af7977a78baab549a51369ddf4c4e6ee251df6c73c1",
+   "p": "assets/web-sT7xQQih.js",
+   "h": "f6f3a0889b12e6df1d77a8da1fd14b930090f9c7094c5d975c79e6b0d05eaf26",
+   "s": 842
+  },
+  {
+   "p": "assets/webworkerAll-ChU5uTfs.js",
+   "h": "1d383f0e4bb25e4a3c6925ec302eb3d8b43779d724177c767388ed57d58d92a0",
    "s": 15989
   },
   {
@@ -8006,7 +8141,7 @@
   },
   {
    "p": "index.html",
-   "h": "f600d38fb9a36ff37ad02f64cf2ce7c7bdb32eef97889eac7842285341523780",
+   "h": "72dc5d73ffa0377b9dcaf52b5c477a634843af58214c66c1586e48f7a8e74bfc",
    "s": 493
   }
  ]
