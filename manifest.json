@@ -1,32 +1,32 @@
 {
- "version": "0.12.185",
+ "version": "0.12.186",
  "shell": 1,
- "notes": "Malowane kryształy XP, ikony modów i broni Kaspera, podłoża Krakowa/Irdorath/Archolos/Wierzchowa, okrągły bicz, symbole menu",
- "date": "2026-12-10T12:33:25.493Z",
+ "notes": "Wyraźna gwiazdka ukończonego questa, znaczek maestrii I–VI, pieczęć Endgame na pocztówkach map",
+ "date": "2026-12-11T11:00:22.722Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-D-bDgofW.js",
-   "h": "a6ecb5522fbf7ccc738cec17b59742a4901565537f20d425b944737da5486047",
+   "p": "assets/CanvasRenderer-B7LVpDgj.js",
+   "h": "90cc2dc9d9e2556839b30314fe3d87fde6c7cc51d0f6bc4c63932fb2c6b32221",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-D0RXL1QD.js",
-   "h": "24630bab5d86f5871282a905a5134e5890a11d8ba43f8116c9561f656f547784",
+   "p": "assets/PixiRenderer-BcFG2nJY.js",
+   "h": "4290e28679abe738e340c56ca7f7b689feca0c2dbe0ffcccc5a584758097e6ec",
    "s": 438737
   },
   {
-   "p": "assets/RenderTargetSystem-B5En_i_E.js",
-   "h": "fc0c115e9e6f684871c29526d3b6090c3c0b0bad46dcc4e761eb00b9816c439a",
+   "p": "assets/RenderTargetSystem-BUKSEKWL.js",
+   "h": "9de9719595409f370d4b072cf06553757510fb03ed545f02ad0471fd18c3df09",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-Bo9M0AOp.js",
-   "h": "b1d204dc1adfcfa209bfc28a386fab7d41f290b9be5a90e0ee5dbfc1e9163550",
+   "p": "assets/WebGLRenderer-QUUBBKc9.js",
+   "h": "27749b384167772329481bbb696d2b0e5a8aa22dfaa843c7bc5ad2494ae45bf4",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-CoDCrFga.js",
-   "h": "bb46857ac1f3edb87867439912dc91805d68392691ffdc7331d8252f5fbf41d3",
+   "p": "assets/WebGPURenderer-L858B1aX.js",
+   "h": "10618b016c51e1e6c038196fc03d41ea2eaaef162d882c63daa8e464d49a54d9",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-BAEYqkFp.js",
-   "h": "e4f687a410f572ff8d1f35cd8e1abd24f838eda1a7ebc532a5741ce8a081d766",
+   "p": "assets/browserAll-DoRs0vOu.js",
+   "h": "80ea2343b5e39919787e22aaa5c4287ef996eb5306d1ea3a28877bb8b5530615",
    "s": 44024
   },
   {
@@ -2255,8 +2255,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-CZ-OwmM2.js",
-   "h": "ee80dab092bf357974c923b064e49be233142cda408ccd68915f3e6ab13e3273",
+   "p": "assets/getTexelRangeRects-DJnPg4AX.js",
+   "h": "4c161c2c4333eae0edb243b69db5c59bb9a767fd679ca166e178934157017131",
    "s": 10380
   },
   {
@@ -3220,14 +3220,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-DczgHzmi.js",
-   "h": "186282817d417cff90c5829a285c0a3cb11c6961eeaddef3585f1b8b0860986a",
-   "s": 1662726
+   "p": "assets/index-TBi1Ra8j.js",
+   "h": "21f3e00fb7cc5dd2efd455ae4cd85781c14ba5ac5e23f2b6ca7cae2596a5c212",
+   "s": 1663275
   },
   {
-   "p": "assets/index-IH-6FsrS.css",
-   "h": "b4d8304f30781053b1d5280287f7dfb856017a7989084090033e210f17bd84bd",
-   "s": 150374
+   "p": "assets/index-o4YnyDN_.css",
+   "h": "24031ecbe9e64610bc81d7ec88040c18e62a78bf15a9588f1e6d65fb5c5526da",
+   "s": 154976
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -7450,23 +7450,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-DijZtlrd.js",
-   "h": "74ffe661c685806d397c3b02763fa43e07caeb1f6ec9d44d8f8fa04fad1f0b6b",
+   "p": "assets/web-BTYOA2s5.js",
+   "h": "5613ca15a5b3726a737fe8b840c5e641d22105d5914cee1179d4672224b758a2",
    "s": 1245
   },
   {
-   "p": "assets/web-DxQH2j84.js",
-   "h": "fae736c325d1238f3b10f5369237de71647bf3690d610db3aff542d98a5e0e48",
+   "p": "assets/web-Ckdhyre9.js",
+   "h": "2b28d76e81d70bd4432cce2415957e36dfd83fc271f54fc1c2443130f3b0c86e",
    "s": 842
   },
   {
-   "p": "assets/web-HhDU0MAC.js",
-   "h": "e6a1cc6889bbf4c9df74e6772e61eabbb4fa93583a3eb3c1bfad6be26f66f83b",
+   "p": "assets/web-SYo_iUGt.js",
+   "h": "1b9481450e7832e6053b2fed6abfff44f695a9b569bc1532debda761ce47d156",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-Dx_Jr6-y.js",
-   "h": "62bd7b4a243af021f6ca9cbdd8e80d4c3a20b9a27b7de6ec8880e4b3dfe16100",
+   "p": "assets/webworkerAll-CoLyGGbj.js",
+   "h": "ee71c8e1cf71b417be4ba53c66cb94ccb0439783a9561f189761e30a06d5ceeb",
    "s": 15989
   },
   {
@@ -7556,7 +7556,7 @@
   },
   {
    "p": "index.html",
-   "h": "b3705529b853266724d19415afe2df5beecddbe31ae99151fa28049f9cefc9a9",
+   "h": "fa47ace0cc1ff06d874b0a1a8f3da6ea841cd3d0305fb720fad3075119b26ee8",
    "s": 493
   }
  ]
