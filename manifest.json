@@ -1,32 +1,32 @@
 {
- "version": "0.12.195",
+ "version": "0.12.196",
  "shell": 1,
- "notes": "0.12.195 — ramki maestrii",
- "date": "2026-12-11T21:22:25.626Z",
+ "notes": "0.12.196 — bonusy maestrii",
+ "date": "2026-12-11T21:34:39.843Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-vaXIms8n.js",
-   "h": "6f81c42bf953300a247c4e74f59a90f68e98ec9964e0c940947f81e45aaf1b0f",
+   "p": "assets/CanvasRenderer-BfabvBZh.js",
+   "h": "98b66e0e37822dcacf4335095a305d17c808c6a93c11a575ec60a6a598c313bd",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-FvlO4Fna.js",
-   "h": "23acef90e14d91e6af9d0ebdbb41c27246c63c26438346f21d9ab51130d68cdd",
+   "p": "assets/PixiRenderer-D96YIeD_.js",
+   "h": "b4364f90be5081f6e42251ac37da95b26f7723d3c853db2ecb0b1663c6972999",
    "s": 438737
   },
   {
-   "p": "assets/RenderTargetSystem-DBsJvLqS.js",
-   "h": "34de77e9ffe96955a7410a6eab57d1cc857af2a3ea4ca48279140fd6441477f0",
+   "p": "assets/RenderTargetSystem-Dr15eCHz.js",
+   "h": "daeb223e6aa85db41bfc108f44533624a92ceef3962929038de5bd360082745f",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-DjPMd0fA.js",
-   "h": "86818d644f9e362a11124f571d40153540574efe826dc400bf27b292c042c94a",
+   "p": "assets/WebGLRenderer-sJEDgkub.js",
+   "h": "f9d566b902f5633be4e24bb6934f34bd66b6d4e94ddb2694492ee727c99706e0",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-CEWppz9_.js",
-   "h": "e588f89c315eeebff99d7686cc5ee882a07698b24c286f5936ad6e35eefcf9c5",
+   "p": "assets/WebGPURenderer-BMFeGD3A.js",
+   "h": "77122d4f20cd48a6282ec838ecf0b5a70817ca1cc8841f2762c8fa6bb403349c",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-KSHzwQpJ.js",
-   "h": "ee863a6d5cebea728dfef1bb3d7c97cdaa1b01fdcd3af462306b91e5f85378d6",
+   "p": "assets/browserAll-ZhNnSCTp.js",
+   "h": "a821afc41872ca4961e4bb1b6e9256d2eec7d0ed33880a17338c68389aa359fe",
    "s": 44024
   },
   {
@@ -2355,8 +2355,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-Cqgk7Zeg.js",
-   "h": "34fe4532c3b3815c1563f8d1da024f013f76665a55d976af9cbf51f2179b90e5",
+   "p": "assets/getTexelRangeRects-g5qEK9Vc.js",
+   "h": "b195c73e2817771c49806ea8dc8f5307726fc0f15317dfcbf69950c2b3760a7a",
    "s": 10380
   },
   {
@@ -3455,14 +3455,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CZkzEsn5.css",
-   "h": "9befbbbe91fbf1dd4988085b3d77c7336169a033561203b01a3c6683b2a0ce7e",
-   "s": 170228
+   "p": "assets/index-Ba1uqezX.css",
+   "h": "f4272f48feeaf4654fd22def10fa8a5752dc87bbaadee6b48054b73f3b0011fa",
+   "s": 171105
   },
   {
-   "p": "assets/index-DxpVWNi7.js",
-   "h": "6da7b805da2e095f3f63b6f30fa71e40491f87a53f80988afc78e981e2200711",
-   "s": 1730382
+   "p": "assets/index-C92yRmp4.js",
+   "h": "436374c6ad68ffdfc851f05bd760d73baba7bf1bcc761fd321d4aa347606a985",
+   "s": 1730909
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -8065,23 +8065,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-B3aP7feP.js",
-   "h": "e14a88dcdc43dd5b65fa510ca6ead8d69bd4bdaab3eda339d5bda47fa2d9b8d7",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-D7QsNzwP.js",
-   "h": "f1aeebdad8edb7119f6b5e841baef78fc6c4c769974fca65e0a8b202d723f2a3",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-Dr34cTIy.js",
-   "h": "5534ec3de10ce3c12303c656adf67c0984d8e63e65dd5a6a839d0e2beaf8f297",
+   "p": "assets/web-BeTWvIi-.js",
+   "h": "7bdd01d1e5502e71d6b2921c98921c27430b3a405a966c6650c909940e57cab9",
    "s": 842
   },
   {
-   "p": "assets/webworkerAll-B_gQDtR7.js",
-   "h": "14588a72918c0b51b51cea8917c6c2495335d7b8aab9835a7de8767c0fdf39c7",
+   "p": "assets/web-Bf1IAbFi.js",
+   "h": "ca6a4f1afbcb2ce931b95f38bbea6b6831d32372f2e0d1a4369d936053465d82",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-BsnEdeKI.js",
+   "h": "f95c3cf4efef65a80a5ea9900a504612bebe7dd1f3fe989adb02c23a78381454",
+   "s": 8672
+  },
+  {
+   "p": "assets/webworkerAll-wtG-X5Dj.js",
+   "h": "1568365d75d09374c1c96d4213e68c29aeb3a2875aa39f7570992baf09aa3329",
    "s": 15989
   },
   {
@@ -8171,7 +8171,7 @@
   },
   {
    "p": "index.html",
-   "h": "71d859d2a687cf8d7f9160c232933ad516b83ff5a698f3f03a3ccf6faa955576",
+   "h": "0d47ad0c42972f2aa10f69ea831fb4e7d068833932fc6fc6f5a40bbef46cf737",
    "s": 493
   }
  ]
