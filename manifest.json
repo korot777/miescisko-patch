@@ -1,32 +1,32 @@
 {
- "version": "0.12.188",
+ "version": "0.12.189",
  "shell": 1,
- "notes": "Nowy Mati i skórki, 10 nowych bossów, bossowie bez powtórek na mapie, Admin Korot jako Korot, bio w Kartotece",
- "date": "2026-12-11T13:13:03.567Z",
+ "notes": "Historia runów: 50 ostatnich runów w menu",
+ "date": "2026-12-11T14:42:13.961Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-ChF-smnA.js",
-   "h": "4be1e84e876e53641ec364e4ccef3bbb855ce39511d5ab2a640febc5c113e56b",
+   "p": "assets/CanvasRenderer-Uz2jZAwy.js",
+   "h": "40791a35ab77b4c77057a1f5e5719c341bf7684a2de2ed71d0cdfd441d11334b",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-XEMwL7Ic.js",
-   "h": "16eb6951439ee193237164ef858e6d481e97da7f8007e433880a70880d61eef8",
+   "p": "assets/PixiRenderer-CF3gXhl_.js",
+   "h": "8f69a8e2b567f97881b9d3aeaef7e8aa16d7db9a1a9bb6ba6f989b20d9b63f7c",
    "s": 438737
   },
   {
-   "p": "assets/RenderTargetSystem-BSmmtN1_.js",
-   "h": "afb290cbd233c0cf1db7beb42d79292f0fd9e991a5936e81ac017cb36b8619b0",
+   "p": "assets/RenderTargetSystem-6H82cwzL.js",
+   "h": "9387bb79ec8dab1fcd3bd9b71543f210a348ac7d35727e60335348523065aa79",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-DwMv2l41.js",
-   "h": "b78ef3cf97c05907d9184da190b3ffa69d985245d2d4a556e7deca49e8b1f1a4",
+   "p": "assets/WebGLRenderer-BmuDXu6Z.js",
+   "h": "c3823b2b9854504438fd573ae742693b613f6f8a89dbaf8d0882b412db73dd0f",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-CB72h0UW.js",
-   "h": "83ff56a356903f211fb86915ce77a978c6067142951f091b741545800d48d670",
+   "p": "assets/WebGPURenderer-DQEIZfez.js",
+   "h": "c788c7355457782e9ac551b212085faadf6cd6888d33e102a197c1e8e18b2567",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-B-i3j0LZ.js",
-   "h": "ad8a121c3860b634db33d9f9cb99a1efdb045b1796599de2e8a517322ba04337",
+   "p": "assets/browserAll-3kzpgke5.js",
+   "h": "d876391709452034f30e1e8fab380374fa5fe7d0616f6213562d9b936e093361",
    "s": 44024
   },
   {
@@ -2305,8 +2305,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-CNMMunhd.js",
-   "h": "270b9497954da9e23e3cbcf9c25e48e600e50deb3f7796b4b18e49109157d07d",
+   "p": "assets/getTexelRangeRects-Gpqe_dXS.js",
+   "h": "01ac2a1b1998b67a17c2ef8ea77f9ebcef114ddb4966e67b65fa50b275bd4ba1",
    "s": 10380
   },
   {
@@ -3270,14 +3270,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-Dey7GV50.js",
-   "h": "d17391c0014203b02dc61b7c330e53b5f849a00544cd4d81ad8b84ba020fb220",
-   "s": 1696095
+   "p": "assets/index--IYfyyb2.js",
+   "h": "975a87055093b2e619f8ed186fa82bf0c789212a7d189c4dfe2f02a440332094",
+   "s": 1702726
   },
   {
-   "p": "assets/index-DiJiAnm3.css",
-   "h": "0a82876f6b5281a681697dc59bc3e3c205d764cf96ac12c86b4515536bcea336",
-   "s": 155735
+   "p": "assets/index-ou9wX_oy.css",
+   "h": "7c5d8acecb270a80a26e24bd69a201ed9262e5a5127c261d0ee8ba75c4d18d2b",
+   "s": 160576
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -7500,23 +7500,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BcZEd7uu.js",
-   "h": "01f0ca8ff3d84f595c27665e8e523558076a2c6dd445371f5d3142b06c2afbce",
+   "p": "assets/web-BKawH6vp.js",
+   "h": "b45a294b2c589f8141bf1321660e97f8701c9900edfa8a5172e317f1b7460e14",
    "s": 1245
   },
   {
-   "p": "assets/web-CKLoZJQj.js",
-   "h": "4cee2b09ab49a77c82e1d85cbf325b78899a5b623eafe81f996b46261058a887",
-   "s": 842
-  },
-  {
-   "p": "assets/web-CP53qaqH.js",
-   "h": "f1c15ca28241b46386a8a1aa7cb0426e0a587eb4cb775a60bc596e5f9deef618",
+   "p": "assets/web-CadSR8bU.js",
+   "h": "7709ac17702cab215e2e3535bc61d1b38742dd118142364d08bb50d354e467e5",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-C3fDMRpc.js",
-   "h": "d2f280b1d8b71ad6c1b06dc96e33b8c0d79330ff84a47fd764c1780093ca5ad9",
+   "p": "assets/web-DOxsfrC3.js",
+   "h": "0eb4f49543a6d1180a8070e060752305d209c58a5e4897277845405e17eaf83c",
+   "s": 842
+  },
+  {
+   "p": "assets/webworkerAll-DU9NOWRv.js",
+   "h": "a216addd7470930a30ebd9eead15e57ac355dbd6429e81e2ce9ba447d3c459ac",
    "s": 15989
   },
   {
@@ -7606,7 +7606,7 @@
   },
   {
    "p": "index.html",
-   "h": "8389332ce7a9f68d735339ba219482b31f89553521a4f6302fd6694e0b684a81",
+   "h": "c7b696addf208af17034baac10229b64d77cfe1fee80857321aa2cfb192480b4",
    "s": 493
   }
  ]
