@@ -1,32 +1,32 @@
 {
- "version": "0.12.194",
+ "version": "0.12.195",
  "shell": 1,
- "notes": "0.12.194 — zegar i ewolucje",
- "date": "2026-12-11T21:08:42.024Z",
+ "notes": "0.12.195 — ramki maestrii",
+ "date": "2026-12-11T21:22:25.626Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-BwR57-SY.js",
-   "h": "cfa59216b91a5822da4247d3735c51c0a3ee70472eb01f8d9143d7e42a2178a1",
+   "p": "assets/CanvasRenderer-vaXIms8n.js",
+   "h": "6f81c42bf953300a247c4e74f59a90f68e98ec9964e0c940947f81e45aaf1b0f",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-vZgv4zPA.js",
-   "h": "e49e5fa6a470e9f4dfa9b30e5f4088e568fc21bdaf935d4b37cd652e67705eac",
+   "p": "assets/PixiRenderer-FvlO4Fna.js",
+   "h": "23acef90e14d91e6af9d0ebdbb41c27246c63c26438346f21d9ab51130d68cdd",
    "s": 438737
   },
   {
-   "p": "assets/RenderTargetSystem-CoqN6leD.js",
-   "h": "f5cce15238e02df07b36a40713a7a33fdf557f2f5d753b5c38bf4fdf67a6abd8",
+   "p": "assets/RenderTargetSystem-DBsJvLqS.js",
+   "h": "34de77e9ffe96955a7410a6eab57d1cc857af2a3ea4ca48279140fd6441477f0",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-Dfoo6CYc.js",
-   "h": "5f50893b4680898908a8a10bef36afeea7ed4258c72070160309cb685731d154",
+   "p": "assets/WebGLRenderer-DjPMd0fA.js",
+   "h": "86818d644f9e362a11124f571d40153540574efe826dc400bf27b292c042c94a",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-D74qaExa.js",
-   "h": "e2a9f7620e59917b752c68f610b0bcee9f3468c1c01cf9264b518543f4d9908e",
+   "p": "assets/WebGPURenderer-CEWppz9_.js",
+   "h": "e588f89c315eeebff99d7686cc5ee882a07698b24c286f5936ad6e35eefcf9c5",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-Cd6nYs2_.js",
-   "h": "b7c05454c9588f8fbb6625ccfcaf8c9c1abeeb75a69252e58143bece9c8e9ac0",
+   "p": "assets/browserAll-KSHzwQpJ.js",
+   "h": "ee863a6d5cebea728dfef1bb3d7c97cdaa1b01fdcd3af462306b91e5f85378d6",
    "s": 44024
   },
   {
@@ -2355,8 +2355,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-DQEVttrx.js",
-   "h": "823daef14b18ac357820503f3b4e6e4e3893d28d2e756ef49b4401d0fe7174d9",
+   "p": "assets/getTexelRangeRects-Cqgk7Zeg.js",
+   "h": "34fe4532c3b3815c1563f8d1da024f013f76665a55d976af9cbf51f2179b90e5",
    "s": 10380
   },
   {
@@ -3455,14 +3455,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BMvFDWHH.js",
-   "h": "136771fe3dd45feec790a33e79549559fba2c800677538c71a2e76189c3192bc",
-   "s": 1729745
+   "p": "assets/index-CZkzEsn5.css",
+   "h": "9befbbbe91fbf1dd4988085b3d77c7336169a033561203b01a3c6683b2a0ce7e",
+   "s": 170228
   },
   {
-   "p": "assets/index-C1fkpY87.css",
-   "h": "3485b75f4533b09aaf2f2eb97d1b2880370fd87a417dbb9cfe39d9fdd2904f97",
-   "s": 169382
+   "p": "assets/index-DxpVWNi7.js",
+   "h": "6da7b805da2e095f3f63b6f30fa71e40491f87a53f80988afc78e981e2200711",
+   "s": 1730382
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -5663,6 +5663,36 @@
    "p": "assets/mezi_win-CnqoFPu2.ogg",
    "h": "c1a0ae170bc794dabd1e734e138d851ce48f8fd1a7f212d2c81b5ae7332033d2",
    "s": 89285
+  },
+  {
+   "p": "assets/mframe_0-PUqVQjAB.png",
+   "h": "6c98a3816b56e26baac57960d91095ea3bffc38041a4f1020b6151795e95f49f",
+   "s": 66945
+  },
+  {
+   "p": "assets/mframe_1-BOaPYWPj.png",
+   "h": "3e40840ce0fc3da929914becbbc79c30d9215e7682e8ff37475b87c4cf146efb",
+   "s": 80816
+  },
+  {
+   "p": "assets/mframe_2-Gjt5Ktzl.png",
+   "h": "5f12df426613206ac7a99178e36f2478e30b358c42cdfc3c49bb7dac2be6ced1",
+   "s": 75083
+  },
+  {
+   "p": "assets/mframe_3-DvNHt1tC.png",
+   "h": "ea6eefa53efdfad9e2a0e028774b91140ac3abe89e244595d9c6e8c17dc8e6c0",
+   "s": 83032
+  },
+  {
+   "p": "assets/mframe_4-BsNDeYcH.png",
+   "h": "9a42bcdcdd6a621d1788c993ab28f4e8ae2d5813f6eb1b58560e602a46b054ee",
+   "s": 83719
+  },
+  {
+   "p": "assets/mframe_5-BOKypq0C.png",
+   "h": "7b3a93502d71a978c32bc6e6ef59c65a0bac62d6c09d56f5d703a9f1f16db81c",
+   "s": 75808
   },
   {
    "p": "assets/miazga_bark_boss1-DVq_L9d-.ogg",
@@ -8035,23 +8065,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-9WcAwEJb.js",
-   "h": "af1a52afbc5413811303a752501e48e32b4962c30c7009cfc009b49d21e55f1c",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-CSWlq_sq.js",
-   "h": "ce571e6df9d16451050ff5c9ddd91701221ed7c4686675a3c6a60a69b54d6116",
-   "s": 842
-  },
-  {
-   "p": "assets/web-uz78bZnk.js",
-   "h": "cd10c8b91880457f3f01721aea09f1a3a94690701f7a4f0b76cb918abdec9a9b",
+   "p": "assets/web-B3aP7feP.js",
+   "h": "e14a88dcdc43dd5b65fa510ca6ead8d69bd4bdaab3eda339d5bda47fa2d9b8d7",
    "s": 1245
   },
   {
-   "p": "assets/webworkerAll-DhCxcbvr.js",
-   "h": "10aaf6dbe48138b060a88f0f9bd3ebbe9acd3b63454b41019baa1b7c310d2acb",
+   "p": "assets/web-D7QsNzwP.js",
+   "h": "f1aeebdad8edb7119f6b5e841baef78fc6c4c769974fca65e0a8b202d723f2a3",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-Dr34cTIy.js",
+   "h": "5534ec3de10ce3c12303c656adf67c0984d8e63e65dd5a6a839d0e2beaf8f297",
+   "s": 842
+  },
+  {
+   "p": "assets/webworkerAll-B_gQDtR7.js",
+   "h": "14588a72918c0b51b51cea8917c6c2495335d7b8aab9835a7de8767c0fdf39c7",
    "s": 15989
   },
   {
@@ -8141,7 +8171,7 @@
   },
   {
    "p": "index.html",
-   "h": "c642ad9b837f9b4bcf6ab8118d176482780a1155c959685aeba921ab9d33e5a9",
+   "h": "71d859d2a687cf8d7f9160c232933ad516b83ff5a698f3f03a3ccf6faa955576",
    "s": 493
   }
  ]
