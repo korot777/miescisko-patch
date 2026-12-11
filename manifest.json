@@ -1,32 +1,32 @@
 {
- "version": "0.12.186",
+ "version": "0.12.187",
  "shell": 1,
- "notes": "Wyraźna gwiazdka ukończonego questa, znaczek maestrii I–VI, pieczęć Endgame na pocztówkach map",
- "date": "2026-12-11T11:00:22.722Z",
+ "notes": "Kontynuuj run: Zapisz i wyjdź z pauzy, autozapis przy zamknięciu gry, wznowienie z menu",
+ "date": "2026-12-11T12:38:03.633Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-B7LVpDgj.js",
-   "h": "90cc2dc9d9e2556839b30314fe3d87fde6c7cc51d0f6bc4c63932fb2c6b32221",
+   "p": "assets/CanvasRenderer--fdoJXr0.js",
+   "h": "7d0306c173613e3f4e0ceac6373c2468d30bb4edd5fc1f4af457953478dfa82d",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-BcFG2nJY.js",
-   "h": "4290e28679abe738e340c56ca7f7b689feca0c2dbe0ffcccc5a584758097e6ec",
+   "p": "assets/PixiRenderer-Bd0RbxHT.js",
+   "h": "449d90b51d5e1061ac4a816b01b275a101db90cea302062c55c10e894205e941",
    "s": 438737
   },
   {
-   "p": "assets/RenderTargetSystem-BUKSEKWL.js",
-   "h": "9de9719595409f370d4b072cf06553757510fb03ed545f02ad0471fd18c3df09",
+   "p": "assets/RenderTargetSystem-B38FnRiH.js",
+   "h": "eaebb064cc0d9437d3271b7933037ef585d61e0501b18260f480e0f7bc39d6ee",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-QUUBBKc9.js",
-   "h": "27749b384167772329481bbb696d2b0e5a8aa22dfaa843c7bc5ad2494ae45bf4",
+   "p": "assets/WebGLRenderer-CvMKM7xP.js",
+   "h": "b21a37f4b428276c4a20943919ed59b9cb88016ffb6d012e1a34e23331839120",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-L858B1aX.js",
-   "h": "10618b016c51e1e6c038196fc03d41ea2eaaef162d882c63daa8e464d49a54d9",
+   "p": "assets/WebGPURenderer-MV7jYaOM.js",
+   "h": "5eaa3d1e874d3fab562e25df4e5810058435c620aa66e94e435d590e25d5abc2",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-DoRs0vOu.js",
-   "h": "80ea2343b5e39919787e22aaa5c4287ef996eb5306d1ea3a28877bb8b5530615",
+   "p": "assets/browserAll-BKWbfpJB.js",
+   "h": "0da8ca18b28b28364f4c227b1edc54c5ac1645fde4064b0bd92f6fd67eaec0ea",
    "s": 44024
   },
   {
@@ -2255,8 +2255,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-DJnPg4AX.js",
-   "h": "4c161c2c4333eae0edb243b69db5c59bb9a767fd679ca166e178934157017131",
+   "p": "assets/getTexelRangeRects-DvDjYUj9.js",
+   "h": "2a631eab9c9a5527c21019d9e42076f51163c7757e9880e59184b945e59cc2c6",
    "s": 10380
   },
   {
@@ -3220,14 +3220,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-TBi1Ra8j.js",
-   "h": "21f3e00fb7cc5dd2efd455ae4cd85781c14ba5ac5e23f2b6ca7cae2596a5c212",
-   "s": 1663275
+   "p": "assets/index-Di2c7EVl.css",
+   "h": "f53e0f37bdfee39f73a8e69ba0eb5532d78d51a770414b648cfe467b0e4cff6f",
+   "s": 155550
   },
   {
-   "p": "assets/index-o4YnyDN_.css",
-   "h": "24031ecbe9e64610bc81d7ec88040c18e62a78bf15a9588f1e6d65fb5c5526da",
-   "s": 154976
+   "p": "assets/index-Ky3rE5an.js",
+   "h": "514c5b79e78bcdaaaef6403dc454786b986b043165e3ed568f536ce72c811a6a",
+   "s": 1673670
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -7450,23 +7450,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BTYOA2s5.js",
-   "h": "5613ca15a5b3726a737fe8b840c5e641d22105d5914cee1179d4672224b758a2",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-Ckdhyre9.js",
-   "h": "2b28d76e81d70bd4432cce2415957e36dfd83fc271f54fc1c2443130f3b0c86e",
+   "p": "assets/web-BGIX5su0.js",
+   "h": "01d4983feb440b8ab1d80c4393ca90224a6a629bbf9113314398e18eef421e8b",
    "s": 842
   },
   {
-   "p": "assets/web-SYo_iUGt.js",
-   "h": "1b9481450e7832e6053b2fed6abfff44f695a9b569bc1532debda761ce47d156",
+   "p": "assets/web-CC5Tbg4u.js",
+   "h": "6a15858cb29782b2886010d559a0687741ccb00c7676a6e7c991627e9635989f",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-DOFz9xR5.js",
+   "h": "64098a13c55e00cf002a10413d6d0d12570529ba5d8d9569348d5b362138c09d",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-CoLyGGbj.js",
-   "h": "ee71c8e1cf71b417be4ba53c66cb94ccb0439783a9561f189761e30a06d5ceeb",
+   "p": "assets/webworkerAll-DjhNVd9t.js",
+   "h": "76b0e1e48489b12fc98f7b02355f255b2068b9663d5be2216f278f065dbbd164",
    "s": 15989
   },
   {
@@ -7556,7 +7556,7 @@
   },
   {
    "p": "index.html",
-   "h": "fa47ace0cc1ff06d874b0a1a8f3da6ea841cd3d0305fb720fad3075119b26ee8",
+   "h": "1b3093d858120ad8a7103a65e818d95fd5afa1026ea411ed30c64d50106df8fc",
    "s": 493
   }
  ]
