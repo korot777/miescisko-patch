@@ -1,32 +1,32 @@
 {
- "version": "0.12.193",
+ "version": "0.12.194",
  "shell": 1,
- "notes": "0.12.193 — malowany HUD",
- "date": "2026-12-11T21:00:05.663Z",
+ "notes": "0.12.194 — zegar i ewolucje",
+ "date": "2026-12-11T21:08:42.024Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-Cebx_Bp0.js",
-   "h": "d27c0737ed55b691867bd703a426cd84b8192e3416f031cceb1d588a2c4b732f",
+   "p": "assets/CanvasRenderer-BwR57-SY.js",
+   "h": "cfa59216b91a5822da4247d3735c51c0a3ee70472eb01f8d9143d7e42a2178a1",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-DxLbvUtd.js",
-   "h": "f546237b734ac6fd5b131db1cd2948d814171328c34c1fd4870c3d40392661e9",
+   "p": "assets/PixiRenderer-vZgv4zPA.js",
+   "h": "e49e5fa6a470e9f4dfa9b30e5f4088e568fc21bdaf935d4b37cd652e67705eac",
    "s": 438737
   },
   {
-   "p": "assets/RenderTargetSystem-BmeDH4EG.js",
-   "h": "271550d93d21812b26ef9a2f59740117c1805bef6f3fd3c189c914155b5c1243",
+   "p": "assets/RenderTargetSystem-CoqN6leD.js",
+   "h": "f5cce15238e02df07b36a40713a7a33fdf557f2f5d753b5c38bf4fdf67a6abd8",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-Bp78gHak.js",
-   "h": "bbc59bf904e95e0de1b84aeae3cafa267af8018271741a31ca150c9592b2cd06",
+   "p": "assets/WebGLRenderer-Dfoo6CYc.js",
+   "h": "5f50893b4680898908a8a10bef36afeea7ed4258c72070160309cb685731d154",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-PmRp7Znf.js",
-   "h": "78ceed4672b2b3994883f11c23e40ccca306c885f2fb5658db3e13a91f63946e",
+   "p": "assets/WebGPURenderer-D74qaExa.js",
+   "h": "e2a9f7620e59917b752c68f610b0bcee9f3468c1c01cf9264b518543f4d9908e",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-D1z40AJW.js",
-   "h": "4c278502df9aeffe16afb6d7870e7ed0e243d8f62c704c708426c1ff9b0de0ea",
+   "p": "assets/browserAll-Cd6nYs2_.js",
+   "h": "b7c05454c9588f8fbb6625ccfcaf8c9c1abeeb75a69252e58143bece9c8e9ac0",
    "s": 44024
   },
   {
@@ -2355,8 +2355,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-BlTL02yP.js",
-   "h": "cdf6f363c89939943ea4de293d28a14409280b30cb72e145c5f0cac0e915cf2d",
+   "p": "assets/getTexelRangeRects-DQEVttrx.js",
+   "h": "823daef14b18ac357820503f3b4e6e4e3893d28d2e756ef49b4401d0fe7174d9",
    "s": 10380
   },
   {
@@ -3455,14 +3455,14 @@
    "s": 94826
   },
   {
+   "p": "assets/index-BMvFDWHH.js",
+   "h": "136771fe3dd45feec790a33e79549559fba2c800677538c71a2e76189c3192bc",
+   "s": 1729745
+  },
+  {
    "p": "assets/index-C1fkpY87.css",
    "h": "3485b75f4533b09aaf2f2eb97d1b2880370fd87a417dbb9cfe39d9fdd2904f97",
    "s": 169382
-  },
-  {
-   "p": "assets/index-DqttsJ24.js",
-   "h": "f97970351c9c9afde862af16e78fd79f1473c239e95c374b1d48da9e3b9906e2",
-   "s": 1729674
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -8035,23 +8035,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-Bm4npFWs.js",
-   "h": "f485b39974fd191f94c93cc8b0faa5334183aefedb3313fedd68053f07714d19",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DLMoV85H.js",
-   "h": "023d1239785a9a5f1d2535d0241e8bd753d03cca06c128bc01837b1e55dca7ad",
+   "p": "assets/web-9WcAwEJb.js",
+   "h": "af1a52afbc5413811303a752501e48e32b4962c30c7009cfc009b49d21e55f1c",
    "s": 8672
   },
   {
-   "p": "assets/web-sT7xQQih.js",
-   "h": "f6f3a0889b12e6df1d77a8da1fd14b930090f9c7094c5d975c79e6b0d05eaf26",
+   "p": "assets/web-CSWlq_sq.js",
+   "h": "ce571e6df9d16451050ff5c9ddd91701221ed7c4686675a3c6a60a69b54d6116",
    "s": 842
   },
   {
-   "p": "assets/webworkerAll-ChU5uTfs.js",
-   "h": "1d383f0e4bb25e4a3c6925ec302eb3d8b43779d724177c767388ed57d58d92a0",
+   "p": "assets/web-uz78bZnk.js",
+   "h": "cd10c8b91880457f3f01721aea09f1a3a94690701f7a4f0b76cb918abdec9a9b",
+   "s": 1245
+  },
+  {
+   "p": "assets/webworkerAll-DhCxcbvr.js",
+   "h": "10aaf6dbe48138b060a88f0f9bd3ebbe9acd3b63454b41019baa1b7c310d2acb",
    "s": 15989
   },
   {
@@ -8141,7 +8141,7 @@
   },
   {
    "p": "index.html",
-   "h": "72dc5d73ffa0377b9dcaf52b5c477a634843af58214c66c1586e48f7a8e74bfc",
+   "h": "c642ad9b837f9b4bcf6ab8118d176482780a1155c959685aeba921ab9d33e5a9",
    "s": 493
   }
  ]
