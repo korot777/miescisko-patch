@@ -1,32 +1,32 @@
 {
- "version": "0.12.191",
+ "version": "0.12.192",
  "shell": 1,
- "notes": "0.12.191: Statystyki zamiast Rankingu",
- "date": "2026-12-11T20:21:48.498Z",
+ "notes": "0.12.192 — grafiki z listy 9",
+ "date": "2026-12-11T20:42:06.461Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-CHmd6Rxs.js",
-   "h": "7311447faf3d25b60ae8a7ebf31a3c5ecb8daff9a0575586188a9de1e7b00851",
+   "p": "assets/CanvasRenderer-DJgo1tyh.js",
+   "h": "da073ff1e8410e7de2a1c7b5618d511178ca7b617be8761d2ed586bf7b102cf5",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-B61j4CAg.js",
-   "h": "c5103971b575997f0509d2bdd2cde79371dbab8a11ee2953dce635d2f7adf62b",
+   "p": "assets/PixiRenderer-BduwyTOV.js",
+   "h": "7585c5e0690869bea491e33995e0f323abebe04649b996a65e23de2a0917f947",
    "s": 438737
   },
   {
-   "p": "assets/RenderTargetSystem-Jywj9aF9.js",
-   "h": "29a7723167838f3f6f9d6dc1182a20753ab13a61725afc4cac4d1d9e14402c0d",
+   "p": "assets/RenderTargetSystem-D2VZfn_n.js",
+   "h": "cebd97d2e8bac6fa51df4b7ea3c5813b1fe6e20a3aface00a973742a3819761c",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-Cc74X6Zo.js",
-   "h": "68ec2b8fb2232726d9ea0c7e616b809a6d30af95a444035ede04f68f1c3ba0ca",
+   "p": "assets/WebGLRenderer-CeOIiBWL.js",
+   "h": "0ab0746f0b5ed62eb6a453348ba942c32f640d77b0794e2b1e7f570b264aca73",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-B7plE2r3.js",
-   "h": "a834b46d4d75b9de49aaf057468a664a198e5621eacf6250992b04208ddddc12",
+   "p": "assets/WebGPURenderer-AWE-H4Ql.js",
+   "h": "79dfa87a458bb709322a3a5853eb6faa4a97c6be075908b813ac7267e50050f0",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-DEL-j7Yw.js",
-   "h": "776154d641a8ac57636c62d39f35408f20aa0e8ef3cc312a6144edf43cd53b9a",
+   "p": "assets/browserAll-BtrHyfrs.js",
+   "h": "3c30d8f1a96adc2dc6b99c7360c2765325b6d2c16add06d49b2ce200789774cb",
    "s": 44024
   },
   {
@@ -863,6 +863,46 @@
    "p": "assets/card_back-DTb5KiDc.png",
    "h": "02796f90aa5ef6e65498ce20bf2a31689d62d2a897e4159d9a38adf7ad529623",
    "s": 195018
+  },
+  {
+   "p": "assets/chal_bieg_z_przeszkodami-BcjMdBzJ.png",
+   "h": "5303e840992a76292420efce62ba75a3a7b03dd36c8aa02b5c70359ebd69781c",
+   "s": 72422
+  },
+  {
+   "p": "assets/chal_boss_rush-ZLXYBrha.png",
+   "h": "57c0b8d11e2391cb12e8c459f1b6131fe8899256cd958554c0b54e05edab4131",
+   "s": 95831
+  },
+  {
+   "p": "assets/chal_chaos_losu-y9Dr7m60.png",
+   "h": "2b184922985964d76c817f59a66f27f055e440c5d6951bb0f9c097f6b9167c7b",
+   "s": 110340
+  },
+  {
+   "p": "assets/chal_kapitalizm-D9S-vODd.png",
+   "h": "dfdc0ac9b6ba084e5660b37af5e840127295564ed1e3da1c8cef8232476dc4bd",
+   "s": 88750
+  },
+  {
+   "p": "assets/chal_nocna_zmiana-K4MZt2up.png",
+   "h": "58a2b2aa46e6862e7c38f2a1abeeaf724c0620247e45f499dbd3870ce1d239eb",
+   "s": 93886
+  },
+  {
+   "p": "assets/chal_post_scisly-DCWZCTRH.png",
+   "h": "3db76058f87053eec4a5209b752b2df4180e9725480c51e7e3357d31c5f0d4c3",
+   "s": 135537
+  },
+  {
+   "p": "assets/chal_strefa_komfortu-BrIjNL0t.png",
+   "h": "7c1d3f163ac418b1e959ce05c7e8a26de82d8e93740104a81f798f4e5cf7840e",
+   "s": 125565
+  },
+  {
+   "p": "assets/chal_szklane_dzialo-DIUmqcxj.png",
+   "h": "61eeebe6cb0da396db641d7a3a4a94db42421fd56056970a196ded0f6170de36",
+   "s": 83868
   },
   {
    "p": "assets/char_adam-BsvbVi1c.png",
@@ -2285,6 +2325,16 @@
    "s": 31475
   },
   {
+   "p": "assets/gameover_death-TRFiJw8p.jpg",
+   "h": "c22aae031ac551b9a8f59b59e726367c82287d50f88276c1ce2f35cdda613477",
+   "s": 217790
+  },
+  {
+   "p": "assets/gameover_win-CNeUt2-M.jpg",
+   "h": "d1b8986ac46dbbea6e7e0d7eb9ffe8070fe9ad90710bc967a7bf5e2a065e7386",
+   "s": 266224
+  },
+  {
    "p": "assets/gas-Be4J2nZX.ogg",
    "h": "f0ac6419e54d898c4c995fff92827d33a6b0f4522b303c0bf1c022153d6cd1a7",
    "s": 9001
@@ -2305,8 +2355,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-Uydsf3EF.js",
-   "h": "43d35b35db4c1738f71d4a179c10b1fceb31d465f3432b9f289af90bd915c521",
+   "p": "assets/getTexelRangeRects-BxjF78v4.js",
+   "h": "59af4b063f0202d397922d8e671ced9af4348f85de296c388f929cb8d256f21a",
    "s": 10380
   },
   {
@@ -2915,6 +2965,36 @@
    "s": 21429
   },
   {
+   "p": "assets/icon_m_cd-DXMZY_86.png",
+   "h": "5c6d3f0b1a294894fec8346ab40e5669c1b7a94738457ed0042c568f724b8c3d",
+   "s": 104414
+  },
+  {
+   "p": "assets/icon_m_greed-l_-kk2ej.png",
+   "h": "e33c68f22f1b68c08d070842b0453e9636c2aa4e639b6f5bd32a404a56cd2070",
+   "s": 136977
+  },
+  {
+   "p": "assets/icon_m_growth-CXiDP17z.png",
+   "h": "6700c7e21652d0300ad872c2a1e7ca85190d254801e5451b74c8442dcd5ae078",
+   "s": 115881
+  },
+  {
+   "p": "assets/icon_m_hp-CtnhK1bE.png",
+   "h": "ef27d3594419572bb89ac5504b870b9b05ebb0db1263a4000b1df9a7be9b2290",
+   "s": 103664
+  },
+  {
+   "p": "assets/icon_m_luck-CLa81JBi.png",
+   "h": "bcff6d4b082054f57bde5c5ca493097bb28eab8fbd39e089d96158c43d505ba4",
+   "s": 94351
+  },
+  {
+   "p": "assets/icon_m_might-BBvsmZSE.png",
+   "h": "183c9ec40e43d7266312e6789398a1892697da47c10c08fbb0de01768c3bcce6",
+   "s": 81625
+  },
+  {
    "p": "assets/icon_mantra-DcLV9eKA.png",
    "h": "b5a0f458f4403d0988374f0ee5e4033b992921617cf943fc94be9fb3a590500b",
    "s": 27366
@@ -3270,14 +3350,14 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CjKvR7-m.js",
-   "h": "992c23de704fea7ca0957873a10e9538f1c765a2a59ae06627b332ed1fbd8505",
-   "s": 1712347
+   "p": "assets/index-BX-Gg3cC.js",
+   "h": "758bac7f545887b97c9a8879d7105526b15da39a67e4caf4283e45a9abfdb43a",
+   "s": 1723640
   },
   {
-   "p": "assets/index-_UFPVb5y.css",
-   "h": "d71287d1177d1d2ae21fa32174f58e3195e5ab530569b47a97796662bedd2938",
-   "s": 166769
+   "p": "assets/index-C_CYyow2.css",
+   "h": "eb19048eaa1d6b9d7fd20873f4e82fb256a96d112c14f94ca831efe7a4c2e93b",
+   "s": 168882
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -5915,6 +5995,41 @@
    "s": 29362
   },
   {
+   "p": "assets/pact_brak_jedzenia-DL4KJKSj.png",
+   "h": "5377ca892d1f8da8a732191582a7431571c2016807661783fd29c40c0d386c85",
+   "s": 91368
+  },
+  {
+   "p": "assets/pact_ciezka_reka-Dlce2J26.png",
+   "h": "46e284446008e1e383dd40b2faf2ed7bbbf8d377e672961fb9f40727f0063544",
+   "s": 79042
+  },
+  {
+   "p": "assets/pact_inflacja-DwBxfeIx.png",
+   "h": "999c3bc9c3cad4dfbe425e9d93742cd093be999a4aff81e706e2feefc49a6cd6",
+   "s": 93042
+  },
+  {
+   "p": "assets/pact_mniej_wyboru-BBPkeiuv.png",
+   "h": "59e6b5cee46babd45569a69bcc84be01d7f1f84c20905c3f513101a290af5bf5",
+   "s": 92815
+  },
+  {
+   "p": "assets/pact_podwojni_bossowie-DI9QrWfJ.png",
+   "h": "ff18fdd7321705aa0792d2afbfcd4377481ca914b9bc22c18a21ae9126174205",
+   "s": 98849
+  },
+  {
+   "p": "assets/pact_twarda_skora-BIIP6Bv7.png",
+   "h": "4eb4250e679f349ac1fbc57a438b534edc7d182e44f90c8778a7b9bbc2031ac3",
+   "s": 107988
+  },
+  {
+   "p": "assets/pact_zegar_tyka-wrc9gFRy.png",
+   "h": "3d8a0dc2a1a4ca006a99d40a46dc013f5eb9cda143cc8b4a511a210e2a097c71",
+   "s": 105151
+  },
+  {
    "p": "assets/patrycja_bark_boss1-C-RKHfvL.ogg",
    "h": "7b39ac8ab9babfb4516d2467254f801e55777971ad9c0da954d0e31a6d9b80f4",
    "s": 43497
@@ -6498,6 +6613,46 @@
    "p": "assets/prop_zakopane_snowman-BcTkrFhh.png",
    "h": "b0262051db74648483c96a523fd108a09c6fd8d0a697bf6651dfc73ef92619c9",
    "s": 29248
+  },
+  {
+   "p": "assets/reforge_backlash-vLNHYNsX.png",
+   "h": "9230b955b11f7b53f4c0b3b373f773628efce79d5663da4d8e65700ab255129c",
+   "s": 76947
+  },
+  {
+   "p": "assets/reforge_blood_temper-BxuZP7Eh.png",
+   "h": "ded7ff4438167161ab50c906a021c0fba4c5fdf74649798104572eaaa41c8d41",
+   "s": 68146
+  },
+  {
+   "p": "assets/reforge_double_tap-DGoei1bf.png",
+   "h": "aeb90097ae0222b212e2c7dbebfd00ca1f497283792334034a379cc4f943c356",
+   "s": 72009
+  },
+  {
+   "p": "assets/reforge_executioner-wX-wlGjL.png",
+   "h": "d729e6711f478141a37dd731b99cdc712db02a0185ee334b556107379c548a70",
+   "s": 65276
+  },
+  {
+   "p": "assets/reforge_orbit_shift-Dd_HDfdV.png",
+   "h": "74db85141933de481cf57b91c221ff9e17f71835fec9b510395e7c7b59c992d4",
+   "s": 75024
+  },
+  {
+   "p": "assets/reforge_overcharge-Bvm3Df4O.png",
+   "h": "ba93e52da4357a365a21c080ff77621d1b9b9fed8b4a25c65451d56e3057a9b0",
+   "s": 74251
+  },
+  {
+   "p": "assets/reforge_split_crit-BIQd9Coq.png",
+   "h": "7243719c72da8190050ec4628b8ff098071cae49c1e0c9645c385d8f73d930b5",
+   "s": 60774
+  },
+  {
+   "p": "assets/reforge_vortex_pull-D1gv4Qxg.png",
+   "h": "51e7ad2e0ff9fded887ade746542d383d0c9c26294957d1575e04398ebab162c",
+   "s": 69905
   },
   {
    "p": "assets/robert_bark_boss1-BOR6FfXi.ogg",
@@ -7425,6 +7580,111 @@
    "s": 118269
   },
   {
+   "p": "assets/stamp_death-BhpHXuXr.png",
+   "h": "5677f790e020e7f13d1d9611f13bf0ba881055eb91462f5f395fdf4a88a0eabb",
+   "s": 78310
+  },
+  {
+   "p": "assets/stamp_quit-CfkwdKLt.png",
+   "h": "7c0127ce0787ecdd20703a6166fc58a6e45b5daf416e216db9a02a0ceb8fb21c",
+   "s": 68337
+  },
+  {
+   "p": "assets/stamp_win-BqC-bK2u.png",
+   "h": "09857f6e66d145b0d19c2795bd29e1ed08d5a25e1e7a1629fccc69ae9191dfcd",
+   "s": 64062
+  },
+  {
+   "p": "assets/stat_best_level-_qzytQT6.png",
+   "h": "b876d4c617b779d0d6753d17df27f69b18e8466a0ea1200235b930789f4bce9e",
+   "s": 23020
+  },
+  {
+   "p": "assets/stat_best_time-BpCMITcb.png",
+   "h": "b35eff0a6087b2da64b7c4824fd2c220b1764d088ba539d13760cfb074721365",
+   "s": 25094
+  },
+  {
+   "p": "assets/stat_boss_kills-DNEvcryT.png",
+   "h": "0a1861707baf832e71da1195bb5c2fe30a5963f5767564c38a3cc13f20cbbb84",
+   "s": 16096
+  },
+  {
+   "p": "assets/stat_damage-CWsjD7sV.png",
+   "h": "b9fc98c898dfbd971ed7d944d24c766f1a5af96dbc6be78f2ecf4f9547c1b59e",
+   "s": 26092
+  },
+  {
+   "p": "assets/stat_deaths-D7oVr-Xp.png",
+   "h": "1f6705386ae423e80bb2918be5f938f0430b78a4fc0bad6f9dd76336be2c348c",
+   "s": 24901
+  },
+  {
+   "p": "assets/stat_distance-BvZ0CE2z.png",
+   "h": "9b6d1851779fa78817da9f2474c9018957fa6af64c543f7581848a33f87a392a",
+   "s": 18854
+  },
+  {
+   "p": "assets/stat_endless-DiSKr9A_.png",
+   "h": "3534b9379ccaff02d94f547a2257a6889ae5fdc39e3ba995f448c7b1ce19fd0e",
+   "s": 19721
+  },
+  {
+   "p": "assets/stat_evolutions-CKZ9jDiv.png",
+   "h": "ddbeb694eed3b6ed40248750f0ab6bcf8281ee9762667e814b7b6fe4c89f2ccd",
+   "s": 21048
+  },
+  {
+   "p": "assets/stat_fav_character-CwGjgU-R.png",
+   "h": "9a319d163a81f045d0e8e447f9851b8e60ed65c9542c1e07aa561d5b96b15cc7",
+   "s": 22523
+  },
+  {
+   "p": "assets/stat_fav_map-CKQYhbmP.png",
+   "h": "462479325d67727cca450bb8af8e47c04f4e07d46d495704148ccc6792c79685",
+   "s": 32119
+  },
+  {
+   "p": "assets/stat_fav_weapon-a4_7mKfI.png",
+   "h": "357fb6d426ddf5e98efb724eaf0e7c93be165ef3ede5f239011d928fd6035625",
+   "s": 9040
+  },
+  {
+   "p": "assets/stat_gold-DDU4nDa7.png",
+   "h": "d870122d1d503c1e1fd0b82cb0013a76bcdb7d5292e616cfa9a6ee2e98b5b33a",
+   "s": 23954
+  },
+  {
+   "p": "assets/stat_items-CQk9SLi2.png",
+   "h": "99ea3fd3c693abb7d118e4438a4aa9f72177d984b04359cd5e515da8d9ab0a77",
+   "s": 30098
+  },
+  {
+   "p": "assets/stat_kills-Blt-2XIM.png",
+   "h": "92c0ccee91fe96a512b7bb71aeddb8a43b721bedb1723f460aa0d756f4655843",
+   "s": 17539
+  },
+  {
+   "p": "assets/stat_playtime-Cpa-aa9G.png",
+   "h": "24d052436a90d79f79a36c1ed2957d2516273e56841a471b41b1f964ffc79a73",
+   "s": 21092
+  },
+  {
+   "p": "assets/stat_runs-C5Dg3vdI.png",
+   "h": "219eb4a97342d8b8d637a8d6f9806e0f59778673e77fcdd5af5086be3c480f70",
+   "s": 30452
+  },
+  {
+   "p": "assets/stat_winrate-D7z1ShDp.png",
+   "h": "ac3109750151ef8e16d7488b89f518d071af7dc23119fdf5a63d7ad45db3565f",
+   "s": 16317
+  },
+  {
+   "p": "assets/stat_wins-kjbYba4o.png",
+   "h": "6780830424f1603a6bb0b350dace82bcb3c21340ec026cf32881ceae1482b00d",
+   "s": 21207
+  },
+  {
    "p": "assets/the_next_level-COKyulvi.mp3",
    "h": "38966fa814ca719ec0a9fd32600ce00f6e5e8828f662bf1eeb9b96a7609dd368",
    "s": 2947910
@@ -7470,14 +7730,79 @@
    "s": 3102555
   },
   {
+   "p": "assets/ui_arrow_up-L9dak_UF.png",
+   "h": "441a695c38231aea418ae7a6f5522aa1636739dcefa58ceb2c99ffff3a5ab140",
+   "s": 13829
+  },
+  {
+   "p": "assets/ui_banish-DHC3uJkr.png",
+   "h": "51a3c1c05b0466485cfe81d1b8b57dac148bf6dd47b0b46bf55b68c49da10a3f",
+   "s": 18651
+  },
+  {
    "p": "assets/ui_bolt-DXGBriDV.png",
    "h": "86934834a1bf22ed9e06bd140af686b7f8a5793e59ea4901c97efd2999829875",
    "s": 4512
   },
   {
+   "p": "assets/ui_boot-DPjL_U06.png",
+   "h": "6865f3ec4951ca331d297ca57c88a9608dfbee6a4baa530e055baf9b1e93a082",
+   "s": 9994
+  },
+  {
    "p": "assets/ui_boss-cfNjvird.png",
    "h": "10c83b52b45dc2ea494b681e3c74e3161351b9f97d9d0efb674d73e3fac7bbbf",
    "s": 6326
+  },
+  {
+   "p": "assets/ui_cart-ZN4fxj2p.png",
+   "h": "c47401a5d63b09b42e651cf7496c42be98c54e492a5ac532fe324ce715f16765",
+   "s": 23961
+  },
+  {
+   "p": "assets/ui_clock-JQugGP0b.png",
+   "h": "ff0e8ae2df198c96758ccb71cf8417be3ff4f6745390cab7164458e595f341ba",
+   "s": 22258
+  },
+  {
+   "p": "assets/ui_clover-CliwAqA4.png",
+   "h": "4a73615b7f94fbcd4aceb81dd21e26529617a5530b539c1f0a1b3019a52e891e",
+   "s": 19720
+  },
+  {
+   "p": "assets/ui_crown-BiA1BajZ.png",
+   "h": "f7af869fcfa4b224a235c32aac68e7beab0b306962aa17ed6210ee8d08a90318",
+   "s": 15351
+  },
+  {
+   "p": "assets/ui_dice-BeGcPCsE.png",
+   "h": "93695d4201b46f6c0ffac334f340dcac403f0efaa63ce7aa960f95de4178ae49",
+   "s": 20487
+  },
+  {
+   "p": "assets/ui_eye-By3c6IMF.png",
+   "h": "8e004c22325bcad0b73a76523a603fbb8d79876c56d081248f3c4766fa13460d",
+   "s": 16885
+  },
+  {
+   "p": "assets/ui_flag-BMwLa85S.png",
+   "h": "39f92e2c43d9643c6ab08f454ad62d5779751809110095ebd5dccfa4cb9435f8",
+   "s": 16681
+  },
+  {
+   "p": "assets/ui_fullscreen-CmoV1LNr.png",
+   "h": "619d0f4cf6bb93c4c019b2b8ef156b5d0f4f27e782a43a27e3d17b2269ef5914",
+   "s": 16946
+  },
+  {
+   "p": "assets/ui_gear-6X606PaU.png",
+   "h": "5ad56afb5f1dcafd702070c40a3188d28274bd4f689b1f4343051fd0cf6f8c89",
+   "s": 20167
+  },
+  {
+   "p": "assets/ui_heart-C_7ZLKmf.png",
+   "h": "c3dfe111779fdc0737b1e8339e4e9ef1bdcdbb145a46fa38ac8edd053dc80d70",
+   "s": 18603
   },
   {
    "p": "assets/ui_infinity-DchK69OZ.png",
@@ -7490,9 +7815,84 @@
    "s": 4237
   },
   {
+   "p": "assets/ui_magnet-BFVq0xFp.png",
+   "h": "b4adf93ccac3ad5711c83c5548d0007e160419979aa4b2967dcfc51c2e115ae4",
+   "s": 22146
+  },
+  {
+   "p": "assets/ui_medal-Bguazu6E.png",
+   "h": "fca521036d341b7a5b06ead68e271d359fa8394b2c142bc550ab8155423d2e4b",
+   "s": 18716
+  },
+  {
+   "p": "assets/ui_music-Dw5139uk.png",
+   "h": "e7cf24a5d815cba42384210d6980c31be4bb37e8118655aa75ed4449d920f282",
+   "s": 15264
+  },
+  {
+   "p": "assets/ui_mute-ToS8UZ1L.png",
+   "h": "75a1887a0fcf4cf1e4976a42fb3ccf6eda0edb30fa9584cf1f7fa509bb37c1a5",
+   "s": 22647
+  },
+  {
+   "p": "assets/ui_radio-B-BpLNXs.png",
+   "h": "34230c68045deb1cfff55c652eaa9e1e7615414f6dcd6cf9a5b34002c4383d67",
+   "s": 25408
+  },
+  {
+   "p": "assets/ui_shake-DVj_J2Bg.png",
+   "h": "5c25e3fd8633c61efa3d2d4c4ac1b325fb91b0cf18c4f789a59b593f7d11d71d",
+   "s": 11131
+  },
+  {
+   "p": "assets/ui_shield-9gGUW5xb.png",
+   "h": "629936652c2f3f72608d34ffb7956d56b6dcbf56306e87247f307804b5650c1d",
+   "s": 28921
+  },
+  {
+   "p": "assets/ui_shirt-7fXNCwgw.png",
+   "h": "142e2cbcb48198fbf5749e3a8bd52904e4792882add3c8f4f98c92c4a733f58f",
+   "s": 22355
+  },
+  {
    "p": "assets/ui_skull-Z-Umu5M4.png",
    "h": "a9295d06a58e82a082171f557cf94ba6639a3189c10f396156444f6d3d5e2749",
    "s": 4713
+  },
+  {
+   "p": "assets/ui_sparkle-Ddh6XslJ.png",
+   "h": "e6303b99773f89709b9cca3e552018a810647e4456d08fec09003a82dd6e0308",
+   "s": 10323
+  },
+  {
+   "p": "assets/ui_speaker-DGClRQfA.png",
+   "h": "39c00e30d46676dcba25ed233c0b2853da9c512a8be1d7775e82685bdb0d66a3",
+   "s": 18113
+  },
+  {
+   "p": "assets/ui_sword-CodoDU5s.png",
+   "h": "3c8a51252aac5f4c836a02fe3335240c4b6cbf38e8f94f07abd4a0c9d6fd8cab",
+   "s": 16278
+  },
+  {
+   "p": "assets/ui_trait-D4Iq2Z9F.png",
+   "h": "5524d0f21e7dd899afd5fb2ccb49a3d64aff393dd087925a73fc0ea5ad0910ba",
+   "s": 9620
+  },
+  {
+   "p": "assets/ui_unlock-CDF436BC.png",
+   "h": "809954497424374c53ed1fa6459a62e876a291322b2391643d11ee0e339d4bcc",
+   "s": 20848
+  },
+  {
+   "p": "assets/ui_voice-opDayJQl.png",
+   "h": "5964b537f4d6ca836b39ce6e51a94cf83e203fd6779b6492f0b5aa00a4568184",
+   "s": 17736
+  },
+  {
+   "p": "assets/ui_weather-B700CWRA.png",
+   "h": "9343d7610e9a04810e5b666b5ed051a3925828845f1a116ce7c98934048e763f",
+   "s": 18222
   },
   {
    "p": "assets/victory-DARy13yh.ogg",
@@ -7500,23 +7900,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BGc7-Gh1.js",
-   "h": "405a051bec39e3c9ea5985e90987e1ad2735775e86bfb2462b1e48637a0f4a35",
+   "p": "assets/web-C2nCNErc.js",
+   "h": "d533c76e8857c52ef4603312dedd5f899af5fd9fc2bf1d958c1706481ad85eb5",
    "s": 842
   },
   {
-   "p": "assets/web-C8_W17v1.js",
-   "h": "c40845a335f737fa1cd261e36684c7616f35bcdde6c45093cc2d66b7bb8a4bb4",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-ChlTkVw7.js",
-   "h": "7ad913ae3a560fb3382637281f27f3bc1cef2c00459bfc10d0f909404da67875",
+   "p": "assets/web-DJhu6azm.js",
+   "h": "13da7d9075ca13c8a20c9343fade89a525444044232a4e4193fce07aee166016",
    "s": 1245
   },
   {
-   "p": "assets/webworkerAll-DgiBJAqd.js",
-   "h": "3a48b47d93f6a24558fab52d876d4fdcd3174e4bc38f6a07c118daf8b40425ff",
+   "p": "assets/web-yQOEJoCA.js",
+   "h": "a546d81b795159350d1005951b101786003cb1121409a1211e1225fee38a2be1",
+   "s": 8672
+  },
+  {
+   "p": "assets/webworkerAll-b5HXvroI.js",
+   "h": "f54a386f2ae32cc397841af7977a78baab549a51369ddf4c4e6ee251df6c73c1",
    "s": 15989
   },
   {
@@ -7606,7 +8006,7 @@
   },
   {
    "p": "index.html",
-   "h": "b4936004b557ff981f73f52c7eb91fa4ea2ea4374f220244809e759360bd6f7d",
+   "h": "f600d38fb9a36ff37ad02f64cf2ce7c7bdb32eef97889eac7842285341523780",
    "s": 493
   }
  ]
