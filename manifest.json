@@ -1,32 +1,32 @@
 {
- "version": "0.12.196",
+ "version": "0.12.197",
  "shell": 1,
- "notes": "0.12.196 — bonusy maestrii",
- "date": "2026-12-11T21:34:39.843Z",
+ "notes": "0.12.197 — maestria",
+ "date": "2026-12-11T21:41:03.086Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-BfabvBZh.js",
-   "h": "98b66e0e37822dcacf4335095a305d17c808c6a93c11a575ec60a6a598c313bd",
+   "p": "assets/CanvasRenderer-CjksN-uH.js",
+   "h": "55927e0aca3a7d5bdd97194fa9713874dbca2fdcf8a166367d957e8fedccba24",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-D96YIeD_.js",
-   "h": "b4364f90be5081f6e42251ac37da95b26f7723d3c853db2ecb0b1663c6972999",
+   "p": "assets/PixiRenderer-BjZDjedb.js",
+   "h": "c22e0ed0837e926f0189c8294cc5e440a0590c2bbd465721163caf348ed03ec8",
    "s": 438737
   },
   {
-   "p": "assets/RenderTargetSystem-Dr15eCHz.js",
-   "h": "daeb223e6aa85db41bfc108f44533624a92ceef3962929038de5bd360082745f",
+   "p": "assets/RenderTargetSystem-CuxuZxx5.js",
+   "h": "691d501f3dfc3d71416d2f2b2413e20399ea85d814d0ee2fcfefbc9fbdc33017",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-sJEDgkub.js",
-   "h": "f9d566b902f5633be4e24bb6934f34bd66b6d4e94ddb2694492ee727c99706e0",
+   "p": "assets/WebGLRenderer-1nPIFTli.js",
+   "h": "db50420627d664caaf17c65851b0e88568254b5350a286c2cbed62e597e53870",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-BMFeGD3A.js",
-   "h": "77122d4f20cd48a6282ec838ecf0b5a70817ca1cc8841f2762c8fa6bb403349c",
+   "p": "assets/WebGPURenderer-Bc2qQqdP.js",
+   "h": "b52016f22613dcde7c7caf5b71d861d2813fa997f729a36f652dd20c750d2e0f",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-ZhNnSCTp.js",
-   "h": "a821afc41872ca4961e4bb1b6e9256d2eec7d0ed33880a17338c68389aa359fe",
+   "p": "assets/browserAll-DHAdlhvw.js",
+   "h": "8a098f4082c9345ec8e078812c0251913221de2a992119a1090ae722041a6c8e",
    "s": 44024
   },
   {
@@ -2355,8 +2355,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-g5qEK9Vc.js",
-   "h": "b195c73e2817771c49806ea8dc8f5307726fc0f15317dfcbf69950c2b3760a7a",
+   "p": "assets/getTexelRangeRects-D3mXohAY.js",
+   "h": "bc0d720040daf27442089e95adf62517fd70dc34a0ef455c7bb88d916070d962",
    "s": 10380
   },
   {
@@ -3460,9 +3460,9 @@
    "s": 171105
   },
   {
-   "p": "assets/index-C92yRmp4.js",
-   "h": "436374c6ad68ffdfc851f05bd760d73baba7bf1bcc761fd321d4aa347606a985",
-   "s": 1730909
+   "p": "assets/index-DRwWsW-p.js",
+   "h": "697d0164cbb50ad57b6185d7e18eec9f717749661a2506c31fdf1923d6b657e2",
+   "s": 1730877
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -8065,23 +8065,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BeTWvIi-.js",
-   "h": "7bdd01d1e5502e71d6b2921c98921c27430b3a405a966c6650c909940e57cab9",
-   "s": 842
-  },
-  {
-   "p": "assets/web-Bf1IAbFi.js",
-   "h": "ca6a4f1afbcb2ce931b95f38bbea6b6831d32372f2e0d1a4369d936053465d82",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-BsnEdeKI.js",
-   "h": "f95c3cf4efef65a80a5ea9900a504612bebe7dd1f3fe989adb02c23a78381454",
+   "p": "assets/web-BxuPgAhR.js",
+   "h": "66d8b85cad25490addcfc1f2ecbf8f9869d00352da8d64d09c6e1a5f3b35ca34",
    "s": 8672
   },
   {
-   "p": "assets/webworkerAll-wtG-X5Dj.js",
-   "h": "1568365d75d09374c1c96d4213e68c29aeb3a2875aa39f7570992baf09aa3329",
+   "p": "assets/web-CdzckU6f.js",
+   "h": "b6c99e133e3bd5fb9be562c70a0f5d51ef79bb0f49491103f6c09cdda067fa28",
+   "s": 842
+  },
+  {
+   "p": "assets/web-seEBBEzU.js",
+   "h": "d675d146f41e0ad32b2f0059c68c05a97171139b4ee667c3f204e266f2307d3a",
+   "s": 1245
+  },
+  {
+   "p": "assets/webworkerAll-Ca137YL6.js",
+   "h": "0082a2d4d2edc8748400fb6ab13c9191db2afbb45557cf0c5a53e0e6009f67b3",
    "s": 15989
   },
   {
@@ -8171,7 +8171,7 @@
   },
   {
    "p": "index.html",
-   "h": "0d47ad0c42972f2aa10f69ea831fb4e7d068833932fc6fc6f5a40bbef46cf737",
+   "h": "0dd14740c8c60751db8f771d11fda5492d2584174a55d012ac95b458bd65b918",
    "s": 493
   }
  ]
