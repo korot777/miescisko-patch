@@ -1,32 +1,32 @@
 {
- "version": "0.12.200",
+ "version": "0.12.201",
  "shell": 1,
- "notes": "Mniej przycięć w późnej fazie, więksi bossowie",
- "date": "2026-12-12T17:48:03.482Z",
+ "notes": "0.12.201 — nowy Paweł",
+ "date": "2026-12-12T18:27:37.832Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-TJ1AM9jN.js",
-   "h": "b6d695e990abf0aed7bb444fb7b57de0e9c5aa02f825be217c150909f7565bf2",
+   "p": "assets/CanvasRenderer-BdbTBY4L.js",
+   "h": "eb3b20518fc08bbb990405e7e81c1ed7834b918386a5b121333d1a0781b50777",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-C8wYSPQP.js",
-   "h": "6e6f98834a87c6b3f2bb221997b7be19f6ee7f7d0c026cbc744e44d427f05bda",
+   "p": "assets/PixiRenderer-BkxmpetL.js",
+   "h": "53d44e5c30b0d2c6b2264db01798c2f67dcb9edc5f7db30a7aa5a304a79185ce",
    "s": 438812
   },
   {
-   "p": "assets/RenderTargetSystem-DmRWgfAT.js",
-   "h": "1755099b9205af55aae4699689a50089ac8bf11e361fff5ffeeec59e914b3c86",
+   "p": "assets/RenderTargetSystem-BOtU0s6i.js",
+   "h": "fd43303042924cc288c929f63a92b117a67b510ad0aee7ebd0b9c3272f71cc2a",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-bZqLBHBa.js",
-   "h": "57d7350d1d2992c35998853f545cea280c8ff5de4d04326a2515e8133b44b8f9",
+   "p": "assets/WebGLRenderer-DnSkUHuS.js",
+   "h": "f8af6f6046c4766cf46fd22bb26ea9dedeb79aab1311791236f6fafe31e00e84",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-ZwRKit1G.js",
-   "h": "a605a98bd25d230b82e3f256e740b36f7cac8ef0d5c3887f7ab1d3d059df76a8",
+   "p": "assets/WebGPURenderer-CGvMsqPv.js",
+   "h": "9a7f05bcb13708dcb5a3d4000d0921f9b974b418c7b2617a9bc5901597b4dcc9",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-DArHkLYD.js",
-   "h": "d90ccc69e591393c5736995cd20d1d50d42069ef1ed9889da7d9133adbcfb406",
+   "p": "assets/browserAll-CqSg4zVG.js",
+   "h": "5d091161ab2fd0a12ccc51a682662c31623b0c4d76ee8ca29faabc364bbb51fb",
    "s": 44024
   },
   {
@@ -1155,19 +1155,19 @@
    "s": 31320
   },
   {
-   "p": "assets/char_pawel-B1n7JpE4.webp",
-   "h": "dea32c97ed078d458541d49610ac08215232fd39d6ccb6e642be7b19e771bb2a",
-   "s": 54282
+   "p": "assets/char_pawel-B-RCpW6T.webp",
+   "h": "0e0aebdc3df1a17088e84edff955ebae2201fec0c49f4d668dc992c36633b49b",
+   "s": 22480
   },
   {
-   "p": "assets/char_pawel-BcbPmD5Z.png",
-   "h": "80876085d53aa7e2f5ada039a8342569feadc827a794258ebd097d76a517909d",
-   "s": 30897
+   "p": "assets/char_pawel-Cx43-UH1.webp",
+   "h": "91659829212618aebfd392130acdbb7cbd20d51f11fb470245c5206fdb54f811",
+   "s": 35548
   },
   {
-   "p": "assets/char_pawel-BtOfi7vI.webp",
-   "h": "4ba9498cb252182069119f631e84af5ec7752370146cdc375f64fa6918110294",
-   "s": 27496
+   "p": "assets/char_pawel-Dj4XxEsW.png",
+   "h": "588413f45ce01e75a048efdb12abd971b8699d071eea8441e90d5ea7105f3984",
+   "s": 26595
   },
   {
    "p": "assets/char_potas-BYPl-smM.webp",
@@ -2470,8 +2470,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-mRDG4KGW.js",
-   "h": "b4f991cba3540bdf84ac74605f52cb6e502299fb9d1ee1d6cf68b0cf29a32645",
+   "p": "assets/getTexelRangeRects-DjiwJUVM.js",
+   "h": "de3e2feb8bcf2b106feb5f300590f6aaaf964b9122ab846aaa9b8a9880980b3d",
    "s": 10380
   },
   {
@@ -3575,9 +3575,9 @@
    "s": 171105
   },
   {
-   "p": "assets/index-CB0Ev06_.js",
-   "h": "49654c856e688fed9b0ca45e27e1d88654987385e34b3d1f1d307cf1bfed09a1",
-   "s": 1748196
+   "p": "assets/index-BgYko6cK.js",
+   "h": "33a6987033559f4228b3acdf8616d4fefc2be586c3a7f6a33906bd34ebe38b28",
+   "s": 1748167
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -6535,9 +6535,9 @@
    "s": 77971
   },
   {
-   "p": "assets/portrait_pawel-DdjUmlsL.jpg",
-   "h": "abb6b2134b10cb5c2627ab59dedc29580eb1b0020093967d721ac141dd0e3998",
-   "s": 84787
+   "p": "assets/portrait_pawel-Bf90-weP.jpg",
+   "h": "9ce2688f6f3362a3ef08ea7dfa2070ec35830eab74500b2cf5704d5a5541a1c7",
+   "s": 94060
   },
   {
    "p": "assets/portrait_potas-CTX9w5WJ.jpg",
@@ -7205,19 +7205,19 @@
    "s": 59072
   },
   {
-   "p": "assets/skin2_pawel-Cg8CKsV-.png",
-   "h": "b1d0d2f33cbc33e693028f3b4f131aeb953a43bbc0dbb9773e9c53e94478deed",
-   "s": 31628
+   "p": "assets/skin2_pawel-2tu-MtsV.webp",
+   "h": "3f2fdbb69a71685deb0a3ae53af631660eddcf95a0e0d86ded53dc513284cd5e",
+   "s": 23260
   },
   {
-   "p": "assets/skin2_pawel-Dwb3j1MW.webp",
-   "h": "2f8142bc5786d8dc2c767661ee3abf2cfb423be3f0c3ad885041bf07ea964dd8",
-   "s": 26360
+   "p": "assets/skin2_pawel-BGFRNpnj.webp",
+   "h": "cc287002a0fa7c592858871f1cefb7a9f245033d081e83e009eb2e567492b3e1",
+   "s": 38036
   },
   {
-   "p": "assets/skin2_pawel-Y_pUrjVW.webp",
-   "h": "33471663917390d061e23586e202d8076288b3df7a557cf05ff4674b293a263d",
-   "s": 49312
+   "p": "assets/skin2_pawel-D3ICVPw-.png",
+   "h": "14b6166eadd081cfcc06d61cd3dc4aeab49479c4b08b7274b6cd94da3726da1a",
+   "s": 28483
   },
   {
    "p": "assets/skin2_potas-B4wRPMBN.webp",
@@ -7490,19 +7490,19 @@
    "s": 29106
   },
   {
-   "p": "assets/skin3_pawel-BYeyFQhd.webp",
-   "h": "e220ec69f7c63e6216ce7c70cfb92ab50f0f9900edfa3f5421658c2fa699a2d0",
-   "s": 53212
+   "p": "assets/skin3_pawel-BFElprwf.webp",
+   "h": "c11fe652b54efe43d9d25efe72131ee3eed428f9d82bd76a469bfddc3aae7cb2",
+   "s": 21700
   },
   {
-   "p": "assets/skin3_pawel-DAYv24UZ.webp",
-   "h": "eecc42a9e2efc49dfb086ba036cabe8dfe7365ac7110940719abdded279736c1",
-   "s": 27482
+   "p": "assets/skin3_pawel-DJspVzak.png",
+   "h": "8c03d67332af6273538607558c4f55b7f42bad0e9a9b5b53b6bee29dfe7b12ff",
+   "s": 27656
   },
   {
-   "p": "assets/skin3_pawel-QyfSbbg9.png",
-   "h": "4d3adc71266129f51040127550e9a6bc86d4d15c017a7ea37b85cb3377eb9ea5",
-   "s": 31611
+   "p": "assets/skin3_pawel-PhtF4CP_.webp",
+   "h": "4bbab8a39940ffb79ff753160740765032b5821ae80120e3ca435e6cd9244a60",
+   "s": 32486
   },
   {
    "p": "assets/skin3_potas-BnKdguQk.png",
@@ -7835,19 +7835,19 @@
    "s": 29906
   },
   {
-   "p": "assets/skin_gold_pawel-Cgb2dHZ0.png",
-   "h": "82c0d6806525f82f560a0ab66998ccc79ed042ff7bc3d195da92c7e0237773a8",
-   "s": 31452
+   "p": "assets/skin_gold_pawel-B0yI9-L1.webp",
+   "h": "173f118a3002246f27a30633b2378cb100558478b95dad87dda291bec5fa383b",
+   "s": 22166
   },
   {
-   "p": "assets/skin_gold_pawel-CvUJhBAw.webp",
-   "h": "ba57a3cbcca5850b7fb55cffd96a507761ee366f2480225d6e41c4a73fe440c8",
-   "s": 51750
+   "p": "assets/skin_gold_pawel-BMC31EI5.png",
+   "h": "7576d0e52a0d93e4547acb8c5bb5443e9dba120c8ef0a87b99272ca88db0ae8b",
+   "s": 26249
   },
   {
-   "p": "assets/skin_gold_pawel-DkC3xqUp.webp",
-   "h": "be06a2051fb996f0bb83b85d764e3e8138934b5d441dbc7c9276c1e21b8bc3d2",
-   "s": 27328
+   "p": "assets/skin_gold_pawel-CMG20N3C.webp",
+   "h": "c7ff171ba1e8538a123de1ea851206228b3febe8c0513996ce04990764765fbb",
+   "s": 36600
   },
   {
    "p": "assets/skin_gold_potas-CJHreHGl.png",
@@ -8075,19 +8075,19 @@
    "s": 30076
   },
   {
-   "p": "assets/skin_pawel-BKklP_Ec.webp",
-   "h": "60cd1d385d993e5d9cc2b4f03e85fe61ad5a14f07cd48cc83eea1265799ebf4a",
-   "s": 58062
+   "p": "assets/skin_pawel-AnQXm-8O.png",
+   "h": "d729b0287f2a0f3a2b379cb55f68b55f5adc55ee9a29e9e668e099ef86ca8dac",
+   "s": 25531
   },
   {
-   "p": "assets/skin_pawel-CDSbLoJY.webp",
-   "h": "1fa53f6ec5579047d21184d92b1ecc3cfad31aa4e68dfaf2e4336e1ab39cefad",
-   "s": 28088
+   "p": "assets/skin_pawel-BZ4lWF2c.webp",
+   "h": "236fc776d8aafc2f60127c27933267437a398409bc86bf8d3c0202e62979b2de",
+   "s": 21334
   },
   {
-   "p": "assets/skin_pawel-CGltn9em.png",
-   "h": "e85bbed3c2ab82996826d9db605aed444e829f575a8d520088b9dc088c909a28",
-   "s": 30907
+   "p": "assets/skin_pawel-CnKzG0A3.webp",
+   "h": "d4ac9b2fa8bb4a24fae1367020a906c362f6da3f6d1310bcf4b8603a996cbcb4",
+   "s": 35350
   },
   {
    "p": "assets/skin_potas-C2hs2OKA.webp",
@@ -8565,23 +8565,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-CYu2PdLe.js",
-   "h": "bbfff97b20d60e33a4f1fdee0704fb5745e123019cd7132496c8c26901f46432",
+   "p": "assets/web-D8lMtG79.js",
+   "h": "1514e022374d7b64c7dd84e09ddb0630abd9ec50e828631ec7138553d425c5cf",
    "s": 8672
   },
   {
-   "p": "assets/web-DQQcPm6k.js",
-   "h": "641ba27a7a4f2d6c0e8d75a7125a523c47f16759f73af14b55e6d3b78d8648dc",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DujKNMAS.js",
-   "h": "e36e344e0d23a0b9a6d38a55f5ed13eb71a2f06ec2aaa1d2e9bcb780e77e5bb8",
+   "p": "assets/web-DOd4yhpg.js",
+   "h": "879aada6910d0d3bac8cfc7099e65afdc480d8c9b0dd6eec10d4c3d3032f7f8e",
    "s": 842
   },
   {
-   "p": "assets/webworkerAll-CqNrrOhl.js",
-   "h": "1eccf3beaba9b4e45be63f8565046a1709e75aec095d0e6405cde4a27eeb9687",
+   "p": "assets/web-DsEM7wte.js",
+   "h": "4af8efbe4d99ca3125e76e9dfb488e6e815222307ded714841032f9112f199d1",
+   "s": 1245
+  },
+  {
+   "p": "assets/webworkerAll-Cec85b0t.js",
+   "h": "994b2a09a05337d9eb8b4d3992715282e83de89da0a92064486cdc3bfedc5255",
    "s": 15989
   },
   {
@@ -8671,7 +8671,7 @@
   },
   {
    "p": "index.html",
-   "h": "48b151524edeac0d2d62f189cad46175614104e8e3613f21759b7b36a65597ca",
+   "h": "b01029a56f0cf681ac0b3b75050606651dd4c394e85b26ffdaa082c6e753a8da",
    "s": 493
   }
  ]
