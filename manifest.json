@@ -1,32 +1,32 @@
 {
- "version": "0.12.199",
+ "version": "0.12.200",
  "shell": 1,
- "notes": "Nowe modele postaci, animacje idle, efekty żywiołów",
- "date": "2026-12-12T16:33:42.862Z",
+ "notes": "Mniej przycięć w późnej fazie, więksi bossowie",
+ "date": "2026-12-12T17:48:03.482Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-D2Uh2GoF.js",
-   "h": "cb5f853cb8e5b4034007eafe663160cd474a061eaabb99c16da51a81323eca5f",
+   "p": "assets/CanvasRenderer-TJ1AM9jN.js",
+   "h": "b6d695e990abf0aed7bb444fb7b57de0e9c5aa02f825be217c150909f7565bf2",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-CtGUpFer.js",
-   "h": "59e1ae05cb85d9b04325a2a23221cfea608bf5e4b8503e41d41147b9bd701b36",
+   "p": "assets/PixiRenderer-C8wYSPQP.js",
+   "h": "6e6f98834a87c6b3f2bb221997b7be19f6ee7f7d0c026cbc744e44d427f05bda",
    "s": 438812
   },
   {
-   "p": "assets/RenderTargetSystem-DGzX4i0f.js",
-   "h": "b44311c7382bbf2739b8d15e9173b1ec48dbc02c435a1c624988a4ee961336b8",
+   "p": "assets/RenderTargetSystem-DmRWgfAT.js",
+   "h": "1755099b9205af55aae4699689a50089ac8bf11e361fff5ffeeec59e914b3c86",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-CGmut8zP.js",
-   "h": "ffb743abc72315b58e9230f3d06c8aa4c82858efed5965c06b7bda6b705a92cd",
+   "p": "assets/WebGLRenderer-bZqLBHBa.js",
+   "h": "57d7350d1d2992c35998853f545cea280c8ff5de4d04326a2515e8133b44b8f9",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-Co-35zkq.js",
-   "h": "68d88721536df17ff88dd7673a3b27d8606bb20d520162ad9d931b1fd9408faa",
+   "p": "assets/WebGPURenderer-ZwRKit1G.js",
+   "h": "a605a98bd25d230b82e3f256e740b36f7cac8ef0d5c3887f7ab1d3d059df76a8",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-CQhFe3yR.js",
-   "h": "53234bdce883d12593315134bd70d175c4a28c01a650ef87fd173722f54df4c2",
+   "p": "assets/browserAll-DArHkLYD.js",
+   "h": "d90ccc69e591393c5736995cd20d1d50d42069ef1ed9889da7d9133adbcfb406",
    "s": 44024
   },
   {
@@ -2470,8 +2470,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-BghKOLeB.js",
-   "h": "0d35be7f2714e602c5bcb295b88db29e81603664818809b18b41003ca4d1084e",
+   "p": "assets/getTexelRangeRects-mRDG4KGW.js",
+   "h": "b4f991cba3540bdf84ac74605f52cb6e502299fb9d1ee1d6cf68b0cf29a32645",
    "s": 10380
   },
   {
@@ -3575,9 +3575,9 @@
    "s": 171105
   },
   {
-   "p": "assets/index-C14K4qre.js",
-   "h": "ecb7450724b9d4dc7fb0f4f83dd7f5982125029d8e482c40fd840dda55d73739",
-   "s": 1744426
+   "p": "assets/index-CB0Ev06_.js",
+   "h": "49654c856e688fed9b0ca45e27e1d88654987385e34b3d1f1d307cf1bfed09a1",
+   "s": 1748196
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -8565,23 +8565,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-9-hjpkRK.js",
-   "h": "e220a4f89e41b59af3f191bbc2dee48eedef9dd6d286f4870e3522f5a2e0677e",
-   "s": 842
-  },
-  {
-   "p": "assets/web-BH6LAFPb.js",
-   "h": "9e13be5e1b8d386c4b9cc1564f12d77f7948b2441774733a0b7289ba20415a6c",
+   "p": "assets/web-CYu2PdLe.js",
+   "h": "bbfff97b20d60e33a4f1fdee0704fb5745e123019cd7132496c8c26901f46432",
    "s": 8672
   },
   {
-   "p": "assets/web-zO8n4Ycg.js",
-   "h": "829504ce979cc2252df125101affe01184c4bc5f29a6bc26e1404bdd0384663e",
+   "p": "assets/web-DQQcPm6k.js",
+   "h": "641ba27a7a4f2d6c0e8d75a7125a523c47f16759f73af14b55e6d3b78d8648dc",
    "s": 1245
   },
   {
-   "p": "assets/webworkerAll-BB_CvdbB.js",
-   "h": "1d34dfd5ef08ec2f5e9287274a05b2df3f8a5fb43725e21f9498141fa893c1c5",
+   "p": "assets/web-DujKNMAS.js",
+   "h": "e36e344e0d23a0b9a6d38a55f5ed13eb71a2f06ec2aaa1d2e9bcb780e77e5bb8",
+   "s": 842
+  },
+  {
+   "p": "assets/webworkerAll-CqNrrOhl.js",
+   "h": "1eccf3beaba9b4e45be63f8565046a1709e75aec095d0e6405cde4a27eeb9687",
    "s": 15989
   },
   {
@@ -8671,7 +8671,7 @@
   },
   {
    "p": "index.html",
-   "h": "a2a1e0e6bb5d67af97b77047c5c73a801eed53377d82bba0420eedb2a2c2b2ac",
+   "h": "48b151524edeac0d2d62f189cad46175614104e8e3613f21759b7b36a65597ca",
    "s": 493
   }
  ]
