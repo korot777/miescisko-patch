@@ -1,8 +1,8 @@
 {
- "version": "0.12.204",
+ "version": "0.12.206",
  "shell": 1,
- "notes": "0.12.204 - Ewolucje, widoczność efektów, pauza, raporty i karta wyniku",
- "date": "2026-12-13T15:30:17.035Z",
+ "notes": "0.12.206 - 83 grafiki, karty wyników, widoczność efektów, kopie zapisu i raporty",
+ "date": "2026-12-13T15:44:52.485Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-BYTcsNXh.js",
-   "h": "9529099a17c70cba6a876ad5c148669216f22517894922b8e8660e98adeb0c6b",
+   "p": "assets/browserAll-Cne6rHSu.js",
+   "h": "e8b615c0f467e84a437c43da5c4c9e888b014c411e30251c4a9974ddfc094352",
    "s": 44024
   },
   {
@@ -835,9 +835,14 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-DxOy6t0w.js",
-   "h": "2baea62ec352b8a1b95a8a471e43177804aca7b32d6c01e8024538a6a7ecd665",
+   "p": "assets/CanvasRenderer-C6BrWzMU.js",
+   "h": "00303b3c8f1a59534da1754d9eaf0fb6d92b96fc36d6a270de401345dd40b872",
    "s": 17893
+  },
+  {
+   "p": "assets/cards206-C-_smv7d.png",
+   "h": "27622764ee063f6f5f11fbc9243feda7422761499c75d235957f3d99574b14c3",
+   "s": 3115585
   },
   {
    "p": "assets/card_back-DTb5KiDc.png",
@@ -2450,8 +2455,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-C-XDMQQl.js",
-   "h": "01eb17d9389cdf2e68be1f89f3e40fe32f50c8eedc33522df1c8bc150fa7b917",
+   "p": "assets/getTexelRangeRects-Ckv1puco.js",
+   "h": "4628ed80cc416923bf081a24f797095c3c1959b875cecacfe226522dae260b4a",
    "s": 10380
   },
   {
@@ -3550,14 +3555,19 @@
    "s": 94826
   },
   {
-   "p": "assets/index-DEGhwzc8.js",
-   "h": "5743d32ddcda59d4d9af44e816218cac2047ccd256c010167db65e80234efcc2",
-   "s": 1792243
+   "p": "assets/index-ClGzaUw5.js",
+   "h": "36336d6a9068943b2f74c763f21765a49111b2d239fefcec0e87aaf3ab03675e",
+   "s": 1798310
   },
   {
-   "p": "assets/index-DWE9ZYZj.css",
-   "h": "d9f7d24da1be75d126e7074f2178f15d5a09da2cd2d787453684f60d2f58254c",
-   "s": 173575
+   "p": "assets/index-gW9YSbaN.css",
+   "h": "d12671fcb0099f87101c3d75b7c08a390f94e1f62421a4f928cd98ca563d9206",
+   "s": 174212
+  },
+  {
+   "p": "assets/ink206-C3FiL0oX.png",
+   "h": "f505e537845f6f3a18a036a2830c248dbb289b83d843004ccaeed9cdc0e28277",
+   "s": 861110
   },
   {
    "p": "assets/item_amulet-DePXGvcW.png",
@@ -6485,9 +6495,9 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-BqS9vwYv.js",
-   "h": "107c12bf972038a3098526fa75389a8d202c55ece5f1628f09f31ffeb53989bf",
-   "s": 428997
+   "p": "assets/PixiRenderer-BqYOAUj5.js",
+   "h": "ae052963462794cbdb35229c7b7752da8fa83fbabfe6722f7732492d974ce42c",
+   "s": 429036
   },
   {
    "p": "assets/portrait_adam-CAEKXde_.jpg",
@@ -6940,8 +6950,8 @@
    "s": 69905
   },
   {
-   "p": "assets/RenderTargetSystem-B6cCfQwm.js",
-   "h": "6378cd40921fd1187c9d23006707c9ef325d11fdaf9c13f22253ba5526496b2b",
+   "p": "assets/RenderTargetSystem-AeeNScEx.js",
+   "h": "95db64111f06f4eaacea31f85cfe172f9394a70b955cc68272de4928cbd5f389",
    "s": 54736
   },
   {
@@ -8605,33 +8615,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BxMZTOyk.js",
-   "h": "1a428555c81a0138e9afbcc13947fa6cba870a6eb0a081acc748779a093fb80a",
+   "p": "assets/web-B-DXWOai.js",
+   "h": "d02b7ecd24893999ec700d2901dce3346109b822edd300bb70ccd1b8778b2135",
    "s": 1245
   },
   {
-   "p": "assets/web-DsdDCBtx.js",
-   "h": "6ea329161561b2e920a1000b3a44fce65d880116af6d24166713f25f9acbf8c4",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-lmfOEaMP.js",
-   "h": "eae0ded4ef2170304722d934bc777493123c7679f9bbefe9d4377f32b6b196c5",
+   "p": "assets/web-BD96A18Y.js",
+   "h": "9c2aef47648fd2956571ecfc1d4efea221d051f2b802398cc50536ed71fe3012",
    "s": 842
   },
   {
-   "p": "assets/WebGLRenderer-0-fsDmns.js",
-   "h": "a68f17d63f75f52aebdd8d1795c36ed484be016d029def061dc2faf8a835b5f4",
+   "p": "assets/web-BSLYL0_H.js",
+   "h": "f6befd54b76bd16622ff35e903a0ef957927092f3bc169811e5fbf764215d453",
+   "s": 8672
+  },
+  {
+   "p": "assets/WebGLRenderer-BiYnH647.js",
+   "h": "4e5f6a30454ec68710d6a33c2ab406bb39df0cabeb5c74d0adf342ef4d55ebd9",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-WFlXb68J.js",
-   "h": "f0b046572e5035ed4cd8af3de56ccc81633ca879719aebfd7dfaffe1352d7234",
+   "p": "assets/WebGPURenderer-CkWvwG5Y.js",
+   "h": "6bd0973b1fe9e88abc44fd1f1b7787274bb2b1d57e985c8376f0a6dab4b87363",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-5e69mDuS.js",
-   "h": "c509c1832a83ec5f36987b1bce698202644880aaa78422ce184e4e082b78094d",
+   "p": "assets/webworkerAll-DXne1e5Q.js",
+   "h": "c2324bc5898614c88fcf7193ea50b93dac73f85c7aba651475958b1185421725",
    "s": 15989
   },
   {
@@ -8710,11 +8720,6 @@
    "s": 300866
   },
   {
-   "p": "assets/wynik-CSE3gkqj.png",
-   "h": "4f8cf3eadd8e4414d0a483db870a4279d41e0621059116e81d53489fc6d95481",
-   "s": 2857872
-  },
-  {
    "p": "assets/zap1-Bbkso1Xo.ogg",
    "h": "7fe3b0b28f269b1da934f6beb138005d3f6706321b5bdd9c1e16a23e2e1c7910",
    "s": 5830
@@ -8726,7 +8731,7 @@
   },
   {
    "p": "index.html",
-   "h": "0da000bd5a7ac0d880778a2f78e7bbd3f5488831b01ac21c550b94727e0b18d1",
+   "h": "8aeacda416e17cc500b069a962ca638511d9eeff940f60a2c81e5060009a5353",
    "s": 493
   }
  ]
