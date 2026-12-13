@@ -1,8 +1,8 @@
 {
- "version": "0.12.210",
+ "version": "0.12.211",
  "shell": 1,
- "notes": "0.12.210 — Żywy świat i widowiskowa walka. Żywioły, otoczenie, bossowie i ewolucje.",
- "date": "2026-12-13T16:25:55.001Z",
+ "notes": "0.12.211 — Wyłączono dekoracyjne ikonki nad elitami. Złota aura i pierścień pozostają.",
+ "date": "2026-12-13T16:37:29.278Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-BvCRSOIG.js",
-   "h": "ae6d95382cd5dbce54348547355200659d840f365ad55b99fa7d1647bd95fa8f",
+   "p": "assets/browserAll-BlvsWm5f.js",
+   "h": "0de14bdc8189709b03d5638b3f5c743ea483a57dd1cdf2d57d247542ec9ded2a",
    "s": 44024
   },
   {
@@ -835,8 +835,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-D8ljUegd.js",
-   "h": "b7f7d7281dcf41057c6743170e5717467eb4e2d5556c49e0401e4defe7a9b601",
+   "p": "assets/CanvasRenderer-DPjMEr_a.js",
+   "h": "b3615e0ba7ea4daea02f39f966362f50ca12d134e7f26b5f2f4b850679eb2bbf",
    "s": 17893
   },
   {
@@ -2460,8 +2460,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-cdvf1MQK.js",
-   "h": "743c905c28303d40b99d19a0b0ef83d1aa5af1c7bcfdca8ffd5eef5cac98ffab",
+   "p": "assets/getTexelRangeRects-B_JJ9KaP.js",
+   "h": "3fe369f9cb54ac6a5e490b7cda0ab0fa46111a64e26ebc6776acd5a6d4bca30e",
    "s": 10380
   },
   {
@@ -3560,14 +3560,14 @@
    "s": 94826
   },
   {
+   "p": "assets/index-BTCZ0j52.js",
+   "h": "f056f98da1700472738d60d4bba88f9cc18df6b0de02c184975e265f2fce1cdb",
+   "s": 1805163
+  },
+  {
    "p": "assets/index-Di-4wn38.css",
    "h": "142e61ea96fecc99b2553f49874b93fbd6ef369703d4ec9b8a82510fbc10513d",
    "s": 175880
-  },
-  {
-   "p": "assets/index-qcFxE8Mi.js",
-   "h": "8ba92a45025563414de31866973865f2f9bf3715f6ee468800ac5a13d86f90fd",
-   "s": 1805203
   },
   {
    "p": "assets/ink206-CsE9gbXm.png",
@@ -6500,8 +6500,8 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-CcJwHj24.js",
-   "h": "0c044d8aaa6f8af4ff6a916167f43372c2609b5354a925a587f2c37e1b091b7f",
+   "p": "assets/PixiRenderer-CPjk57vg.js",
+   "h": "b796415780f679e403e163ce25f5b2298aeb4f0bd087ff115e0134e3e7063442",
    "s": 432133
   },
   {
@@ -6955,8 +6955,8 @@
    "s": 69905
   },
   {
-   "p": "assets/RenderTargetSystem-gdTfykkQ.js",
-   "h": "b2defa58912fff93583fd09a577e2528a2656280a5675395f7370c8ee6e337e0",
+   "p": "assets/RenderTargetSystem-hrCX523Y.js",
+   "h": "ed539c7ddd23de9a47f02680a502b1753a6409cf2e57d25801b88d68d14d4acb",
    "s": 54736
   },
   {
@@ -8620,33 +8620,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-78i9yh3q.js",
-   "h": "4fb8aee8be85d476cb70a894501b839a318f23c7b180939bcdcd26dc491c7158",
+   "p": "assets/web-Cs_M7ZWy.js",
+   "h": "05fb0bb0572e672218425e5e92967da3e1ec34da54a35bd88cf0d95d9655f5ef",
    "s": 1245
   },
   {
-   "p": "assets/web-DktmwWoS.js",
-   "h": "9c0e54d16380362eae6dda2906396e07ec4bdef2c2cd8263e724950e0bd1ad7d",
+   "p": "assets/web-DCsJ6IdE.js",
+   "h": "671df05c53d84867ad74ff49c7dbc0a541b2d7f7dc59b5f68d8277c23d145523",
    "s": 842
   },
   {
-   "p": "assets/web-Wpr93Kw1.js",
-   "h": "8b22172228ac3e9e3959c9b4af62f7bead9c9e34f0416d40bf5bde593abf9942",
+   "p": "assets/web-sJbOk3pq.js",
+   "h": "1e5388d141080263d337ac9b6f8bfeea0dd1c934eb4d108d430bed9af971a815",
    "s": 8672
   },
   {
-   "p": "assets/WebGLRenderer-CpTc-pZL.js",
-   "h": "7a72ee23d4a8a452627a1052dd240d0b4c57a2618f76de6cdb0fca29856ad481",
+   "p": "assets/WebGLRenderer-aE8Gy74B.js",
+   "h": "867ce9549a5189f33efca37fb67be86062cf1de89b0cb935ee2f47905dbb2c94",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-DQPqOKYx.js",
-   "h": "b63527a9200d43aa5ea9e02cab26efb2d172314b027b8a85f02083df4c0119de",
+   "p": "assets/WebGPURenderer-z6x3MGtB.js",
+   "h": "e0114faa710c5016677c7b4024d941a0d6748c7ffa7e75ddb6e3c36af5e31122",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-_GitVs2t.js",
-   "h": "0d93eb8fff2ff4fefce8916f4f5ccaf34d41f0bf7ba8d99e5cc46451731bd9e1",
+   "p": "assets/webworkerAll-K6oVgjhn.js",
+   "h": "b006aceea5861cec9506702e0849091c1858f5a7321d9c0e0ec7dd7469d76667",
    "s": 15989
   },
   {
@@ -8736,7 +8736,7 @@
   },
   {
    "p": "index.html",
-   "h": "943c2593000b97c2e7532e1f2b93455f3ffd4fabdd00efcd87f9ba66de439b27",
+   "h": "673a6ece733bf7a8307ec08463560b0f9fe025097012837fd1a10f8cf03e469d",
    "s": 493
   }
  ]
