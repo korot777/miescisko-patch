@@ -1,8 +1,8 @@
 {
- "version": "0.12.211",
+ "version": "0.12.212",
  "shell": 1,
- "notes": "0.12.211 — Wyłączono dekoracyjne ikonki nad elitami. Złota aura i pierścień pozostają.",
- "date": "2026-12-13T16:37:29.278Z",
+ "notes": "0.12.212 — Malowane strefy, dostawy NPC, wspólny panel bossów, ostrzeżenia i raporty obrażeń.",
+ "date": "2026-12-13T21:04:59.433Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-BlvsWm5f.js",
-   "h": "0de14bdc8189709b03d5638b3f5c743ea483a57dd1cdf2d57d247542ec9ded2a",
+   "p": "assets/browserAll-C2T0W52x.js",
+   "h": "3e2846cd4dd4302782c4106f6c3764d817576648ef485a769dcae6c4cdee98cc",
    "s": 44024
   },
   {
@@ -835,8 +835,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-DPjMEr_a.js",
-   "h": "b3615e0ba7ea4daea02f39f966362f50ca12d134e7f26b5f2f4b850679eb2bbf",
+   "p": "assets/CanvasRenderer-1vyys04c.js",
+   "h": "82a6378f7ba6d2c2a3a954bb9e22f7426e54f6db242d58c65c5f67ccb57f75f6",
    "s": 17893
   },
   {
@@ -2460,8 +2460,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-B_JJ9KaP.js",
-   "h": "3fe369f9cb54ac6a5e490b7cda0ab0fa46111a64e26ebc6776acd5a6d4bca30e",
+   "p": "assets/getTexelRangeRects-DrTsSY03.js",
+   "h": "6d48065bc74b5aa52c14e6943aad8b8e9aa7d10c5a4abc76124847619d3a6eee",
    "s": 10380
   },
   {
@@ -3560,9 +3560,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-BTCZ0j52.js",
-   "h": "f056f98da1700472738d60d4bba88f9cc18df6b0de02c184975e265f2fce1cdb",
-   "s": 1805163
+   "p": "assets/index-2LTpPvGe.js",
+   "h": "fd4081bbe37dad9030dd10da23011db513cdb8582e5fe6beebf2a66ba6eb4f2a",
+   "s": 1810038
   },
   {
    "p": "assets/index-Di-4wn38.css",
@@ -6240,6 +6240,11 @@
    "s": 782949
   },
   {
+   "p": "assets/objectives212-gqncpxmK.png",
+   "h": "3200c9d63e55fd44a702bcaaabfe7186cf9731988695338669c660a013b4df36",
+   "s": 2431595
+  },
+  {
    "p": "assets/omen_babcia-6T7gbfdJ.png",
    "h": "320694921bfbd55ec5705d716be7e7881160fee202439cb1198552742ed82890",
    "s": 30794
@@ -6500,9 +6505,9 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-CPjk57vg.js",
-   "h": "b796415780f679e403e163ce25f5b2298aeb4f0bd087ff115e0134e3e7063442",
-   "s": 432133
+   "p": "assets/PixiRenderer-CFoDC7zR.js",
+   "h": "29d38f4a76a1ddd9441f25e84979998ed5a4562bbb7ebee44640610923d7940a",
+   "s": 432237
   },
   {
    "p": "assets/portrait_adam-CAEKXde_.jpg",
@@ -6955,8 +6960,8 @@
    "s": 69905
   },
   {
-   "p": "assets/RenderTargetSystem-hrCX523Y.js",
-   "h": "ed539c7ddd23de9a47f02680a502b1753a6409cf2e57d25801b88d68d14d4acb",
+   "p": "assets/RenderTargetSystem-Di2S3gL3.js",
+   "h": "f95a42db682078600aa2170dc60878200c68ccf74dc07e1577d0fb66ece223f7",
    "s": 54736
   },
   {
@@ -8620,33 +8625,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-Cs_M7ZWy.js",
-   "h": "05fb0bb0572e672218425e5e92967da3e1ec34da54a35bd88cf0d95d9655f5ef",
+   "p": "assets/web-BSrVqBA8.js",
+   "h": "0993babe2eff9188c616ba6603a1b3b0fef6bce77748e7fa55dea6c6811b197e",
    "s": 1245
   },
   {
-   "p": "assets/web-DCsJ6IdE.js",
-   "h": "671df05c53d84867ad74ff49c7dbc0a541b2d7f7dc59b5f68d8277c23d145523",
-   "s": 842
-  },
-  {
-   "p": "assets/web-sJbOk3pq.js",
-   "h": "1e5388d141080263d337ac9b6f8bfeea0dd1c934eb4d108d430bed9af971a815",
+   "p": "assets/web-CNNk2LFW.js",
+   "h": "a410665c3d9ac5640642355b163498805fb9ef3c811a540dbc8c7d259230a558",
    "s": 8672
   },
   {
-   "p": "assets/WebGLRenderer-aE8Gy74B.js",
-   "h": "867ce9549a5189f33efca37fb67be86062cf1de89b0cb935ee2f47905dbb2c94",
+   "p": "assets/web-HLzUYdKM.js",
+   "h": "8f74d8d20706f46e76c3279005dbce6a537a9e9bdfb0e212186477322751e1b0",
+   "s": 842
+  },
+  {
+   "p": "assets/WebGLRenderer-DnCFZDFs.js",
+   "h": "17fcb0b2fb54d79ffb7a08319f855a2f4f53dea07d73db09c8e89271454eb5a3",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-z6x3MGtB.js",
-   "h": "e0114faa710c5016677c7b4024d941a0d6748c7ffa7e75ddb6e3c36af5e31122",
+   "p": "assets/WebGPURenderer-ueortRZc.js",
+   "h": "5aa1b054130d3856e713f295a17fe01ebf72a42854175916a167bc93b3da64f6",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-K6oVgjhn.js",
-   "h": "b006aceea5861cec9506702e0849091c1858f5a7321d9c0e0ec7dd7469d76667",
+   "p": "assets/webworkerAll-CcvEu0DL.js",
+   "h": "7c1f6256ea6f58b95196b751c7eb1153ff7d73d3376c9669d02585a94719d1d9",
    "s": 15989
   },
   {
@@ -8736,7 +8741,7 @@
   },
   {
    "p": "index.html",
-   "h": "673a6ece733bf7a8307ec08463560b0f9fe025097012837fd1a10f8cf03e469d",
+   "h": "07a5dc6b8d8fa489918e42d5476022463258cfb7d428f3fd955df6340beaeada",
    "s": 493
   }
  ]
