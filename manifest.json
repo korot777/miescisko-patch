@@ -1,8 +1,8 @@
 {
- "version": "0.12.215",
+ "version": "0.12.216",
  "shell": 1,
- "notes": "0.12.215 — Poligon, 58 nowych kombinacji, wzmocnienia 9 przeklętych przedmiotów i 4 broni, raport walki, efekty, strefy, dostawy NPC i jednorazowe ołtarze.",
- "date": "2026-12-13T21:30:38.333Z",
+ "notes": "0.12.216 — Elity wszystkich trzech fal pozostają w kręgu areny jak gracz. Bez zmian HP bossów i skalowania.",
+ "date": "2026-12-13T22:18:36.639Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-BfQYPAjG.js",
-   "h": "b0d5b5d14bc8d21fdf025db5cd7edfe8ffb4cd59606aa100652a72129c3aa991",
+   "p": "assets/browserAll-CZ4Fw5TV.js",
+   "h": "0011bed7a3b0ee094ba7dbc295d3ac8ccbda5786f7eafd531532fc3319e3282d",
    "s": 44024
   },
   {
@@ -835,8 +835,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-DOvw2GfL.js",
-   "h": "a0d367206b137bedad9955bd9022b96cd6c16bb3aa2b4c5cb04e4b9b91cfb2e7",
+   "p": "assets/CanvasRenderer-D3X3p9UQ.js",
+   "h": "d657e040d686ab4264c1697296aa8f0c919b8c135f747cac6c05f08c8593832b",
    "s": 17893
   },
   {
@@ -2460,8 +2460,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-Bz9AVneC.js",
-   "h": "1882957a25b85931d8e482a97f9f6fab5d861057fa6458561774a0a0f765bd63",
+   "p": "assets/getTexelRangeRects-DA_ePS9w.js",
+   "h": "76d783e4eebfaf1532a202ee82ab87e1416a1b72c42f31183fb4634486764789",
    "s": 10380
   },
   {
@@ -3560,9 +3560,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-CZVv-aVF.js",
-   "h": "20c9bf4022caf4dde116307a9f56428055e5d4d5ec5fd183dd496581a1696763",
-   "s": 1834430
+   "p": "assets/index-DhEtrYUy.js",
+   "h": "abc649bb8b656e3817fd2374475898a5d69f0ecf48fe298f5be9cdb647685b99",
+   "s": 1834536
   },
   {
    "p": "assets/index-f7EWf1Lf.css",
@@ -6505,8 +6505,8 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-DLyFcMF_.js",
-   "h": "cf89b3c974fc2244805b26c2d2bea41df703fd3ad539f2c3673e929fd88b039f",
+   "p": "assets/PixiRenderer-P7nd2ISC.js",
+   "h": "ca1d7cd791f87378ca35d15ad8df47b5cd08f3a1206471fdb19df721a23681ca",
    "s": 432534
   },
   {
@@ -6960,8 +6960,8 @@
    "s": 69905
   },
   {
-   "p": "assets/RenderTargetSystem-BUE__t8Z.js",
-   "h": "667383d3830cf73d689192b9fcad7b876866dcf9db35b752a83977bf8df539fa",
+   "p": "assets/RenderTargetSystem-B6ro7Scm.js",
+   "h": "acc50f6eaa06745f3c587db50a3c5ec79ca90eff34806f5a50d453085fe3e295",
    "s": 54736
   },
   {
@@ -8625,33 +8625,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-34t0gdTq.js",
-   "h": "0e2f073407dc36ec37faa7653347466aa096163141149e04f621bb65702d2cf3",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-BXzYsJJK.js",
-   "h": "bcb8cac4edd8a101140541143bb47429e2ef6a73b447a00f29254811dd07ea33",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-vq5SrO88.js",
-   "h": "4faa0f02c6e277278039413a694bbc39d1a7b3d8a3c2e69828abbcce8be13505",
+   "p": "assets/web-Bfo-CXkD.js",
+   "h": "00de124d311221caf95aa314533b0701da3eb3eb422cad3aa495ff1d777f8e89",
    "s": 842
   },
   {
-   "p": "assets/WebGLRenderer-C53ZryZU.js",
-   "h": "7e2687ad74d69adf9e6d949e0fc487f33b8486cfd3d0e3493a42cb632779cfbd",
+   "p": "assets/web-C6WrbQhw.js",
+   "h": "f04817db2a36ca51519fd1e7dd97c3064ec328ddad96af55a95328b600d14f17",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-CXeGyjE6.js",
+   "h": "ef850f24ceef1470aafa48e1d8687fc603d928ce995d6e0f50cebfbc03be714b",
+   "s": 8672
+  },
+  {
+   "p": "assets/WebGLRenderer-DtRMy3QH.js",
+   "h": "2aef14de7752f619e4617abb126e190578bd34af8e0a6a6b4450e13cc1e36f4c",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-DUjslPGP.js",
-   "h": "42e26029b748e6e3b1bcaf2fa04413ed1f0c036fd4824d4a1e151520cbf7a7a0",
+   "p": "assets/WebGPURenderer-BftxZYfL.js",
+   "h": "9570ffb096194583cf73e5cd70b4e2b5396b815e89322e28870d01fcc66de955",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-BJW2_vka.js",
-   "h": "8dae6ae57fb8fdd6d76d088042d63e58bb9e9abb5bf8f069ef80f106b36159ef",
+   "p": "assets/webworkerAll-CmSdG8fL.js",
+   "h": "3be45839ea59018494e2cfd0c4ef541ea042414d0d417edb13cd0561aead6445",
    "s": 15989
   },
   {
@@ -8741,7 +8741,7 @@
   },
   {
    "p": "index.html",
-   "h": "9fa67167294c27cdeb6c11c56a4f639d79d61470e14dec387d03662c2429e055",
+   "h": "6f518ef684d5716f2e70338881698509dffbfb8f07658faaeb661976ebc8629d",
    "s": 493
   }
  ]
