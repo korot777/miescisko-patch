@@ -1,8 +1,8 @@
 {
- "version": "0.12.216",
+ "version": "0.12.217",
  "shell": 1,
- "notes": "0.12.216 — Elity wszystkich trzech fal pozostają w kręgu areny jak gracz. Bez zmian HP bossów i skalowania.",
- "date": "2026-12-13T22:18:36.639Z",
+ "notes": "0.12.217 — Przeklęty skarbiec pokazuje właściwe ikony i opisy od początku.",
+ "date": "2026-12-13T22:45:15.848Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-CZ4Fw5TV.js",
-   "h": "0011bed7a3b0ee094ba7dbc295d3ac8ccbda5786f7eafd531532fc3319e3282d",
+   "p": "assets/browserAll-BkucVQlI.js",
+   "h": "7f17297fa34872f42dddbddb500cb728cec560d905cb8af59bf74f579449b774",
    "s": 44024
   },
   {
@@ -835,8 +835,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-D3X3p9UQ.js",
-   "h": "d657e040d686ab4264c1697296aa8f0c919b8c135f747cac6c05f08c8593832b",
+   "p": "assets/CanvasRenderer-CFt32ULh.js",
+   "h": "eed2ba4f12f87e350ee4c24ed068bae55c06710144b3e3e9a29db5a8eee333dc",
    "s": 17893
   },
   {
@@ -2460,8 +2460,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-DA_ePS9w.js",
-   "h": "76d783e4eebfaf1532a202ee82ab87e1416a1b72c42f31183fb4634486764789",
+   "p": "assets/getTexelRangeRects-BJy0Lyad.js",
+   "h": "0fb6417f32b71b2efc834ec20633db1cfa925e03e1066463425f6e325791d923",
    "s": 10380
   },
   {
@@ -3560,9 +3560,9 @@
    "s": 94826
   },
   {
-   "p": "assets/index-DhEtrYUy.js",
-   "h": "abc649bb8b656e3817fd2374475898a5d69f0ecf48fe298f5be9cdb647685b99",
-   "s": 1834536
+   "p": "assets/index-DTbqBrYy.js",
+   "h": "ec95d4c130937beca62ba0b7833eb5b50b75d7916ad9f11f8fd2426620d5816d",
+   "s": 1834790
   },
   {
    "p": "assets/index-f7EWf1Lf.css",
@@ -6505,8 +6505,8 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-P7nd2ISC.js",
-   "h": "ca1d7cd791f87378ca35d15ad8df47b5cd08f3a1206471fdb19df721a23681ca",
+   "p": "assets/PixiRenderer-BXV1lQGS.js",
+   "h": "eb1a3916111538245ed15738de9155a48d127bff6599a822acf95434c90725f3",
    "s": 432534
   },
   {
@@ -6960,8 +6960,8 @@
    "s": 69905
   },
   {
-   "p": "assets/RenderTargetSystem-B6ro7Scm.js",
-   "h": "acc50f6eaa06745f3c587db50a3c5ec79ca90eff34806f5a50d453085fe3e295",
+   "p": "assets/RenderTargetSystem-BDQ540jh.js",
+   "h": "f8b17d7a7e2f63a0cc726d27c1cb93e1dc74a34ba5eed1ecb60c393a02568ed8",
    "s": 54736
   },
   {
@@ -8625,33 +8625,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-Bfo-CXkD.js",
-   "h": "00de124d311221caf95aa314533b0701da3eb3eb422cad3aa495ff1d777f8e89",
+   "p": "assets/web-ChIeL23W.js",
+   "h": "f2313ce0f030d117fa5d59b9f94518af80564f8632e0b686a0a9b66226bff769",
    "s": 842
   },
   {
-   "p": "assets/web-C6WrbQhw.js",
-   "h": "f04817db2a36ca51519fd1e7dd97c3064ec328ddad96af55a95328b600d14f17",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-CXeGyjE6.js",
-   "h": "ef850f24ceef1470aafa48e1d8687fc603d928ce995d6e0f50cebfbc03be714b",
+   "p": "assets/web-CXD5G80C.js",
+   "h": "d79cdc8133fde8aecd0813f65cda9298274505ab8ffadbb009dc51186fb8538a",
    "s": 8672
   },
   {
-   "p": "assets/WebGLRenderer-DtRMy3QH.js",
-   "h": "2aef14de7752f619e4617abb126e190578bd34af8e0a6a6b4450e13cc1e36f4c",
+   "p": "assets/web-DyQMvRNV.js",
+   "h": "c3115d4a0024b84ffbcc8b9d06c9284f387375e9423ce17d73b2f3e42b323627",
+   "s": 1245
+  },
+  {
+   "p": "assets/WebGLRenderer-zG7VqGsY.js",
+   "h": "0befb173bd4d0001b9a48b5ed4ff83ce6fe151c4a824ffd2c270a36ce37c26d2",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-BftxZYfL.js",
-   "h": "9570ffb096194583cf73e5cd70b4e2b5396b815e89322e28870d01fcc66de955",
+   "p": "assets/WebGPURenderer-CmEbF8b3.js",
+   "h": "2f6ae6719d04b9afff48bb80ebfa097999b2762994496e3dc065a2958bb3914d",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-CmSdG8fL.js",
-   "h": "3be45839ea59018494e2cfd0c4ef541ea042414d0d417edb13cd0561aead6445",
+   "p": "assets/webworkerAll-1DLJZlpI.js",
+   "h": "1377c75fe3bf71789d056feaff21ad9dbb652aaf3b00cb0bb19d16075b715634",
    "s": 15989
   },
   {
@@ -8741,7 +8741,7 @@
   },
   {
    "p": "index.html",
-   "h": "6f518ef684d5716f2e70338881698509dffbfb8f07658faaeb661976ebc8629d",
+   "h": "139db86b48a0dc8945198382c18dea49bbffcdf6ecfdbad09f5ea80647910a13",
    "s": 493
   }
  ]
