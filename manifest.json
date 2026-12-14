@@ -1,8 +1,8 @@
 {
- "version": "0.12.225",
+ "version": "0.12.231",
  "shell": 1,
- "notes": "0.12.225 — Oświetlenie 2.5D, cienie przeszkód i połysk powierzchni. Skakanka zatacza pętle, Przedłużacz łączy cele. Zachowano wyłączenie efektów trafień z 0.12.224.",
- "date": "2026-12-14T08:30:34.347Z",
+ "notes": "0.12.231 — Kowadło, poprawki biczy, cienie i odbicia 2.5D, animacje postaci, detale miasta i profil Kinowe.",
+ "date": "2026-12-14T08:46:20.301Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-DUlHOVAW.js",
-   "h": "b20f817a519a6a21045d400a3de68435af58eb9a94b4e3e9659f95d9a86fd64e",
+   "p": "assets/browserAll-BEgHNqEa.js",
+   "h": "fc6fd2a40b01ff906823e0f01336b885d4c93ea9e03aadc70d9dfd1379451627",
    "s": 44024
   },
   {
@@ -835,8 +835,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-GGWX7Vwi.js",
-   "h": "dff60e404cd6e5fe82812660ea5cc0807feab1abea9517e8199fc31e344f6350",
+   "p": "assets/CanvasRenderer-CIbZoVzt.js",
+   "h": "8fdd8df49c1e17929f1f2e2dc98ede1c4cba6f44c432205f2eaa47edfb0dc2da",
    "s": 17893
   },
   {
@@ -2745,8 +2745,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-C-6-enYA.js",
-   "h": "fbbe27cc4b549986fb11956593b5d48aa3765cfa840be48634f3986e28594301",
+   "p": "assets/getTexelRangeRects-C52Axj5-.js",
+   "h": "40cb60fa0b56f347b31ef49496bf95f1f4a2c17a365dece2c4ef44aa68c00975",
    "s": 10380
   },
   {
@@ -3965,9 +3965,9 @@
    "s": 581272
   },
   {
-   "p": "assets/index-CPyxSA6s.js",
-   "h": "8c1cf2d611c8606d7a579bdb522c5a9f4e1e786c72c6f75f50950768b9819950",
-   "s": 1890306
+   "p": "assets/index-DiNuiBMt.js",
+   "h": "b8757956d8cc5f69f6faab38bcccbeb4bd3c02098364ba1307d799f8dd275ff5",
+   "s": 1893479
   },
   {
    "p": "assets/index-DSotYmTh.css",
@@ -6915,9 +6915,9 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-DPQbz2-V.js",
-   "h": "042fdb30b1805a7415bb4da493d13563b71ce66f8d2795ae54a5a98a90942f8f",
-   "s": 445810
+   "p": "assets/PixiRenderer-Bzv7zuqh.js",
+   "h": "1bf54cb0ed25402d8323628ca6d2a4cdb89c901340a017c4313b305bc6829f2e",
+   "s": 451337
   },
   {
    "p": "assets/portrait_adam-CAEKXde_.jpg",
@@ -7540,8 +7540,8 @@
    "s": 72706
   },
   {
-   "p": "assets/RenderTargetSystem-DlkdD19O.js",
-   "h": "391806648f3430018257e207710e4a2c158f3d37029d98f0ce4273f5b60b75c3",
+   "p": "assets/RenderTargetSystem-M9ofngRn.js",
+   "h": "35c72433e3e6cbda1d658b7b3c08a25299c2b693c6c397294927362a4e065596",
    "s": 54736
   },
   {
@@ -8995,6 +8995,11 @@
    "s": 4988
   },
   {
+   "p": "assets/town231-CKZrN2Fd.webp",
+   "h": "84b6a3fb7867a4bb7027650c60030b0bf464e96850f569f6870704278eeef887",
+   "s": 441574
+  },
+  {
    "p": "assets/treasure_icon-DIsn8R-A.png",
    "h": "963fea24ae91473ae829397ab5f101e2f021224a3b291004dc0341cdcdea40a0",
    "s": 27777
@@ -9210,33 +9215,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-CFXPrndT.js",
-   "h": "6fee4bb4f51b9cab73dc6d78947b96656e642f3aaa822004c1f720fc467c4b8d",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-Cw3ATtLk.js",
-   "h": "8a3e1b456700d095c48dca1dfbc3f9c8cf3108179a60c13b97c57df50c4a998e",
+   "p": "assets/web-geiKdynV.js",
+   "h": "3086bc254ba0fdb0cd28535b87ea22f5482979e32a178d30bb30b75ee7ad4aab",
    "s": 842
   },
   {
-   "p": "assets/web-sOa-Tb_H.js",
-   "h": "2341bd8c2f416ecfe9ea78299b454db4f91d0b60bd668725e3d2bb4ff92a6249",
+   "p": "assets/web-GKNaRwik.js",
+   "h": "6eb5e30e2e54b24c813d10be71011f82d4816f1c734c92727e1cd7d748b4604b",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-_Umnnugr.js",
+   "h": "d5d37026a776734e5a32effc34da42c213a3f32f4af2cb254c30b3ef58852a69",
    "s": 8672
   },
   {
-   "p": "assets/WebGLRenderer-vgTFrYW_.js",
-   "h": "63fc8eee5c138013360e620a5f735f117820394e747838f5390d6722f4e131a4",
+   "p": "assets/WebGLRenderer-B-nLijWN.js",
+   "h": "33c033301114817664f20eba16226113369971f2ce99f2c6fd0650996fdb46c7",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-BGgKZn2R.js",
-   "h": "75905bd28ea310c47db8c53af6c7ea49e8e94133c29223f5e075c95d99af8a44",
+   "p": "assets/WebGPURenderer-C_IawiYY.js",
+   "h": "0cf58ae5c8580cc1d45dc80306d95da3f35e3a116db421fcf3c3a17e6253385f",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-BGqQ4tGv.js",
-   "h": "08b54e77a6bca88ce999dba3717842119e3a9c06649ba5892067dd02986c4b76",
+   "p": "assets/webworkerAll-B4U27lSR.js",
+   "h": "47ee4e6e74b9d04f864cf70b778497a4431feb7b29a71a7d4bd0db14e03a08f9",
    "s": 15989
   },
   {
@@ -9366,7 +9371,7 @@
   },
   {
    "p": "index.html",
-   "h": "61be472df883a98b026de89aa9f76fc9d0d06a48f7657887340acf4ebdbb9ffc",
+   "h": "047c11764ab4aae1281c1d79a1c6b0282d342f7358eea978e0dcc54ee3e20dac",
    "s": 493
   }
  ]
