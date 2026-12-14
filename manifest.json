@@ -1,32 +1,32 @@
 {
- "version": "0.12.222",
+ "version": "0.12.224",
  "shell": 1,
- "notes": "0.12.222 — Nowe bronie i ewolucje, kowadło, reakcje żywiołów, patrole, raport walki i grafika WebGL2.",
- "date": "2026-12-14T02:43:11.750Z",
+ "notes": "0.12.224 — Usunięte efekty trafień broni (stemple, tusz krytyka, iskry); zostają liczby obrażeń i błysk wroga.",
+ "date": "2026-12-14T02:50:54.314Z",
  "files": [
   {
-   "p": "assets/CanvasRenderer-DJyyO6it.js",
-   "h": "f04f149e1ed7d71a3938f5a5a7d470bb2b66855c30b48fae5f55c8efc6db449a",
+   "p": "assets/CanvasRenderer-DvzaseZW.js",
+   "h": "b42f62d50de33d398f070d5df4b4c203d7f457f1edd277904171e3ae56b9178d",
    "s": 17893
   },
   {
-   "p": "assets/PixiRenderer-CGNTOOWK.js",
-   "h": "6c82c6bfd93fb8b6042e615af2985f33d715df2bedda1e55c639ae3b05910d0b",
+   "p": "assets/PixiRenderer-CaLn0Bj1.js",
+   "h": "e2e206b53048c586e9a2fbb45c960ffbc4cf3fcefb43e97d523aeec754b7c531",
    "s": 449368
   },
   {
-   "p": "assets/RenderTargetSystem-z9-u6620.js",
-   "h": "fe7cefaa89c46d285f011a02718bdab1e4067c2a6c5de85ce660e865b7ad0c18",
+   "p": "assets/RenderTargetSystem-D0WpnxCh.js",
+   "h": "8458f569c3872f8a01514fdf04fe88fc44ad0ae8d5eee35036dfcbc427fd3009",
    "s": 54736
   },
   {
-   "p": "assets/WebGLRenderer-Ddd2vImH.js",
-   "h": "2335e52865b10c250c6ee549f3291152922d617186ff8ea7697b011891298875",
+   "p": "assets/WebGLRenderer-cQWnXVLY.js",
+   "h": "410ff5158427bee61df5cb83d0ae5c9e7fa750c63969b3bedeae76784e2366c5",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-DVz7Btjl.js",
-   "h": "2b51ad8a214cdd71b153759be8a39c3ad00903da1ed47b52fd76df8b380f79b9",
+   "p": "assets/WebGPURenderer-DM99L6ER.js",
+   "h": "9657c018fecd04cced2846ffd5787199002d7eb68ab8905d71d1b45c536cbc2c",
    "s": 61514
   },
   {
@@ -850,8 +850,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-BZrTUzz-.js",
-   "h": "d2caead151b0d5c17bd3113f82074585b62ddec926c740b944ed8cc952a8eaca",
+   "p": "assets/browserAll-Do5nXx2s.js",
+   "h": "1070a957a163bd6a702067c8b86416116dcaf618aa2b6581fcc679bf583d1761",
    "s": 44024
   },
   {
@@ -2765,8 +2765,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-CaHGdJ14.js",
-   "h": "b5d98b7b6d7be99617e64866c3338b519c6ad51c55d025bf759da30df85ad713",
+   "p": "assets/getTexelRangeRects-brFEZi1E.js",
+   "h": "025a40df69bedd6d9ecced598f7505623630bb981c55ee06c3fa349fc5bd38b4",
    "s": 10380
   },
   {
@@ -3985,9 +3985,9 @@
    "s": 581272
   },
   {
-   "p": "assets/index-B8SzlrV_.js",
-   "h": "669ed770d22a81c4e91c64a0af4b0a2590ea44543365e3e0f8248d636d65bb5c",
-   "s": 1888471
+   "p": "assets/index-Cf3ZYEi6.js",
+   "h": "08e789741a03a211876513697663cec04f002f4c38a4ce638e2668d2c2615082",
+   "s": 1887561
   },
   {
    "p": "assets/index-DSotYmTh.css",
@@ -9220,23 +9220,23 @@
    "s": 32989
   },
   {
-   "p": "assets/web-CWOd_Jq3.js",
-   "h": "01794c1eadb16480257b179c13739a5c9aa53032104295d3f1c5578c206ffc0f",
+   "p": "assets/web-C3PbTU9h.js",
+   "h": "1fc6d3bd1512e50f6ef2be77ffff5d8ae1f701b73dcc4fe04153ed2dcc78eda9",
    "s": 8672
   },
   {
-   "p": "assets/web-Ck0EWmVa.js",
-   "h": "202f68a18adcc754dbdaabe610e25b3c6877885baa61a1af271f71390a371508",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-bAHWcmFg.js",
-   "h": "c8d9ad5cdb88cf30457fb33b87c5d5d87cb9fa9a86819f324cdb84fc690f6cdd",
+   "p": "assets/web-CP72D4zX.js",
+   "h": "2534fef9ae9bece3a6eabda686ab1da41fe83f737baed1c531849d05ff96953c",
    "s": 842
   },
   {
-   "p": "assets/webworkerAll-AaQx3uu2.js",
-   "h": "1a1425928cde400336aef197a43cf9400f5ffa372ecd6b048a0f07e44fadebfe",
+   "p": "assets/web-DIqWXvWz.js",
+   "h": "ebd6f5b278458e9a10d2adc49a0fb9b8414b8fef1e7c7765c658bf06d78255a1",
+   "s": 1245
+  },
+  {
+   "p": "assets/webworkerAll-BRizcmHs.js",
+   "h": "aa75a084c0cf29850278907bc3c84f5d51595097d72dca74e6cb0fac0c599449",
    "s": 15989
   },
   {
@@ -9366,7 +9366,7 @@
   },
   {
    "p": "index.html",
-   "h": "a306bdbc8632e1f166aee5ea2e2d060e3afb476194afe97cf5ec54a45311a1d7",
+   "h": "29fdb93873928984bfd65382ee7a98334b9a50fff9b2773b5d56a28a78ea67fa",
    "s": 493
   }
  ]
