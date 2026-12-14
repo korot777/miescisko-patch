@@ -1,8 +1,8 @@
 {
- "version": "0.12.231",
+ "version": "0.12.236",
  "shell": 1,
- "notes": "0.12.231 — Kowadło, poprawki biczy, cienie i odbicia 2.5D, animacje postaci, detale miasta i profil Kinowe.",
- "date": "2026-12-14T08:46:20.301Z",
+ "notes": "0.12.236 — Oświetlenie 2.5D, warstwowe budynki i drzewa, animacje postaci, optymalizacja GPU i diagnostyka F1. Zawiera 0.12.232, 233, 234 i 236.",
+ "date": "2026-12-14T09:04:46.931Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-BEgHNqEa.js",
-   "h": "fc6fd2a40b01ff906823e0f01336b885d4c93ea9e03aadc70d9dfd1379451627",
+   "p": "assets/browserAll-DgN2XfTd.js",
+   "h": "62b9bf499f807e22a5fe006b51354dca9a5f79e8ec12a9a29d9b0cb83dc3ae96",
    "s": 44024
   },
   {
@@ -835,8 +835,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-CIbZoVzt.js",
-   "h": "8fdd8df49c1e17929f1f2e2dc98ede1c4cba6f44c432205f2eaa47edfb0dc2da",
+   "p": "assets/CanvasRenderer-Cx_xGZcm.js",
+   "h": "e941b7e03cd64b6205768fc5ccc9f8f11021d06e269e0d7165640963df9523a3",
    "s": 17893
   },
   {
@@ -2745,8 +2745,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-C52Axj5-.js",
-   "h": "40cb60fa0b56f347b31ef49496bf95f1f4a2c17a365dece2c4ef44aa68c00975",
+   "p": "assets/getTexelRangeRects-_oosoqFH.js",
+   "h": "18127854257657aee74f223d5d0b6babccf2fa85e49e567d3613dee5b937be60",
    "s": 10380
   },
   {
@@ -3965,9 +3965,9 @@
    "s": 581272
   },
   {
-   "p": "assets/index-DiNuiBMt.js",
-   "h": "b8757956d8cc5f69f6faab38bcccbeb4bd3c02098364ba1307d799f8dd275ff5",
-   "s": 1893479
+   "p": "assets/index-C0kH8OJs.js",
+   "h": "aa90e2af4a74d25fa9aab39a3f0d47993bdc473142362711f5d77390604c223c",
+   "s": 1894624
   },
   {
    "p": "assets/index-DSotYmTh.css",
@@ -6915,9 +6915,9 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-Bzv7zuqh.js",
-   "h": "1bf54cb0ed25402d8323628ca6d2a4cdb89c901340a017c4313b305bc6829f2e",
-   "s": 451337
+   "p": "assets/PixiRenderer-CsuX-uby.js",
+   "h": "959fbc3b95e4aa7f2f94c46415e69a08728996ace0272de6b7604eb03a11e7c6",
+   "s": 463487
   },
   {
    "p": "assets/portrait_adam-CAEKXde_.jpg",
@@ -7540,8 +7540,8 @@
    "s": 72706
   },
   {
-   "p": "assets/RenderTargetSystem-M9ofngRn.js",
-   "h": "35c72433e3e6cbda1d658b7b3c08a25299c2b693c6c397294927362a4e065596",
+   "p": "assets/RenderTargetSystem-Eh7R5SiK.js",
+   "h": "042a5729c46dc581b8eb25616ee4f4184e580415b8d19b8a8d3e967bff3621b1",
    "s": 54736
   },
   {
@@ -9000,6 +9000,11 @@
    "s": 441574
   },
   {
+   "p": "assets/town236-D7aBAFan.webp",
+   "h": "915f52aa30e467a50bb3da13f15f78fc167cd9169ac72f003264c2a3bd87456d",
+   "s": 735166
+  },
+  {
    "p": "assets/treasure_icon-DIsn8R-A.png",
    "h": "963fea24ae91473ae829397ab5f101e2f021224a3b291004dc0341cdcdea40a0",
    "s": 27777
@@ -9215,33 +9220,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-geiKdynV.js",
-   "h": "3086bc254ba0fdb0cd28535b87ea22f5482979e32a178d30bb30b75ee7ad4aab",
-   "s": 842
-  },
-  {
-   "p": "assets/web-GKNaRwik.js",
-   "h": "6eb5e30e2e54b24c813d10be71011f82d4816f1c734c92727e1cd7d748b4604b",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-_Umnnugr.js",
-   "h": "d5d37026a776734e5a32effc34da42c213a3f32f4af2cb254c30b3ef58852a69",
+   "p": "assets/web-CO1XIgnL.js",
+   "h": "68d5708cdff0f16220283edf24323e119da1209a0a057873a7f2cc51a62e466d",
    "s": 8672
   },
   {
-   "p": "assets/WebGLRenderer-B-nLijWN.js",
-   "h": "33c033301114817664f20eba16226113369971f2ce99f2c6fd0650996fdb46c7",
+   "p": "assets/web-D7dLMNqt.js",
+   "h": "c59738454323428be0f1b5523207ce6af54c592c8db5ee9ec2ac64b2bb974896",
+   "s": 842
+  },
+  {
+   "p": "assets/web-IxsFaNMD.js",
+   "h": "d1a33fcfbef06c5f89eb5455bd28b35b5236a41eddb40cf99df0e384b48a7c26",
+   "s": 1245
+  },
+  {
+   "p": "assets/WebGLRenderer-DLNnFgbc.js",
+   "h": "02254695a11c4eed3cf85f1c48359c538983d98ab7c5b855877d52477c200e19",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-C_IawiYY.js",
-   "h": "0cf58ae5c8580cc1d45dc80306d95da3f35e3a116db421fcf3c3a17e6253385f",
+   "p": "assets/WebGPURenderer-CPaJg-f9.js",
+   "h": "055711d3419cbc738e147c319bc5b4f735a70f2abf5491adf29cca4716c26de2",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-B4U27lSR.js",
-   "h": "47ee4e6e74b9d04f864cf70b778497a4431feb7b29a71a7d4bd0db14e03a08f9",
+   "p": "assets/webworkerAll-B_cC-MhZ.js",
+   "h": "f3e45293f78919fb198bc3f3df4dad6205724cf9f80d883adc248f383c868e29",
    "s": 15989
   },
   {
@@ -9371,7 +9376,7 @@
   },
   {
    "p": "index.html",
-   "h": "047c11764ab4aae1281c1d79a1c6b0282d342f7358eea978e0dcc54ee3e20dac",
+   "h": "58c415408ba23b7b9d6b66a14ea25224daf2bc1c214b3a81cc8c89255b54d757",
    "s": 493
   }
  ]
