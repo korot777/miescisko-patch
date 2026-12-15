@@ -1,8 +1,8 @@
 {
- "version": "0.12.249",
+ "version": "0.12.250",
  "shell": 1,
- "notes": "Telefon: przytrzymaj ikonę, aby zobaczyć opis. Mniejsza karta bossa. W opcjach osobna rozdzielczość świata, bez zmiany ostrości HUD.",
- "date": "2026-12-15T10:24:36.269Z",
+ "notes": "Telefon: Kinowy Mobile 60 FPS przy 100% rozdzielczości, diagnostyka 10 s, optymalizacja oświetlenia, map, HUD i walki w tłumie.",
+ "date": "2026-12-15T21:12:11.109Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-CHEX9kqM.js",
-   "h": "161dee6bc671fdbdf66cda793ef3c8968c0eb19d1f2f5d07b3600a745a6f4c0b",
+   "p": "assets/browserAll-C7fRzovI.js",
+   "h": "f2a1f44864b53ec4dbedeb235ef9b9b0a1d7830aca96baedf5b5d074cb5b3416",
    "s": 44024
   },
   {
@@ -835,8 +835,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-DwUl953Q.js",
-   "h": "c7f3e8762b48639072ab589bac6d3c75e299681a805dcda707133c55bfbc2444",
+   "p": "assets/CanvasRenderer-BbKiOvuw.js",
+   "h": "6c85103ebb5576408350aa3739b2ae37de8eca2706b8741c522d50236c5a656e",
    "s": 17893
   },
   {
@@ -2770,8 +2770,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-CSPvELi-.js",
-   "h": "fb13ac517c1778105bec88e4f7cf1a23efa72e32619aef739ab1bb57a57a3ef1",
+   "p": "assets/getTexelRangeRects-7dAwF1Te.js",
+   "h": "d13a4a173b523355e201e283563ec207ae21832d0e9390737f2f8293748a9205",
    "s": 10380
   },
   {
@@ -3995,9 +3995,9 @@
    "s": 581272
   },
   {
-   "p": "assets/index-D6Hoz7xZ.js",
-   "h": "127b71b941e2e1c5791e318e673cbc549ecda07195944c52ac94f896821733b2",
-   "s": 1916547
+   "p": "assets/index-C8bOUOO8.js",
+   "h": "bb542232991ab9ab8f7819071cffd8e8b6769e4d7bea04f84dbef98f67d29b04",
+   "s": 1921172
   },
   {
    "p": "assets/index-D8Um9zdV.css",
@@ -6960,9 +6960,9 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-BGz-q7m-.js",
-   "h": "b567055a47a8d7b0575d0f738c4e97c15b6824fb7e67b027a3b7d7413addaab2",
-   "s": 474874
+   "p": "assets/PixiRenderer-BcwFo_pY.js",
+   "h": "06236bb23a86208c4b1eb4a33cc154ab6350be54cb30d879e298153b326224d9",
+   "s": 478845
   },
   {
    "p": "assets/portrait_adam-CAEKXde_.jpg",
@@ -7615,8 +7615,8 @@
    "s": 41364
   },
   {
-   "p": "assets/RenderTargetSystem-B5YPVVcn.js",
-   "h": "460f64123c69a1528d3ce3fb46d62d110a200c80936fe260cf1c52d2f034b57e",
+   "p": "assets/RenderTargetSystem-B8D-8zgr.js",
+   "h": "19e914b79b6845eeb32608132d57fe9419f3d439c2f26423f51f35a91f7d8e4a",
    "s": 54736
   },
   {
@@ -9300,33 +9300,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BRwQycoL.js",
-   "h": "9d4a1709467365e757f1b05a27249e6adc552027c987aa2dd28ae77f9285f021",
+   "p": "assets/web-bMksenGy.js",
+   "h": "a0aef9e7d5de38e8c0dab5730a3ace9157e89dd6c4a60f204f6818c90e850210",
    "s": 842
   },
   {
-   "p": "assets/web-DHihcVC1.js",
-   "h": "68c788f49aa850bdb04728ac37af8301c0bf8662f7a0dfedb95dcad19c948251",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-DrhSj329.js",
-   "h": "cd0458065bc7a4f815716d10a526df22a440d4fd6f2a8dd7588b34e61a44f5c1",
+   "p": "assets/web-D3zGmAbO.js",
+   "h": "6ff0d6fc9b87861d7a206f84c75d0df462a3178cb4f56fea5424b71020adcffe",
    "s": 8672
   },
   {
-   "p": "assets/WebGLRenderer-DKybT5qu.js",
-   "h": "4336c6d06ffbb9f35175a8352c419cab345b50dc23ce0df9ca820fb11cadad83",
+   "p": "assets/web-VMxVqfVG.js",
+   "h": "ecc3fdd0161e6eb056bdc482711f0af459a64c2c8e019d87d48a93bfa60ba0a3",
+   "s": 1245
+  },
+  {
+   "p": "assets/WebGLRenderer-DxAkwzau.js",
+   "h": "56e1ddb2f9df2b49dc2f79f270268236baaa504fd1403cdb6c91db2dcae3f0ff",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-CpU6HSHn.js",
-   "h": "41dc34a72cb7d2df06ce92b414baebf46bcf8cda6efe7bd84e19edf7acfd8efc",
+   "p": "assets/WebGPURenderer-Cn0tE7IL.js",
+   "h": "c2ab08ea92aa0e02d96539f04b9d6b2cd47a39b94633231b41dd24cd05740f9b",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-Bfn42hza.js",
-   "h": "2c351a5a70d982fc4070e3452bfa8e1756d429b8e7dbb0ae0f394a4263df46dd",
+   "p": "assets/webworkerAll-MogNJHvu.js",
+   "h": "2b3b8e46e2301c17f8e9b0bfd829544bceaac38c626a1376df3f69ffee457c55",
    "s": 15989
   },
   {
@@ -9456,7 +9456,7 @@
   },
   {
    "p": "index.html",
-   "h": "d89acb079f1edf24484f298403f8aa7341a8d42f9aea6e60ff01a1accee222e5",
+   "h": "ef978cdeea5271ec5ef738bd931440d3dfa8261d4671c335c930d7e34a1c928b",
    "s": 493
   }
  ]
