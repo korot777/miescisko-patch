@@ -1,8 +1,8 @@
 {
- "version": "0.12.248",
+ "version": "0.12.249",
  "shell": 1,
- "notes": "Przystań Łotrów — malowana laguna, światła i pięciu nowych bossów z Kapitanem Cortezem na czele.",
- "date": "2026-12-14T15:30:08.796Z",
+ "notes": "Telefon: przytrzymaj ikonę, aby zobaczyć opis. Mniejsza karta bossa. W opcjach osobna rozdzielczość świata, bez zmiany ostrości HUD.",
+ "date": "2026-12-15T10:24:36.269Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-Bgpix5aZ.js",
-   "h": "3b9cbf3b9c1ae46f69173ee0362f0e7f6e1d41f8462efa395715b5acea3cc71c",
+   "p": "assets/browserAll-CHEX9kqM.js",
+   "h": "161dee6bc671fdbdf66cda793ef3c8968c0eb19d1f2f5d07b3600a745a6f4c0b",
    "s": 44024
   },
   {
@@ -835,8 +835,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-Co_JQSE6.js",
-   "h": "73937e3f9c833eac43e8d2818717a4441b5bc6153971f520915de258a9fbdc0d",
+   "p": "assets/CanvasRenderer-DwUl953Q.js",
+   "h": "c7f3e8762b48639072ab589bac6d3c75e299681a805dcda707133c55bfbc2444",
    "s": 17893
   },
   {
@@ -2770,8 +2770,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-i-uX4yCx.js",
-   "h": "4fc2a56a94609861cfb1ba2fac9cddf973346dbbca80ae83b6a86d4c7983686f",
+   "p": "assets/getTexelRangeRects-CSPvELi-.js",
+   "h": "fb13ac517c1778105bec88e4f7cf1a23efa72e32619aef739ab1bb57a57a3ef1",
    "s": 10380
   },
   {
@@ -3995,14 +3995,14 @@
    "s": 581272
   },
   {
-   "p": "assets/index-BKOgs4jG.css",
-   "h": "64f0f7aca37d8caf63bf616fb5ef3c4e6f1cb7fe2af4fe902180c60de8ebf7f9",
-   "s": 181022
+   "p": "assets/index-D6Hoz7xZ.js",
+   "h": "127b71b941e2e1c5791e318e673cbc549ecda07195944c52ac94f896821733b2",
+   "s": 1916547
   },
   {
-   "p": "assets/index-BzPFx8sA.js",
-   "h": "53f821e94383bcfe4fa8bca54a090ffd1c92824e3fee266f9527d0b39d7a5078",
-   "s": 1915116
+   "p": "assets/index-D8Um9zdV.css",
+   "h": "e7475a23079a7ea125ccdfd7fcb6fe06820c50a563ff8c0c7e67e15bd51bc975",
+   "s": 181774
   },
   {
    "p": "assets/ink206-CsE9gbXm.png",
@@ -6960,8 +6960,8 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-BHUfLZ5M.js",
-   "h": "a69b6278802b147251274b6220094cfa17c4c0ad09b408ccc1a11ebb4c03e486",
+   "p": "assets/PixiRenderer-BGz-q7m-.js",
+   "h": "b567055a47a8d7b0575d0f738c4e97c15b6824fb7e67b027a3b7d7413addaab2",
    "s": 474874
   },
   {
@@ -7615,8 +7615,8 @@
    "s": 41364
   },
   {
-   "p": "assets/RenderTargetSystem-SVDYLwDj.js",
-   "h": "8df225e9f2a73c3e1813e38fc453c1584b0dfe9016fcb212e5cfe4832e47f422",
+   "p": "assets/RenderTargetSystem-B5YPVVcn.js",
+   "h": "460f64123c69a1528d3ce3fb46d62d110a200c80936fe260cf1c52d2f034b57e",
    "s": 54736
   },
   {
@@ -9300,33 +9300,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-CXVAqLnh.js",
-   "h": "618e1e7dc1773008d0e2506a522850fbe493d3530f326e811d42a3eb896e5dbf",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DbcNveXM.js",
-   "h": "f80356055917d2b75088f46cead8d00b024f9b7e0edfe45c7d34eaf2ce79f3ef",
+   "p": "assets/web-BRwQycoL.js",
+   "h": "9d4a1709467365e757f1b05a27249e6adc552027c987aa2dd28ae77f9285f021",
    "s": 842
   },
   {
-   "p": "assets/web-hDE3D-OR.js",
-   "h": "fdfd72b310be8c70fe2a776230ede5eb61e4e2897fbc70236ae87d7f9eea94be",
+   "p": "assets/web-DHihcVC1.js",
+   "h": "68c788f49aa850bdb04728ac37af8301c0bf8662f7a0dfedb95dcad19c948251",
    "s": 1245
   },
   {
-   "p": "assets/WebGLRenderer-ZxIJ-LQh.js",
-   "h": "d27a2113dda2994936f585b222ee3d4c5cd2e0867e8e207425efb191d9305b2d",
+   "p": "assets/web-DrhSj329.js",
+   "h": "cd0458065bc7a4f815716d10a526df22a440d4fd6f2a8dd7588b34e61a44f5c1",
+   "s": 8672
+  },
+  {
+   "p": "assets/WebGLRenderer-DKybT5qu.js",
+   "h": "4336c6d06ffbb9f35175a8352c419cab345b50dc23ce0df9ca820fb11cadad83",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-BtynrdfL.js",
-   "h": "b8600c265616e238d905c47aaaa6c3bb10f5666ca3297629784df450a155cde4",
+   "p": "assets/WebGPURenderer-CpU6HSHn.js",
+   "h": "41dc34a72cb7d2df06ce92b414baebf46bcf8cda6efe7bd84e19edf7acfd8efc",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-BTYpsF65.js",
-   "h": "0b88c51379ca061eb994ee1ac00f24852daee3d2a96eb92984139e45d157768d",
+   "p": "assets/webworkerAll-Bfn42hza.js",
+   "h": "2c351a5a70d982fc4070e3452bfa8e1756d429b8e7dbb0ae0f394a4263df46dd",
    "s": 15989
   },
   {
@@ -9456,7 +9456,7 @@
   },
   {
    "p": "index.html",
-   "h": "a6926ee8ae9d939b0d77aaa85244c442d45ee909c69113d2d83edfbdc0d784a6",
+   "h": "d89acb079f1edf24484f298403f8aa7341a8d42f9aea6e60ff01a1accee222e5",
    "s": 493
   }
  ]
