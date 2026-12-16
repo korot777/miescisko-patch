@@ -1,8 +1,8 @@
 {
- "version": "0.12.250",
+ "version": "0.12.251",
  "shell": 1,
- "notes": "Telefon: Kinowy Mobile 60 FPS przy 100% rozdzielczości, diagnostyka 10 s, optymalizacja oświetlenia, map, HUD i walki w tłumie.",
- "date": "2026-12-15T21:12:11.109Z",
+ "notes": "Oryginalne intro i interaktywne menu Mieścisko Survivors.",
+ "date": "2026-12-16T21:52:53.475Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-C7fRzovI.js",
-   "h": "f2a1f44864b53ec4dbedeb235ef9b9b0a1d7830aca96baedf5b5d074cb5b3416",
+   "p": "assets/browserAll-CfrUGSHR.js",
+   "h": "d854f1a8dc381505090e44aa4c4f3f0a33dc9b0149884599f8920a9a013d449b",
    "s": 44024
   },
   {
@@ -835,8 +835,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-BbKiOvuw.js",
-   "h": "6c85103ebb5576408350aa3739b2ae37de8eca2706b8741c522d50236c5a656e",
+   "p": "assets/CanvasRenderer-DTnJs-pr.js",
+   "h": "d9d076e5aaffcbc1c5beef7d8f314119997d7cb728872b757a22fbb814b7eddc",
    "s": 17893
   },
   {
@@ -2770,8 +2770,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-7dAwF1Te.js",
-   "h": "d13a4a173b523355e201e283563ec207ae21832d0e9390737f2f8293748a9205",
+   "p": "assets/getTexelRangeRects-DWApLuAm.js",
+   "h": "70b4653fdf9d53a9da31285593d133296a2b6916931e2c2c4da3b699f3156c5e",
    "s": 10380
   },
   {
@@ -3995,14 +3995,14 @@
    "s": 581272
   },
   {
-   "p": "assets/index-C8bOUOO8.js",
-   "h": "bb542232991ab9ab8f7819071cffd8e8b6769e4d7bea04f84dbef98f67d29b04",
-   "s": 1921172
+   "p": "assets/index-CEwQe-1B.css",
+   "h": "9d1c7ca6c0f201f8e8c756f1535fae1fb0dbc073037a746fe347cd7a016548b8",
+   "s": 184319
   },
   {
-   "p": "assets/index-D8Um9zdV.css",
-   "h": "e7475a23079a7ea125ccdfd7fcb6fe06820c50a563ff8c0c7e67e15bd51bc975",
-   "s": 181774
+   "p": "assets/index-DjzxC9yi.js",
+   "h": "55f56c3fe4a52d9c0e708a6fe8441f741aeb89bddbb5359db258d010e5ae422e",
+   "s": 1924824
   },
   {
    "p": "assets/ink206-CsE9gbXm.png",
@@ -6960,8 +6960,8 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-BcwFo_pY.js",
-   "h": "06236bb23a86208c4b1eb4a33cc154ab6350be54cb30d879e298153b326224d9",
+   "p": "assets/PixiRenderer-p743om5l.js",
+   "h": "09304aae21c5e1f4f0315fab6ec282114c33011540e0ec97e68e72f49bfddb24",
    "s": 478845
   },
   {
@@ -7615,8 +7615,8 @@
    "s": 41364
   },
   {
-   "p": "assets/RenderTargetSystem-B8D-8zgr.js",
-   "h": "19e914b79b6845eeb32608132d57fe9419f3d439c2f26423f51f35a91f7d8e4a",
+   "p": "assets/RenderTargetSystem-Lunfk_qO.js",
+   "h": "5026c2aa444da57a670da9159f9c1ec97b0c89145d079e608ac20fad35c4160c",
    "s": 54736
   },
   {
@@ -9300,33 +9300,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-bMksenGy.js",
-   "h": "a0aef9e7d5de38e8c0dab5730a3ace9157e89dd6c4a60f204f6818c90e850210",
+   "p": "assets/web-ClbsVNhK.js",
+   "h": "b6224566ed7fe714800c750d6aa9d75ee938f019d29f832884b4d65cb1f8a747",
    "s": 842
   },
   {
-   "p": "assets/web-D3zGmAbO.js",
-   "h": "6ff0d6fc9b87861d7a206f84c75d0df462a3178cb4f56fea5424b71020adcffe",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-VMxVqfVG.js",
-   "h": "ecc3fdd0161e6eb056bdc482711f0af459a64c2c8e019d87d48a93bfa60ba0a3",
+   "p": "assets/web-DL0L_HPB.js",
+   "h": "9a25958e3e6e34c01cac922ac0e32eb8a15af3a332209bfda7c90899d292ee8b",
    "s": 1245
   },
   {
-   "p": "assets/WebGLRenderer-DxAkwzau.js",
-   "h": "56e1ddb2f9df2b49dc2f79f270268236baaa504fd1403cdb6c91db2dcae3f0ff",
+   "p": "assets/web-IEnsFXFK.js",
+   "h": "89dcb622147185842385b72608915a27d1e164ec67d8c29c1f7d2a081752a47d",
+   "s": 8672
+  },
+  {
+   "p": "assets/WebGLRenderer-EdzoVtOI.js",
+   "h": "b7101c6fe85d75eb6cd68d33e8eb832497cd85cb6f4bc9442fbb84f9648e73cb",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-Cn0tE7IL.js",
-   "h": "c2ab08ea92aa0e02d96539f04b9d6b2cd47a39b94633231b41dd24cd05740f9b",
+   "p": "assets/WebGPURenderer-CCpaI4zp.js",
+   "h": "ea8a8c6df380b47a8f3e30b168f5a8baad8d55190cfbf82e41ede2a7193bcf3f",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-MogNJHvu.js",
-   "h": "2b3b8e46e2301c17f8e9b0bfd829544bceaac38c626a1376df3f69ffee457c55",
+   "p": "assets/webworkerAll-6WeW3TSs.js",
+   "h": "c2fb92d8eedfcd3240d3bccab58ebe1848125c3472123c99107402ff86b35683",
    "s": 15989
   },
   {
@@ -9455,8 +9455,18 @@
    "s": 7569
   },
   {
+   "p": "film/intro.mp4",
+   "h": "15b48a7c84723497b423e634a21ad187f05df5a640d3eb6318f97774afafd20b",
+   "s": 23476001
+  },
+  {
+   "p": "film/menu.jpg",
+   "h": "8d957cfd806656d34db615d1a5d6fcb4df0419753660f3cf99e32f2ac3f13add",
+   "s": 456540
+  },
+  {
    "p": "index.html",
-   "h": "ef978cdeea5271ec5ef738bd931440d3dfa8261d4671c335c930d7e34a1c928b",
+   "h": "70fe6dc06cc1930268991490fb69f0964c03d1ae294a9af8f3fecb1d7acb436a",
    "s": 493
   }
  ]
