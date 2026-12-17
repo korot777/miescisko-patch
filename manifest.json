@@ -1,8 +1,8 @@
 {
- "version": "0.12.257",
+ "version": "0.12.258",
  "shell": 1,
- "notes": "0.12.257 • 19 bohaterów, wszystkie stroje i przemiany. Nowy chód, bieg, sprint i gesty na postoju. Reakcje na trafienie, unik i ewolucję. Poprawione obwódki, ślady stóp, odbicia i portrety. 67 nowych kwestii w napisach i ustawienia dialogów. Ulepszone menu i HUD, czytelniejsze mapy, bossowie i ich pociski na pierwszym planie oraz poprawki ulepszeń i modyfikatorów broni.",
- "date": "2026-12-17T02:29:33.327Z",
+ "notes": "0.12.258 • Animacje szkieletowe 19 bohaterów, wszystkich strojów i dwóch wilczych form Igora. Chód, bieg i sprint z niezależnym ruchem rąk podczas ataku. Ruch włosów i ubrań, reakcje na trafienia, uniki i ewolucje. Kliknij model w wyborze postaci, żeby obejrzeć animację. Poprawiona końcówka intro bez zdublowanych przycisków. Bez zmian balansu.",
+ "date": "2026-12-17T03:33:19.707Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-CpswHcrW.js",
-   "h": "d63fa38074af04d11a87d360125ba28c9bf52ec48c89a6b5b9dd7fe9f46cbb5b",
+   "p": "assets/browserAll-07mu-eue.js",
+   "h": "8a013e79ca526498d9d3ce09a771b0f3496be27eced2a9cc90083508fbcc7ec6",
    "s": 44024
   },
   {
@@ -835,8 +835,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-Bh7N1ZZ8.js",
-   "h": "54f6d6b264db2aa93913d7d9d8771d3956320620a9658127aafce5eae6d59736",
+   "p": "assets/CanvasRenderer-DoNRjdSX.js",
+   "h": "fc9be2f16fff18f366c4d67d579d77af04815e9c99645b0af081c437d8e0aaa2",
    "s": 17893
   },
   {
@@ -2770,8 +2770,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-CvMIIrA_.js",
-   "h": "2c1dbceac3f5d3bd894735a8671e5100dc8010c53474446b22ea9fd3d5bdbed0",
+   "p": "assets/getTexelRangeRects-DYYKdBBH.js",
+   "h": "0ef6e3891ad189f08447159e79bd776ad64fec9ad9f1a4fe9f02e2135e0577e7",
    "s": 10380
   },
   {
@@ -3995,9 +3995,9 @@
    "s": 581272
   },
   {
-   "p": "assets/index-x1zt9fRI.js",
-   "h": "a9af8dcaaa1d59045f2f1103513048eb8c6c1a75afba2af65583543f39b18215",
-   "s": 1961449
+   "p": "assets/index-Bec0zdqU.js",
+   "h": "9e12f66f18abf52e3f9af734bbe99406f2f1a0854186fcc5aa5894e22635d378",
+   "s": 1984121
   },
   {
    "p": "assets/index-ZVYhGbDw.css",
@@ -6960,9 +6960,9 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-_1uhCBl1.js",
-   "h": "ecdd4bae4a718086b9d771c1a59be1010423f33d331d20b00d74836d28803a52",
-   "s": 481759
+   "p": "assets/PixiRenderer-D6Rrz3Fi.js",
+   "h": "e2358523e6f9ac6aafb78042965b28f9a07e509cb26b1509c19c42b04f55d9a2",
+   "s": 488299
   },
   {
    "p": "assets/portrait_adam-CAEKXde_.jpg",
@@ -7615,8 +7615,8 @@
    "s": 41364
   },
   {
-   "p": "assets/RenderTargetSystem-CPGQ7l6M.js",
-   "h": "a4d81cf5584fcb9193dcfa4485f79739b7a54942712a6f0aa6b1fa6e2bd6475e",
+   "p": "assets/RenderTargetSystem-_vm1aVz9.js",
+   "h": "97f0e612a31b1753a2c141b218a0b58f3f35f5c5da6bee68c0692059e71b985a",
    "s": 54736
   },
   {
@@ -9300,33 +9300,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BDcqRaOZ.js",
-   "h": "f0ff37756ffc3c2f83e1d16b62acecdb2bc3312eebccfa1c41a28ccac4eb9007",
-   "s": 1245
-  },
-  {
-   "p": "assets/web-CCYFb8gZ.js",
-   "h": "78fc288b0d3303c2f0914d533b293768bfc8b31a30ad57ab47bea3b410b621cf",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-DS_EBVj-.js",
-   "h": "30ef8fbed0f1a5a52ab4942001916910a6676e152affd23ff41d9496c78d7989",
+   "p": "assets/web-DpG6xkq1.js",
+   "h": "c469890ba95f1a3953410d958db60e751326729bc355b9e251426d0d5386c8fa",
    "s": 842
   },
   {
-   "p": "assets/WebGLRenderer-Zpajzh6Q.js",
-   "h": "ff1fa304d659b3a4763c31582fe4a1b44920932b462a91592cc1d6463bec437a",
+   "p": "assets/web-Dz3AMMjd.js",
+   "h": "ffa4c1a69a0f6036dbd8cf9b73530ead407848040ea75b01de7eda3a77b1e1e3",
+   "s": 1245
+  },
+  {
+   "p": "assets/web-R2yerO2D.js",
+   "h": "5511e86688dca0399852d89820da85ea3fb1cf230936b2fbf4ee99d821b2549f",
+   "s": 8672
+  },
+  {
+   "p": "assets/WebGLRenderer-ilvQaO3T.js",
+   "h": "55677907068cb14dd0c159bb0b8171645691284f740e5ab9e8d2678cb458a0a7",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-DUQEVaUz.js",
-   "h": "cd6d364380a059a3f201fe428b659004a7d815f72918143b882846d2e1baeb65",
+   "p": "assets/WebGPURenderer-ConMb3Yb.js",
+   "h": "54cf0495e75cf7a8362279aacb847459ce57079dce4117908d60de5979ebe1ee",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-VxcEbiNd.js",
-   "h": "a4a8caa2bf7bd18f2dd28cc90890f088af79a8965fbe8caf7df1a4a4619789c1",
+   "p": "assets/webworkerAll-_qnhdke9.js",
+   "h": "e343dc09088d4ee41911fd6b68d3cf2afb9a49c8505e1f0ccfd6cede8eae5ccf",
    "s": 15989
   },
   {
@@ -9456,17 +9456,17 @@
   },
   {
    "p": "film/intro.mp4",
-   "h": "15b48a7c84723497b423e634a21ad187f05df5a640d3eb6318f97774afafd20b",
-   "s": 23476001
+   "h": "bca08239e06974e06a5a922d91d271b4334f302f92d32af36fc6c638f574e40d",
+   "s": 25036311
   },
   {
    "p": "film/menu.jpg",
-   "h": "8d957cfd806656d34db615d1a5d6fcb4df0419753660f3cf99e32f2ac3f13add",
-   "s": 456540
+   "h": "9413c4a62b64ca6687c83cfbd9a1a1d27b101dcd6b205240bff51ec7ee1db93d",
+   "s": 462155
   },
   {
    "p": "index.html",
-   "h": "17c7077eb86322617ceb6e8c500452fed7b542c3046cb0d4782058dfc078e21b",
+   "h": "9b24320fa84c9d6b1dcd3e26255c14dfd24ff4243a7ab2363618ec6f9c27687b",
    "s": 493
   }
  ]
