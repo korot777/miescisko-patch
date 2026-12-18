@@ -1,8 +1,8 @@
 {
- "version": "0.12.260",
+ "version": "0.12.261",
  "shell": 1,
- "notes": "0.12.260 • Wielkie Kowadło pojawia się w 3:30, 8:00 i 12:30. 8 nowych przekuć z malowanymi ikonami i 32 wzmocnione, nowy ekran porównania, animacja kucia i osobna wskazówka na HUD-zie. Na arenie kolejna fala rusza od razu po wybiciu elit. Niebieska osłona pokazuje aktywną tarczę, również z Termoforu.",
- "date": "2026-12-18T16:49:32.500Z",
+ "notes": "0.12.261 • Sekretna Żabka! Na początku runu masz 1% szansy na portal. W sklepie czas staje. Wybierz jeden prezent – siódme miejsce z bronią na maksymalnym poziomie, potrójne obrażenia lub Żappkę bez limitu. Poprawiliśmy portrety i maestrię. Pamiątkę znajdziesz teraz w kartotece nad wyborem trudności.",
+ "date": "2026-12-18T17:37:24.130Z",
  "files": [
   {
    "p": "assets/act_cegla-CgOHQp0j.png",
@@ -825,8 +825,8 @@
    "s": 70582
   },
   {
-   "p": "assets/browserAll-DyijA3kJ.js",
-   "h": "b6caccc0d0f19f840e302a01d4ff77c4860042859ec3081b59f39ecaf74891c4",
+   "p": "assets/browserAll-0O6hsjwN.js",
+   "h": "035e3357d9a100060bad01e40b7b00b19c4325c867a43f94890a28fef39f7a6b",
    "s": 44024
   },
   {
@@ -835,8 +835,8 @@
    "s": 4887
   },
   {
-   "p": "assets/CanvasRenderer-DXBqAfz8.js",
-   "h": "e9ae8ad714ed66cc074dd552d45d0184d732d9066fcfad245389b2d576e7aa2a",
+   "p": "assets/CanvasRenderer-BbzTTxJa.js",
+   "h": "b603e54dc071d84ad3ebf047c46f4608abacab763277638d5a5ec94e54d8b254",
    "s": 17893
   },
   {
@@ -2775,8 +2775,8 @@
    "s": 18591
   },
   {
-   "p": "assets/getTexelRangeRects-NqyTenWB.js",
-   "h": "711b53091269f54c20fa18aa06110634b43ba8f90e3c514bfd3f8bf0f4486742",
+   "p": "assets/getTexelRangeRects-B302EbF2.js",
+   "h": "46984d256828d9cc0e830464f0159163cc62c4e032b7fb7c9aeb926e3d0d2b7d",
    "s": 10380
   },
   {
@@ -4005,14 +4005,14 @@
    "s": 581272
   },
   {
-   "p": "assets/index-C1zGTrOo.js",
-   "h": "9dcdabbfea52e1824005121015d6fdda3190882a9250545e7ab7cf2062eab84d",
-   "s": 2000170
+   "p": "assets/index-CmLRbhsl.css",
+   "h": "27616d328f19e56c88706856825a049447bc9bbd00215d0c5bba1978e44a66ab",
+   "s": 255163
   },
   {
-   "p": "assets/index-CNgD84W7.css",
-   "h": "bef5e01fdefb179647b8f4d189373938e008efdfc7491fa9c57ce1d5b3fcfeb9",
-   "s": 244709
+   "p": "assets/index-qUf8KwIJ.js",
+   "h": "012b393da77e1336790b6723b3b860b95f5697254ee6631e58f9821a63bccdcc",
+   "s": 2009947
   },
   {
    "p": "assets/ink206-CsE9gbXm.png",
@@ -6075,6 +6075,11 @@
    "s": 179062
   },
   {
+   "p": "assets/lm_zabka-BpWo2DCD.png",
+   "h": "0e7f8b6c2402965ac61b95f83c0b2166daa883fe50a69d82893430d80e473b59",
+   "s": 2448067
+  },
+  {
    "p": "assets/lm_zamek-DMA8obJ8.png",
    "h": "499058e9349c4baeaf26095cd1f45164b056d998a88d98f1763eadfa37e539ae",
    "s": 278928
@@ -6985,8 +6990,8 @@
    "s": 79772
   },
   {
-   "p": "assets/PixiRenderer-0DO5JlkL.js",
-   "h": "edbfbb0fd6116d3dfa6599119ff4e26f9e198d00e092f8d69e69d6cb9378f4d5",
+   "p": "assets/PixiRenderer-p_sReJqM.js",
+   "h": "99b92468a08679b91522b870a1593785b79132a2bd14b78fb824bcc38c8ef3b3",
    "s": 488346
   },
   {
@@ -7640,8 +7645,8 @@
    "s": 41364
   },
   {
-   "p": "assets/RenderTargetSystem-DzHMdmh3.js",
-   "h": "d7f959dd7c348062b7ea1e3ad3a15ef54e786fb08005b23ab55e6b32c1536f78",
+   "p": "assets/RenderTargetSystem-DY7lzhsz.js",
+   "h": "46051311d71a147004499a4021cf9f3fbc55210109d4e3102fa33a5e9975a872",
    "s": 54736
   },
   {
@@ -9325,33 +9330,33 @@
    "s": 32989
   },
   {
-   "p": "assets/web-BrtyBZGq.js",
-   "h": "df5cbda98e388a870a787f3e395d80216b36535a4254d758ae746d57431e6744",
-   "s": 8672
-  },
-  {
-   "p": "assets/web-CBnFtkCZ.js",
-   "h": "63807574c0e760594d44f72159e7260a38d35a54d9ddb5d0a9aca28de45bd496",
-   "s": 842
-  },
-  {
-   "p": "assets/web-v3DmzvXt.js",
-   "h": "52424ba8854240159d70366c66b20ad59eb67289c1adc64b9ce5253cbdddf893",
+   "p": "assets/web-BUMt7LSO.js",
+   "h": "3a2e5106ac71eddd5900f7ea17c48c039c28490008638ce9df7fa0eed41b4e8d",
    "s": 1245
   },
   {
-   "p": "assets/WebGLRenderer-CHdhSXpt.js",
-   "h": "b1acff91ce301c0025ec776a29db4c2a0c3a67fcf14b27d768211ab90611360f",
+   "p": "assets/web-Cja1QU8y.js",
+   "h": "63bbe2a1b2247e6bbc2511df0785e7db4556c97e069859f9b933029f64194652",
+   "s": 8672
+  },
+  {
+   "p": "assets/web-VeIwv2Ge.js",
+   "h": "eed1e8c79260ff2be9325b321f0eff4ee28e5d0dd38073135fd1c1601f930eb4",
+   "s": 842
+  },
+  {
+   "p": "assets/WebGLRenderer-3AIFcicl.js",
+   "h": "1cea10c156a102be206258612726cfabe8dddd028bc136f61100fffba0fbdcf9",
    "s": 76868
   },
   {
-   "p": "assets/WebGPURenderer-B0Cos9on.js",
-   "h": "4cc13fd6b35251a621b9d1c20981e6ed836382f6c3ccda2e68023747be33d145",
+   "p": "assets/WebGPURenderer-CTrTuzcJ.js",
+   "h": "49262c9bb09c9dae4243f4c417d10f668b6695b43417b1e7a1f2b1dfb0d3e310",
    "s": 61514
   },
   {
-   "p": "assets/webworkerAll-DKsvAXtE.js",
-   "h": "59e657998c5bf628071706b1937c00fb7afdeb05b114f0f195f3896dfb2ebc4f",
+   "p": "assets/webworkerAll-DBNxR8Ra.js",
+   "h": "ccca86a01ef2a6c40ee15a0b4e32ff526d452b2b9c2e1b5616e8a3c5b3656d30",
    "s": 15989
   },
   {
@@ -9470,6 +9475,11 @@
    "s": 254298
   },
   {
+   "p": "assets/zabka-room-CrUV3A8Q.png",
+   "h": "da13962f8eda9132d08114ea84d3076d5d5c6c7e8e1cb2c72d52c330527b3aa7",
+   "s": 3056181
+  },
+  {
    "p": "assets/zap1-Bbkso1Xo.ogg",
    "h": "7fe3b0b28f269b1da934f6beb138005d3f6706321b5bdd9c1e16a23e2e1c7910",
    "s": 5830
@@ -9491,7 +9501,7 @@
   },
   {
    "p": "index.html",
-   "h": "373b05c744fedec73b825637f754b55c4c8bd9f6901630fb3fcfd78e5ed1f831",
+   "h": "30f3843a1b9e8089c0416b19d4bf41e8461eb0658f44f3793c5655ccafd07cf8",
    "s": 493
   }
  ]
